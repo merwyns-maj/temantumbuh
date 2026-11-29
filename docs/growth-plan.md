@@ -194,3 +194,35 @@ Based on the four-persona review (project doc `research/persona-review-27nov.md`
 - Budget: Rp 200k in total, for example Rp 50k a day for 4 days. Merwyn sets it up and pays on desktop.
 - Continue only if the cost per follower makes sense.
 - Promote needs an original sound, not the auto-added music.
+
+## 14. Unlocks for later (saved 29 Nov at Merwyn's request)
+
+### A. TikTok Studio analytics through the browser (needs the home mini PC)
+**Setup:** Merwyn signs in to TikTok Studio in the built-in browser on the mini PC. Claude only reads the analytics pages. It never changes settings and never posts from the browser.
+
+**What it adds that Tebar doesn't have**
+- Per-slide swipe drop-off for photo posts.
+- Traffic sources (For You, profile, search, following).
+- Search terms.
+- Viewer stats.
+
+**Plan: tag every post with what went wrong**
+| Tag | What it looks like |
+|---|---|
+| Weak hook | Low views against the account's usual, or a short slide 1 watch |
+| Weak continuation | Big drop from slide 1 to 2: the cover gave it away, or slide 2 looks dense |
+| Weak value | People reach the end but few save, share or follow |
+| Too long | Steady drop slide by slide, few reach the end |
+
+Run it across all posts, add the table to the weekly review, and feed it into the skor-konten calibration.
+
+**First reading, from Merwyn's screenshot on 29 Nov (Gelar dokter, 93k views)**
+- 97.6% of views came from For You. Only 0.4% came from Search.
+- About 70% left after slide 1 (100% → ~30% at slide 2), and about 5% reached slide 7.
+- Lessons:
+  - The hook works.
+  - 7 slides is too long.
+  - Put the most-asked answer on slide 2.
+  - Put the exact search phrase on the cover and in the caption's first line.
+
+**Until the mini PC is ready:** Merwyn can send screenshots of the drop-off graph for a mix of hits and flops, and Claude analyses them by hand.
