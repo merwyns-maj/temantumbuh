@@ -1152,8 +1152,9 @@
    "slot": "19:00",
    "slug": "w5s-hp-tanpa-teriak",
    "format": "carousel",
-   "status": "scheduled",
-   "tebar_post_id": "b5dc78fc-39bf-470b-85e0-711c21c6c38d"
+   "status": "terbit",
+   "tebar_post_id": "b5dc78fc-39bf-470b-85e0-711c21c6c38d",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7713562946512768277"
   },
   {
    "date": "2026-11-30",
@@ -1180,6 +1181,14 @@
    "format": "carousel",
    "status": "approved, upload on 30 Nov",
    "note": "Test F carousel arm, milestones pair"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "14:30",
+   "slug": "w6r-gigi-pasta",
+   "format": "carousel",
+   "status": "draft, waiting for Merwyn's ok (not posted 29 Nov)",
+   "note": "re-cut of w2n-gigi-pertama"
   }
  ],
  "backlog": [
