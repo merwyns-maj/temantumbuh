@@ -1,0 +1,6 @@
+[
+ {"type": "tts", "text": "[excited] Halda nanya, biji kalau ketelan bisa tumbuh jadi pohon nggak? [laughs] Ini tiga momen paling absurd Halda, Arafah sama Mingse. Nomor tiga paling bikin ngakak!",
+  "voice_id": "cgSgspJ2msm6clMCkdW9", "out": "clip-ada-vo-jessica.mp3", "model_id": "eleven_v3", "language_code": "id", "timestamps": true, "settings": {"stability": 0.5}},
+ {"type": "tts", "text": "[excited] Halda nanya, biji kalau ketelan bisa tumbuh jadi pohon nggak? [laughs] Ini tiga momen paling absurd Halda, Arafah sama Mingse. Nomor tiga paling bikin ngakak!",
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ", "out": "clip-ada-vo-liam.mp3", "model_id": "eleven_v3", "language_code": "id", "timestamps": true, "settings": {"stability": 0.5}}
+]
