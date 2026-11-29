@@ -1,2 +1,2 @@
-tts: clip-ada-vo-jessica.mp3 190632 bytes
-tts: clip-ada-vo-liam.mp3 180183 bytes
+tts: clip-ada-vo-short-a.mp3 98263 bytes
+tts: clip-ada-vo-short-b.mp3 80291 bytes
