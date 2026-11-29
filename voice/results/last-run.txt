@@ -1,2 +1,2 @@
-tts: clip-ada-vo-short-a.mp3 98263 bytes
-tts: clip-ada-vo-short-b.mp3 80291 bytes
+tts: clip-ada-c03-vo.mp3 103278 bytes
+tts: clip-ada-c04-vo.mp3 93247 bytes
