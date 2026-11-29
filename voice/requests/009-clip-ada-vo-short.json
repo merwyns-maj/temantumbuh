@@ -1,0 +1,6 @@
+[
+ {"type": "tts", "text": "[excited] Halda nanya, biji ketelan bisa jadi pohon? [laughs] Tiga momen paling absurd!",
+  "voice_id": "cgSgspJ2msm6clMCkdW9", "out": "clip-ada-vo-short-a.mp3", "model_id": "eleven_v3", "language_code": "id", "timestamps": true, "settings": {"stability": 0.5}},
+ {"type": "tts", "text": "[excited] Biji ketelan bisa jadi pohon? [laughs] Ini tiga momen paling absurd mereka!",
+  "voice_id": "cgSgspJ2msm6clMCkdW9", "out": "clip-ada-vo-short-b.mp3", "model_id": "eleven_v3", "language_code": "id", "timestamps": true, "settings": {"stability": 0.5}}
+]
