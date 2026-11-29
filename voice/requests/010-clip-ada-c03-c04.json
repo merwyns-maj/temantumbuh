@@ -1,0 +1,6 @@
+[
+ {"type": "tts", "text": "[excited] Mingse ketahuan, katanya baru cerita di podcast ini? [laughs] Tiga momen paling kocak!",
+  "voice_id": "cgSgspJ2msm6clMCkdW9", "out": "clip-ada-c03-vo.mp3", "model_id": "eleven_v3", "language_code": "id", "timestamps": true, "settings": {"stability": 0.5}},
+ {"type": "tts", "text": "[curious] Mau ambil spesialis anestesi, alasannya... [laughs] bikin ngakak!",
+  "voice_id": "cgSgspJ2msm6clMCkdW9", "out": "clip-ada-c04-vo.mp3", "model_id": "eleven_v3", "language_code": "id", "timestamps": true, "settings": {"stability": 0.5}}
+]
