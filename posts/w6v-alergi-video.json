@@ -1,0 +1,18 @@
+{
+ "series": "mpasi",
+ "job": "save",
+ "usia": "6-12 BULAN",
+ "format": "video",
+ "caption": "Telur dan kacang nggak perlu ditunda biar anak nggak alergi. Kata AAP, menunda makanan pemicu alergi nggak ada manfaatnya. Kenalin dari awal MPASI (6 bulan), sedikit dulu, terus kasih rutin. Kacang selalu dalam bentuk selai yang dicampur ke makanan, jangan utuh karena bisa bikin tersedak.\n\nYang beneran harus nunggu: madu, sampai umur 1 tahun, termasuk yang dicampur ke makanan. Risikonya botulisme pada bayi.\n\nMuncul ruam, muntah, atau diare setelah makan sesuatu? Stop dulu dan tanya dokter. Anak dengan eksim berat atau pernah alergi makanan: tanya dokter anak dulu sebelum mulai.\n\nDi rumahmu, telur dikenalin umur berapa?\n\nSumber: AAP (healthychildren.org), California Department of Public Health\n\n#mpasi #mpasi6bulan #alergimakanan #SeriMPASI",
+ "first_comment": "Di rumahmu, telur dikenalin umur berapa? 👇",
+ "slides": [],
+ "video": {
+  "tool": "motion/ (Remotion) AlergiMpasi",
+  "voice": "eleven_v3 TemanTumbuh Mama, natural, 1.1x",
+  "test": "Test F video arm, feeding pair (vs Air putih carousel)"
+ },
+ "sources": [
+  "AAP healthychildren.org, When to introduce egg, peanut butter and other common food allergens: no benefit to delaying allergenic foods. Keep them in the diet routinely. Never whole peanuts. Severe eczema or a prior food reaction: talk with the pediatrician first. https://healthychildren.org/English/healthy-living/nutrition/Pages/when-to-introduce-egg-peanut-butter-and-other-common-food-allergens-to-your-baby-food-allergy-prevention-tips.aspx",
+  "California Department of Public Health, Infant Botulism Treatment and Prevention Program: do not feed honey to infants under 12 months. https://www.cdph.ca.gov/Programs/cls/idld/ibtpp/Pages/When-to-Avoid-Honey.aspx"
+ ]
+}

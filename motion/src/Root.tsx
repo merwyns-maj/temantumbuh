@@ -1,5 +1,9 @@
 import {Composition} from 'remotion';
 import {AsipMl, asipDuration} from './AsipMl';
+import {AlergiMpasi, alergiDuration} from './AlergiMpasi';
 export const RemotionRoot = () => (
-  <Composition id="AsipMl" component={AsipMl} durationInFrames={asipDuration()} fps={30} width={1080} height={1920} />
+  <>
+    <Composition id="AsipMl" component={AsipMl} durationInFrames={asipDuration()} fps={30} width={1080} height={1920} />
+    <Composition id="AlergiMpasi" component={AlergiMpasi} durationInFrames={alergiDuration()} fps={30} width={1080} height={1920} />
+  </>
 );
