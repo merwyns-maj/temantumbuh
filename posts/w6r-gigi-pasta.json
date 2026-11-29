@@ -1,0 +1,61 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "6-12 BULAN",
+ "tiktok_title": "Pasta gigi bayi cukup sebutir beras. Contekan gigi pertama dari AAP",
+ "caption": "Pasta gigi buat bayi cukup seukuran butir beras, dan pilih yang ada fluoride-nya. Mulai sikat sejak gigi pertama muncul, 2 kali sehari, yang terakhir sebelum tidur. Gigi pertama biasanya muncul umur 6-12 bulan.\n\nSatu lagi: demam 38°C ke atas bukan karena tumbuh gigi. Kalau demam, cek ke dokter ya.\n\nAnakmu sikat gigi pertama kali umur berapa?\n\nSumber: American Academy of Pediatrics (healthychildren.org)\n\n#tumbuhgigi #gigianak #pastagigianak #bayi #SeriAnakPintar",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "GIGI PERTAMA",
+   "lines": [
+    "PASTA GIGI",
+    "BAYI CUKUP",
+    "SEBUTIR BERAS."
+   ],
+   "accent": 2,
+   "sub": "Pakai yang ada fluoride-nya, kata AAP.",
+   "hero": "w6r-gigi-sikat"
+  },
+  {
+   "type": "cheat",
+   "kicker": "CONTEKAN",
+   "title": "Contekan gigi pertama:",
+   "rows": [
+    {
+     "text": "Muncul 6-12 bulan",
+     "small": "Biasanya gigi bawah depan",
+     "art": "w2n-gigi-muncul"
+    },
+    {
+     "text": "Ngiler dan gigit-gigit",
+     "small": "Gusinya bengkak, rewel dikit",
+     "art": "w2n-gigi-tanda"
+    },
+    {
+     "text": "Sikat sejak gigi pertama",
+     "small": "Pasta fluoride sebutir beras",
+     "art": "w2n-gigi-sikat"
+    },
+    {
+     "text": "Ke dokter gigi",
+     "small": "Sebelum ulang tahun pertama",
+     "art": "w2n-gigi-dokter"
+    }
+   ],
+   "note": "Sikat 2x sehari, yang terakhir sebelum tidur"
+  },
+  {
+   "type": "cta",
+   "headline": "Sebutir beras, 2x sehari.",
+   "accent": "Mulai dari gigi pertama.",
+   "pill": "SIMPAN BUAT GIGI PERTAMA",
+   "sub2": "Demam 38°C ke atas bukan dari tumbuh gigi. Cek ke dokter ya.",
+   "source": "Sumber: American Academy of Pediatrics (healthychildren.org)",
+   "disclaimer": true,
+   "mascot": "hore"
+  }
+ ],
+ "first_comment": "Anakmu sikat gigi pertama kali umur berapa? 👇",
+ "recut_of": "w2n-gigi-pertama (3 Nov, 25,427 views)"
+}
