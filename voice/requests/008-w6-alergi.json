@@ -1,0 +1,14 @@
+[
+ {
+  "type": "tts",
+  "text": "[excited] Eh, telur ditunda biar nggak alergi? Justru jangan! Jadi gini... AAP bilang, nunda makanan pemicu alergi itu nggak ada manfaatnya. Telur dan kacang boleh dari awal MPASI, umur enam bulan. Kasih sedikit dulu, terus rutin. Kacangnya dalam bentuk selai, jangan utuh, biar nggak tersedak. Yang beneran harus nunggu cuma satu: madu. Jangan sebelum umur satu tahun, ya, dicampur ke makanan juga jangan. Muncul ruam atau muntah? Stop dulu, tanya dokter. [cheerfully] Simpan, ya!",
+  "voice_id": "Nw5xnsRTP8ISIAlgGom9",
+  "out": "w6-alergi-mama.mp3",
+  "model_id": "eleven_v3",
+  "language_code": "id",
+  "timestamps": true,
+  "settings": {
+   "stability": 0.5
+  }
+ }
+]

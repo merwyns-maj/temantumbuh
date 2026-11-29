@@ -1,0 +1,88 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "0-18 BULAN",
+ "tiktok_title": "Duduk, merangkak, jalan umur berapa? Rentang normal dari WHO",
+ "caption": "Duduk, merangkak, jalan: umur berapa normalnya? Rentangnya lebar banget. Dari studi WHO di 6 negara, anak sehat bisa duduk sendiri di umur 4-9 bulan, merangkak 5-13,5 bulan, dan jalan sendiri 8-17,5 bulan. Sekitar 4 dari 100 anak bahkan nggak pernah merangkak, langsung jalan, dan itu normal.\n\nYang perlu dicek ke dokter anak atau posyandu: umur 9 bulan belum bisa duduk tanpa dipegangin, umur 18 bulan belum jalan sendiri, atau kemampuan yang udah bisa malah hilang lagi.\n\nAnakmu mulai jalan umur berapa?\n\nSumber: WHO Motor Development Study (2006), CDC\n\n#tumbuhkembang #bayi #milestonebayi #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Anakmu mulai jalan umur berapa? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "DUDUK, MERANGKAK, JALAN",
+   "lines": [
+    "NGGAK",
+    "MERANGKAK?",
+    "BISA NORMAL."
+   ],
+   "accent": 2,
+   "sub": "Rentang umurnya lebar, kata WHO.",
+   "hero": "w6a-motorik"
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "RENTANG NORMAL (WHO)",
+   "title": "Umur berapa biasanya bisa?",
+   "rows": [
+    [
+     "Duduk sendiri",
+     "4-9 bulan"
+    ],
+    [
+     "Berdiri dipegangin",
+     "5-11 bulan"
+    ],
+    [
+     "Merangkak",
+     "5-13,5 bulan"
+    ],
+    [
+     "Jalan dititah",
+     "6-14 bulan"
+    ],
+    [
+     "Berdiri sendiri",
+     "7-17 bulan"
+    ],
+    [
+     "Jalan sendiri",
+     "8-17,5 bulan"
+    ]
+   ],
+   "note": "Sekitar 4 dari 100 anak nggak pernah merangkak, langsung jalan. Itu normal."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KAPAN DICEK",
+   "title": "Cek ke dokter atau posyandu kalau:",
+   "rows": [
+    [
+     "9 bulan",
+     "belum bisa duduk tanpa dipegangin"
+    ],
+    [
+     "18 bulan",
+     "belum bisa jalan sendiri"
+    ],
+    [
+     "Umur berapa pun",
+     "kemampuan yang udah bisa, hilang lagi"
+    ]
+   ],
+   "note": "Bawa buku KIA, biar perkembangannya bisa dicek bareng."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan buat dicek tiap bulan.",
+   "accent": "Tiap anak punya jadwalnya sendiri.",
+   "pill": "SIMPAN BUAT CEK NANTI",
+   "sub2": "Ragu? Tanya dokter anak atau kader posyandu.",
+   "source": "Sumber: WHO Motor Development Study (2006), CDC",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "WHO Multicentre Growth Reference Study Group (2006), WHO Motor Development Study: windows of achievement for six gross motor development milestones. Acta Paediatrica Suppl 450:86-95. 1st-99th percentile: sitting without support 3.8-9.2 mo, standing with assistance 4.8-11.4, hands-and-knees crawling 5.2-13.5, walking with assistance 5.9-13.7, standing alone 6.9-16.9, walking alone 8.2-17.6. 4.3% did not crawl. https://www.rti.org/publication/motor-development-study-windows-achievement-six-gross-motor-development-milestones",
+  "CDC Learn the Signs. Act Early (2022 milestones): 9 months sits without support. 18 months walks without holding on. act early if a child loses skills they once had. https://www.cdc.gov/act-early/"
+ ]
+}
