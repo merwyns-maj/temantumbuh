@@ -1,1 +1,1 @@
-tts: w6-alergi-mama.mp3 703886 bytes
+tts: w6-gigi-mama.mp3 509117 bytes
