@@ -1,0 +1,84 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "0-12 BULAN",
+ "tiktok_title": "Berat bayi turun di minggu pertama? Wajar. Patokan naiknya sampai 1 tahun",
+ "caption": "Berat bayi turun di minggu pertama itu wajar, bisa sampai 10% dari berat lahir. Biasanya balik lagi di umur 10-14 hari. Setelah itu patokan kasarnya: sekitar 4 bulan kira-kira 2 kali berat lahir, sekitar 1 tahun kira-kira 3 kali (healthdirect, Pemerintah Australia).\n\nTapi yang paling penting bukan angkanya, melainkan garisnya di KMS buku KIA: timbang tiap bulan dan lihat garisnya naik ikut lengkungnya. Kalau garisnya datar atau turun, atau di umur 2-3 minggu belum balik ke berat lahir, tanya dokter anak atau bidan.\n\nBerat lahir anakmu berapa?\n\nSumber: healthdirect (Pemerintah Australia), Kemenkes (buku KIA)\n\n#beratbadanbayi #bayi #kms #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Berat lahir anakmu berapa? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "BERAT BADAN BAYI",
+   "lines": [
+    "TURUN DI",
+    "MINGGU PERTAMA?",
+    "WAJAR KOK."
+   ],
+   "accent": 2,
+   "sub": "Ini patokan naiknya sampai 1 tahun.",
+   "hero": "w6b-bb"
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "PATOKAN KASAR",
+   "title": "Berat bayi, biasanya:",
+   "rows": [
+    [
+     "Minggu 1",
+     "turun, bisa sampai 10%"
+    ],
+    [
+     "10-14 hari",
+     "balik ke berat lahir"
+    ],
+    [
+     "Sekitar 4 bulan",
+     "kira-kira 2x berat lahir"
+    ],
+    [
+     "Sekitar 1 tahun",
+     "kira-kira 3x berat lahir"
+    ]
+   ],
+   "note": "Contoh: lahir 3 kg, sekitar 4 bulan kira-kira 6 kg, sekitar 1 tahun kira-kira 9 kg."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "YANG LEBIH PENTING",
+   "title": "Lihat garisnya di KMS:",
+   "rows": [
+    [
+     "Timbang tiap bulan",
+     "di posyandu atau dokter"
+    ],
+    [
+     "Garisnya naik",
+     "ikut lengkung di KMS"
+    ],
+    [
+     "Datar atau turun",
+     "tanya dokter anak atau bidan"
+    ],
+    [
+     "2-3 minggu",
+     "belum balik berat lahir? Periksa"
+    ]
+   ],
+   "note": "Bawa buku KIA tiap kali timbang."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan buat hari timbang.",
+   "accent": "Tiap bayi punya garisnya sendiri.",
+   "pill": "SIMPAN BUAT HARI TIMBANG",
+   "sub2": "Ragu sama angkanya? Tanya dokter anak atau bidan.",
+   "source": "Sumber: healthdirect (Pemerintah Australia), Kemenkes (buku KIA)",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "healthdirect Australia, How your baby gains weight: babies can lose up to 10% of birth weight in the first week, regain it by about 10-14 days, about double birth weight by about 4 months, about triple by around 12 months. https://healthdirect.gov.au/how-your-baby-gains-weight",
+  "Kemenkes, Buku KIA: weigh monthly and read the KMS growth line."
+ ]
+}

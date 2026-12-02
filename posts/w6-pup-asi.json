@@ -1,0 +1,84 @@
+{
+ "series": "ibu",
+ "job": "save",
+ "usia": "0-6 BULAN",
+ "tiktok_title": "Bayi ASI nggak pup 5 hari? Bisa normal. Contekan pup bayi ASI",
+ "caption": "Bayi ASI nggak pup beberapa hari, bahkan sampai seminggu, bisa normal setelah umur sekitar 3-6 minggu (AAP). Syaratnya: dia masih lahap nyusu, berat badannya naik, dan pupnya tetap lembek waktu keluar.\n\nDi minggu-minggu awal beda cerita: pup bayi ASI biasanya sering, bisa tiap habis nyusu. Mekonium yang hitam dan lengket di hari 1-2 lalu berubah jadi kuning lembek dengan butir kecil.\n\nKe dokter kalau pupnya keras atau kering, ada darah, bayi kelihatan sakit (demam, muntah, diare), atau popok basahnya sedikit.\n\nAnakmu paling lama nggak pup berapa hari?\n\nSumber: American Academy of Pediatrics (healthychildren.org)\n\n#pupbayi #asieksklusif #newborn #parentingindonesia #SeriIbu",
+ "first_comment": "Anakmu paling lama nggak pup berapa hari? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "PUP BAYI ASI",
+   "lines": [
+    "NGGAK PUP",
+    "5 HARI?",
+    "BISA NORMAL."
+   ],
+   "accent": 2,
+   "sub": "Asal masih lahap nyusu dan pupnya lembek.",
+   "hero": "w6b-pup"
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "NORMALNYA",
+   "title": "Pup bayi ASI:",
+   "rows": [
+    [
+     "Hari 1-2",
+     "mekonium: hitam, lengket"
+    ],
+    [
+     "Setelah itu",
+     "kuning, lembek, ada butir kecil"
+    ],
+    [
+     "Minggu awal",
+     "sering, bisa tiap habis nyusu"
+    ],
+    [
+     "Sekitar 3-6 minggu",
+     "bisa jarang, kadang seminggu sekali"
+    ]
+   ],
+   "note": "Jarang pup itu wajar kalau dia lahap nyusu, berat badannya naik, dan pupnya tetap lembek."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KAPAN KE DOKTER",
+   "title": "Periksa kalau:",
+   "rows": [
+    [
+     "Keras atau kering",
+     "bayi mengejan kesakitan"
+    ],
+    [
+     "Ada darah",
+     "di pup atau popok"
+    ],
+    [
+     "Kelihatan sakit",
+     "demam, muntah, atau diare"
+    ],
+    [
+     "Popok basah sedikit",
+     "pipisnya jarang"
+    ]
+   ],
+   "note": "Ragu? Foto popoknya, bawa pas periksa."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan biar nggak panik.",
+   "accent": "Jarang pup belum tentu sembelit.",
+   "pill": "SIMPAN BUAT CEK POPOK",
+   "sub2": "Minggu-minggu awal pupnya jarang? Tanya bidan atau dokter anak.",
+   "source": "Sumber: American Academy of Pediatrics (healthychildren.org)",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "AAP healthychildren.org, Baby's first days: bowel movements and urination. https://healthychildren.org/English/ages-stages/baby/Pages/babys-first-days-bowel-movements-and-urination.aspx",
+  "AAP healthychildren.org, Pooping by the numbers: after the first weeks some breastfed babies poop only once a week. Call if hard, dry, bloody, painful, or the baby seems sick. https://healthychildren.org/English/ages-stages/baby/Pages/Pooping-By-the-Numbers.aspx"
+ ]
+}
