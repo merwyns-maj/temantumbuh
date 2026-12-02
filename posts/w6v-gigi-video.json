@@ -1,0 +1,18 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "6-36 BULAN",
+ "format": "video",
+ "caption": "Urutan gigi susu bikin banyak orang tua kaget: geraham pertama biasanya tumbuh duluan sebelum taring. Patokan dari American Dental Association: gigi seri bawah 6-10 bulan, gigi seri lainnya 8-16 bulan, geraham pertama 13-19 bulan, taring 16-23 bulan, geraham belakang 23-33 bulan. Totalnya 20 gigi.\n\nRentangnya lebar, jadi agak telat masih normal. Ke dokter gigi pertama kali sebelum ulang tahun pertama (AAP).\n\nGigi anakmu sekarang udah berapa?\n\nSumber: American Dental Association (MouthHealthy), AAP\n\n#tumbuhgigi #gigianak #bayi #SeriAnakPintar",
+ "first_comment": "Gigi anakmu sekarang udah berapa? 👇",
+ "slides": [],
+ "video": {
+  "tool": "motion/ (Remotion) GigiUrutan",
+  "voice": "eleven_v3 TemanTumbuh Mama, natural, 1.2x",
+  "test": "Test F video arm, milestones pair (vs Motorik carousel)"
+ },
+ "sources": [
+  "ADA MouthHealthy primary tooth development chart: lower central incisors 6-10 mo, upper central 8-12, upper lateral 9-13, lower lateral 10-16, first molars 13-19 (upper) and 14-18 (lower), canines 16-22 (upper) and 17-23 (lower), second molars 25-33 (upper) and 23-31 (lower). https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf",
+  "AAP: first dental visit by the first birthday."
+ ]
+}

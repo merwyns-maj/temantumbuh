@@ -590,5 +590,29 @@
   "trust": 5,
   "fresh": 4,
   "note": "Counter-intuitive hook (jangan ditunda); honey is the one real wait."
+ },
+ "w6-bb-naik": {
+  "hook": 4,
+  "job": 5,
+  "relief": 5,
+  "trust": 5,
+  "fresh": 3,
+  "note": "Turun 10% wajar; 2x/3x rule plus KMS line."
+ },
+ "w6-pup-asi": {
+  "hook": 5,
+  "job": 5,
+  "relief": 5,
+  "trust": 5,
+  "fresh": 4,
+  "note": "Counter-intuitive and anxious topic; clear red flags."
+ },
+ "w6v-gigi-video": {
+  "hook": 5,
+  "job": 4,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 4,
+  "note": "Molars before canines surprise; sequel to the Gigi pertama hit."
  }
 }
