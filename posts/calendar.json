@@ -1161,26 +1161,29 @@
    "slot": "19:00",
    "slug": "w6-air-putih",
    "format": "carousel",
-   "status": "scheduled",
+   "status": "terbit",
    "tebar_post_id": "7634a323-6053-4741-83a0-dda61680274d",
-   "note": "Test F carousel arm, feeding pair"
+   "note": "Test F carousel arm, feeding pair",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7713934750683122945"
   },
   {
    "date": "2026-12-01",
    "slot": "19:00",
    "slug": "w6v-alergi-video",
    "format": "video",
-   "status": "scheduled",
+   "status": "terbit",
    "tebar_post_id": "ce964812-aa53-418e-9354-84b3efc8427e",
-   "note": "Test F video arm, feeding pair, AI label on"
+   "note": "Test F video arm, feeding pair, AI label on",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7714304510012919048"
   },
   {
    "date": "2026-12-02",
    "slot": "19:00",
    "slug": "w6-motorik",
    "format": "carousel",
-   "status": "approved, upload on 30 Nov",
-   "note": "Test F carousel arm, milestones pair"
+   "status": "terbit late (20:27, slot was 19:00: scheduling step missed on 30 Nov)",
+   "note": "Test F carousel arm, milestones pair",
+   "tebar_post_id": "7bf8f15a-06af-44f2-a6be-94e834af6180"
   },
   {
    "date": "2026-11-29",
