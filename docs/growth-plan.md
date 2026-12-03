@@ -231,6 +231,8 @@ Run it across all posts, add the table to the weekly review, and feed it into th
 
 **Audience:** babies under 2. Motorik comments point to children of about 6 to 15 months.
 
+**Cadence (Merwyn, 3 Dec):** back to 2 posts a day. 12:00 is a re-cut of a past winner (Sun 6 Gigi pasta, approved; Mon 7 Growth spurt; Tue 8 Kolik 3-3-3; Wed 9 ASIP hitung stok). 19:00 is the new lookup post.
+
 **Mix:** all carousels with a number or age on the cover. Videos are paused until the gigi video (Sat 5) result is in. ASIP video got 172 views and the allergen video 136, against Motorik's 8k+ in one day.
 
 **Value posts**
