@@ -226,3 +226,35 @@ Run it across all posts, add the table to the weekly review, and feed it into th
   - Put the exact search phrase on the cover and in the caption's first line.
 
 **Until the mini PC is ready:** Merwyn can send screenshots of the drop-off graph for a mix of hits and flops, and Claude analyses them by hand.
+
+## 15. Plan, 6 to 12 Dec: build-up to the 12.12 affiliate series (agreed 3 Dec)
+
+**Audience:** babies under 2. Motorik comments point to children of about 6 to 15 months.
+
+**Mix:** all carousels with a number or age on the cover. Videos are paused until the gigi video (Sat 5) result is in. ASIP video got 172 views and the allergen video 136, against Motorik's 8k+ in one day.
+
+**Value posts**
+| Day | Topic | Note |
+|---|---|---|
+| Sun 6 | 18 bulan, berapa kata? | Re-cut of Kata pertama |
+| Mon 7 | Tummy time berapa menit per usia | WHO |
+| Tue 8 | Tekstur MPASI per usia | |
+| Wed 9 | Jadwal imunisasi IDAI 0-18 bulan | Verify every age |
+
+**12.12 series:** affiliate posts at 19:00, posted by Merwyn from the TikTok app with the yellow basket. Value posts at 12:00.
+| Day | Affiliate post | Product | Value post at 12:00 |
+|---|---|---|---|
+| Thu 10 | Kenapa main di lantai, bukan di kasur | Firm playmat | Bantal & selimut |
+| Fri 11 | Oromotor itu apa | Board book | Sepatu pertama |
+| Sat 12 | Pasta gigi fluoride | Fluoride toothpaste with BPOM, soft brush | Gendong aman pinggul |
+
+**Payday, 25 Dec:** "Dari dot ke gelas" (straw cup) or "Stok ASIP" (storage bags and cooler).
+
+**Rules for the series**
+- No whistles. Evidence for non-speech oral motor exercises is weak (ASHA).
+- No bottles or teats (house rule, PP 28/2024).
+- One product per post. Each post names the cheap option and one thing "nggak perlu dibeli". Disclose with #iklan or "link afiliasi".
+
+**Input from Merwyn:** product screenshots from the TikTok Shop affiliate marketplace, due Mon 8 Dec.
+
+**Ads:** the Rp 200k Promote test is already running (Merwyn, 3 Dec). The affiliate posts themselves are not boosted.
