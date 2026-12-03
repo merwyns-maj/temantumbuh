@@ -1183,7 +1183,8 @@
    "format": "carousel",
    "status": "terbit late (20:27, slot was 19:00: scheduling step missed on 30 Nov)",
    "note": "Test F carousel arm, milestones pair",
-   "tebar_post_id": "7bf8f15a-06af-44f2-a6be-94e834af6180"
+   "tebar_post_id": "7bf8f15a-06af-44f2-a6be-94e834af6180",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7714697519703362823"
   },
   {
    "date": "2026-11-29",
@@ -1192,6 +1193,32 @@
    "format": "carousel",
    "status": "draft, waiting for Merwyn's ok (not posted 29 Nov)",
    "note": "re-cut of w2n-gigi-pertama"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "12:00",
+   "slug": "w6-bb-naik",
+   "format": "carousel",
+   "status": "scheduled",
+   "tebar_post_id": "465eab32-ce6b-4f95-9f30-1e88ccd7f782",
+   "note": "moved from Thu 3 (approved late)"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "19:00",
+   "slug": "w6-pup-asi",
+   "format": "carousel",
+   "status": "scheduled",
+   "tebar_post_id": "a06778d0-c4da-4400-9d14-4d7c58ed0125"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "19:00",
+   "slug": "w6v-gigi-video",
+   "format": "video",
+   "status": "scheduled",
+   "tebar_post_id": "858a7354-900e-44f8-ba64-a8ce4a3c96a1",
+   "note": "AI label on"
   }
  ],
  "backlog": [
