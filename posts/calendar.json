@@ -1199,17 +1199,19 @@
    "slot": "12:00",
    "slug": "w6-bb-naik",
    "format": "carousel",
-   "status": "scheduled",
+   "status": "terbit",
    "tebar_post_id": "465eab32-ce6b-4f95-9f30-1e88ccd7f782",
-   "note": "moved from Thu 3 (approved late)"
+   "note": "moved from Thu 3 (approved late)",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7715309868202151189"
   },
   {
    "date": "2026-12-04",
    "slot": "19:00",
    "slug": "w6-pup-asi",
    "format": "carousel",
-   "status": "scheduled",
-   "tebar_post_id": "a06778d0-c4da-4400-9d14-4d7c58ed0125"
+   "status": "terbit",
+   "tebar_post_id": "a06778d0-c4da-4400-9d14-4d7c58ed0125",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/photo/7715418446468779285"
   },
   {
    "date": "2026-12-05",
