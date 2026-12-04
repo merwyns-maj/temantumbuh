@@ -614,5 +614,61 @@
   "trust": 5,
   "fresh": 4,
   "note": "Molars before canines surprise; sequel to the Gigi pertama hit."
+ },
+ "w7-18bln-kata": {
+  "hook": 5,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 3,
+  "note": "Re-cut of Kata pertama with the 18-month number on the cover; speech interest is high."
+ },
+ "w7-tummy-menit": {
+  "hook": 4,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 3,
+  "note": "WHO 30 minutes; sets up the playmat post."
+ },
+ "w7-tekstur-mpasi": {
+  "hook": 4,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 3,
+  "note": "Texture and meals per age from WHO; lookup table."
+ },
+ "w7-imunisasi": {
+  "hook": 5,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 4,
+  "note": "Kemenkes program schedule, free; high search demand."
+ },
+ "w7r-growth-spurt": {
+  "hook": 4,
+  "job": 4,
+  "relief": 5,
+  "trust": 5,
+  "fresh": 2,
+  "note": "Re-cut, number on the cover."
+ },
+ "w7r-kolik": {
+  "hook": 4,
+  "job": 4,
+  "relief": 5,
+  "trust": 5,
+  "fresh": 2,
+  "note": "Re-cut, rule of 3 on the cover."
+ },
+ "w7r-asip-stok": {
+  "hook": 5,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 2,
+  "note": "Re-cut of the 19k hit, per-hour formula on the cover."
  }
 }

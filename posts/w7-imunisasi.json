@@ -1,0 +1,83 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "0-18 BULAN",
+ "tiktok_title": "Jadwal imunisasi 0-18 bulan dari Kemenkes. Simpan, cocokkan sama buku KIA",
+ "caption": "Ini jadwal imunisasi rutin program pemerintah (Kemenkes, 2024), yang bisa didapat gratis di puskesmas dan posyandu:\n\nLahir (kurang dari 24 jam): Hepatitis B. 1 bulan: BCG dan polio tetes. 2 dan 3 bulan: DPT-HB-Hib, polio, PCV, rotavirus. 4 bulan: DPT-HB-Hib, polio, IPV, rotavirus. 9 bulan: campak rubela (MR) dan IPV kedua. 10 bulan: JE, khusus daerah tertentu. 12 bulan: PCV lanjutan. 18 bulan: DPT-HB-Hib dan MR lanjutan.\n\nIDAI juga punya jadwal yang lebih lengkap, termasuk imunisasi tambahan. Tanya dokter anak soal itu. Telat jadwal? Tanya puskesmas atau dokter, biasanya bisa dikejar.\n\nAnakmu sekarang lagi di jadwal yang mana?\n\nSumber: Keputusan Menteri Kesehatan HK.01.07/MENKES/1098/2024\n\n#imunisasi #jadwalimunisasi #bayi #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Anakmu sekarang lagi di jadwal yang mana? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "IMUNISASI",
+   "lines": [
+    "IMUNISASI",
+    "0-18 BULAN:",
+    "INI JADWALNYA."
+   ],
+   "accent": 2,
+   "sub": "Program Kemenkes, gratis di puskesmas.",
+   "hero": "w7-imunisasi"
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "0-4 BULAN",
+   "title": "Jadwal rutin:",
+   "rows": [
+    [
+     "Lahir (<24 jam)",
+     "Hepatitis B"
+    ],
+    [
+     "1 bulan",
+     "BCG, polio tetes"
+    ],
+    [
+     "2 dan 3 bulan",
+     "DPT-HB-Hib, polio, PCV, rotavirus"
+    ],
+    [
+     "4 bulan",
+     "DPT-HB-Hib, polio, IPV, rotavirus"
+    ]
+   ],
+   "note": "Polio tetes pertama bisa dari lahir sampai 1 bulan."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "9-18 BULAN",
+   "title": "Lanjutannya:",
+   "rows": [
+    [
+     "9 bulan",
+     "campak rubela (MR), IPV kedua"
+    ],
+    [
+     "10 bulan",
+     "JE, khusus daerah tertentu"
+    ],
+    [
+     "12 bulan",
+     "PCV lanjutan"
+    ],
+    [
+     "18 bulan",
+     "DPT-HB-Hib dan MR lanjutan"
+    ]
+   ],
+   "note": "Telat jadwal? Tanya puskesmas atau dokter, biasanya bisa dikejar."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan, cocokkan sama buku KIA.",
+   "accent": "Imunisasi tambahan, tanya dokter anak.",
+   "pill": "SIMPAN BUAT HARI IMUNISASI",
+   "sub2": "IDAI punya jadwal yang lebih lengkap, termasuk imunisasi tambahan.",
+   "source": "Sumber: Kepmenkes HK.01.07/MENKES/1098/2024",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "Keputusan Menteri Kesehatan HK.01.07/MENKES/1098/2024 tentang Jenis dan Jadwal Imunisasi Program, lampiran imunisasi rutin: bayi Hepatitis B-0 <24 jam, BCG 1 bulan, b-OPV 0-1/2/3/4 bulan, DPT-HB-Hib 2/3/4 bulan, PCV 2/3 bulan, RV 2/3/4 bulan, IPV 4 dan 9 bulan, MR 9 bulan, JE 10 bulan (daerah tertentu). Baduta: PCV 12 bulan, DPT-HB-Hib 18 bulan, MR 18 bulan. https://jdih.kemkes.go.id/storage/documents/pdfs/2024kepmenkes1098.pdf"
+ ]
+}

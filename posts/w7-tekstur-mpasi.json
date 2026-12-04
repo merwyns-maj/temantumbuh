@@ -1,0 +1,79 @@
+{
+ "series": "mpasi",
+ "job": "save",
+ "usia": "6-23 BULAN",
+ "tiktok_title": "Tekstur MPASI per usia: 6, 8, 12 bulan. Patokan WHO",
+ "caption": "Tekstur MPASI naiknya bertahap. Kata WHO: mulai 6 bulan makanan lumat, dihaluskan, atau setengah padat. Mulai 8 bulan kebanyakan bayi udah bisa finger food, makanan yang bisa dia pegang sendiri. Mulai 12 bulan kebanyakan anak udah bisa makan makanan keluarga, dipotong kecil.\n\nFrekuensinya: 6-8 bulan 2-3 kali makan sehari, 9-11 bulan 3-4 kali, 12-23 bulan 3-4 kali, plus 1-2 camilan sesuai laparnya. ASI tetap lanjut.\n\nAnakmu sekarang di tekstur yang mana?\n\nSumber: WHO\n\n#mpasi #mpasi6bulan #teksturmpasi #parentingindonesia #SeriMPASI",
+ "first_comment": "Anakmu sekarang di tekstur yang mana? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "TEKSTUR MPASI",
+   "lines": [
+    "6, 8, 12 BULAN:",
+    "TEKSTUR MPASI",
+    "NAIK BERTAHAP."
+   ],
+   "accent": 0,
+   "sub": "Ini patokan WHO, plus berapa kali makan.",
+   "hero": "w2n-porsi-mpasi"
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "TEKSTUR (WHO)",
+   "title": "Mulai umur:",
+   "rows": [
+    [
+     "6 bulan",
+     "lumat, dihaluskan, setengah padat"
+    ],
+    [
+     "8 bulan",
+     "finger food yang bisa dia pegang"
+    ],
+    [
+     "12 bulan",
+     "makanan keluarga, dipotong kecil"
+    ]
+   ],
+   "note": "Naiknya bertahap, ikuti kemampuan dia."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "BERAPA KALI (WHO)",
+   "title": "Makan sehari:",
+   "rows": [
+    [
+     "6-8 bulan",
+     "2-3 kali"
+    ],
+    [
+     "9-11 bulan",
+     "3-4 kali"
+    ],
+    [
+     "12-23 bulan",
+     "3-4 kali"
+    ],
+    [
+     "Camilan",
+     "1-2 kali, sesuai lapar"
+    ]
+   ],
+   "note": "ASI tetap lanjut."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan buat tiap naik tekstur.",
+   "accent": "Tiap anak punya temponya sendiri.",
+   "pill": "SIMPAN BUAT PATOKAN MPASI",
+   "sub2": "Sering tersedak atau susah naik tekstur? Tanya dokter anak.",
+   "source": "Sumber: WHO",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "WHO, Child health: recommended food for the very early years (Q&A): pureed, mashed and semi-solid foods from 6 months. from 8 months most infants can eat finger foods. from 12 months most children can eat family foods. 2-3 meals a day at 6-8 months, 3-4 at 9-11 months, 3-4 meals at 12-23 months, plus 1-2 snacks. https://www.who.int/news-room/questions-and-answers/item/child-health-recommended-food-for-the-very-early-years"
+ ]
+}

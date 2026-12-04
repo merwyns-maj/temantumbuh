@@ -1,0 +1,84 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "0-12 BULAN",
+ "tiktok_title": "Tummy time berapa menit? 30 menit sehari, dicicil. Patokan WHO",
+ "caption": "Kata WHO, bayi yang belum bisa merangkak butuh tummy time paling sedikit 30 menit sehari, dicicil dalam sesi pendek waktu dia bangun. Baru lahir? Mulai dari beberapa menit, 2-3 kali sehari (AAP). Begitu udah bisa geser, makin banyak main di lantai makin bagus. Satu lagi: jangan diikat di stroller atau kursi lebih dari 1 jam sekali duduk.\n\nBiar betah: tengkurapin di dadamu, turun ke levelnya, kasih sesuatu buat dilihat, dan berhenti kalau dia capek. Tummy time cuma pas dia bangun dan ditemenin, tidurnya tetap telentang.\n\nBayimu betah tengkurap berapa menit?\n\nSumber: WHO (2019), American Academy of Pediatrics\n\n#tummytime #newborn #stimulasibayi #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Bayimu betah tengkurap berapa menit? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "TUMMY TIME",
+   "lines": [
+    "TUMMY TIME:",
+    "30 MENIT SEHARI,",
+    "DICICIL."
+   ],
+   "accent": 1,
+   "sub": "Nggak harus sekaligus. Ini patokan WHO.",
+   "hero": "w7-tummy"
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "PER USIA",
+   "title": "Tummy time, patokannya:",
+   "rows": [
+    [
+     "Baru lahir",
+     "beberapa menit, 2-3 kali sehari"
+    ],
+    [
+     "Belum merangkak",
+     "paling sedikit 30 menit sehari"
+    ],
+    [
+     "Udah bisa geser",
+     "main di lantai, makin banyak makin bagus"
+    ],
+    [
+     "Kapan pun",
+     "jangan diikat lebih dari 1 jam"
+    ]
+   ],
+   "note": "Diikat itu termasuk stroller, kursi makan, dan gendongan."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "BIAR BETAH",
+   "title": "Coba cara ini:",
+   "rows": [
+    [
+     "Di dadamu",
+     "dia tengkurap di atas kamu"
+    ],
+    [
+     "Turun ke levelnya",
+     "tatap matanya, ajak ngobrol"
+    ],
+    [
+     "Kasih yang dilihat",
+     "mainan atau cermin bayi"
+    ],
+    [
+     "Sebentar tapi sering",
+     "stop kalau dia capek"
+    ]
+   ],
+   "note": "Cuma pas dia bangun dan ditemenin. Tidurnya tetap telentang."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan buat latihan besok.",
+   "accent": "Sedikit-sedikit juga dihitung.",
+   "pill": "SIMPAN BUAT LATIHAN",
+   "sub2": "Kirim ke pasanganmu, biar gantian nemenin.",
+   "source": "Sumber: WHO (2019), American Academy of Pediatrics",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "WHO (2019) Guidelines on physical activity, sedentary behaviour and sleep for children under 5: infants less than 1 year: physically active several times a day, particularly through interactive floor-based play. for those not yet mobile at least 30 minutes in prone position spread throughout the day while awake. not restrained for more than 1 hour at a time. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+  "AAP healthychildren.org (as in d08-tummy-time): start tummy time from the first days for a few minutes a few times a day, awake and supervised."
+ ]
+}

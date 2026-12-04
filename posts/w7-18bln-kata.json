@@ -1,0 +1,81 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "12-24 BULAN",
+ "tiktok_title": "18 bulan berapa kata harusnya? Patokan CDC dan IDAI",
+ "caption": "Umur 18 bulan, kebanyakan anak udah coba bilang 3 kata atau lebih selain \"mama\" dan \"papa\" (CDC). Di 15 bulan biasanya 1-2 kata, dan di 24 bulan mulai gabung 2 kata kayak \"mau mamam\". Daftar CDC isinya hal yang udah bisa sebagian besar anak (75%) di umur itu, jadi telat sedikit belum tentu masalah.\n\nYang perlu dicek ke dokter anak (IDAI): belum nunjuk pakai jari di 12 bulan, belum ada 1 kata yang ada artinya di 16 bulan, belum bisa 2 kata nyambung di 24 bulan, atau kemampuan ngomong yang udah ada malah hilang.\n\nAnakmu sekarang umur berapa, udah bisa berapa kata?\n\nSumber: CDC (2022), IDAI\n\n#speechdelay #anakbelumbicara #tumbuhkembang #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Anakmu sekarang umur berapa, udah bisa berapa kata? 👇",
+ "recut_of": "w3e-kata-pertama (13 Nov, 19k views)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "KATA PERTAMA",
+   "lines": [
+    "18 BULAN,",
+    "BERAPA KATA",
+    "HARUSNYA?"
+   ],
+   "accent": 2,
+   "sub": "Ini patokan CDC dan IDAI.",
+   "hero": "w3e-ocehan"
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "PATOKAN (CDC)",
+   "title": "Kebanyakan anak, di umur:",
+   "rows": [
+    [
+     "15 bulan",
+     "coba bilang 1-2 kata"
+    ],
+    [
+     "18 bulan",
+     "coba bilang 3 kata atau lebih"
+    ],
+    [
+     "24 bulan",
+     "gabung 2 kata, \"mau mamam\""
+    ]
+   ],
+   "note": "Selain \"mama\" dan \"papa\". Ini yang udah bisa 75% anak, jadi telat sedikit belum tentu masalah."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KAPAN DICEK (IDAI)",
+   "title": "Cek ke dokter anak kalau:",
+   "rows": [
+    [
+     "12 bulan",
+     "belum nunjuk pakai jari"
+    ],
+    [
+     "16 bulan",
+     "belum ada 1 kata yang ada artinya"
+    ],
+    [
+     "24 bulan",
+     "belum bisa 2 kata nyambung"
+    ],
+    [
+     "Umur berapa pun",
+     "kemampuan ngomongnya hilang"
+    ]
+   ],
+   "note": "Bawa buku KIA, minta dicek KPSP."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan buat dicek tiap bulan.",
+   "accent": "Ngobrol dan baca bareng tiap hari ya.",
+   "pill": "SIMPAN BUAT CEK NANTI",
+   "sub2": "Ragu? Tanya dokter anak, nggak usah nunggu.",
+   "source": "Sumber: CDC (2022), IDAI",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "CDC Learn the Signs. Act Early (2022): 15 months tries to say one or two words besides mama or dada. 18 months tries to say three or more words besides mama or dada. 24 months says at least two words together. Checklists show what 75% of children can do. https://cdc.gov/act-early/milestones/18-months.html",
+  "IDAI red flags for speech, as used in w2e-d29-belum-ngomong: no pointing at 12 months, no meaningful word at 16 months, no two-word phrases at 24 months, any loss of skills."
+ ]
+}
