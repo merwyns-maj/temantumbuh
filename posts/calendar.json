@@ -1187,14 +1187,6 @@
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7714697519703362823"
   },
   {
-   "date": "2026-11-29",
-   "slot": "14:30",
-   "slug": "w6r-gigi-pasta",
-   "format": "carousel",
-   "status": "draft, waiting for Merwyn's ok (not posted 29 Nov)",
-   "note": "re-cut of w2n-gigi-pertama"
-  },
-  {
    "date": "2026-12-04",
    "slot": "12:00",
    "slug": "w6-bb-naik",
@@ -1221,6 +1213,15 @@
    "status": "scheduled",
    "tebar_post_id": "858a7354-900e-44f8-ba64-a8ce4a3c96a1",
    "note": "AI label on"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "12:00",
+   "slug": "w6r-gigi-pasta",
+   "format": "carousel",
+   "status": "scheduled",
+   "tebar_post_id": "a83da572-7f4f-4996-960b-0b0c14a938bb",
+   "note": "re-cut of w2n-gigi-pertama"
   }
  ],
  "backlog": [
