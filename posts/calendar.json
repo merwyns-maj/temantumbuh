@@ -13,331 +13,6 @@
  "notes": "Revised 2026-10-17 from research/parenting-content-research.md. Each post has one job: save, send or comment.",
  "days": [
   {
-   "day": 1,
-   "date": "2026-10-26",
-   "series": "pintar",
-   "slug": "d01-udah-stimulasi",
-   "job": "send",
-   "title": "Kamu udah stimulasi anak tiap hari, cuma nggak sadar",
-   "status": "terbit",
-   "posted_wib": "2026-10-17 12:02"
-  },
-  {
-   "day": 2,
-   "date": "2026-10-27",
-   "series": "mpasi",
-   "slug": "d02-potong-makanan",
-   "job": "send",
-   "title": "Anggur, sosis, kelengkeng. Potongnya jangan bulat",
-   "status": "terbit",
-   "posted_wib": "2026-10-17 15:01"
-  },
-  {
-   "day": 3,
-   "date": "2026-10-28",
-   "series": "main",
-   "slug": "d03-mainan-dari-dapur",
-   "job": "save",
-   "title": "Masak 20 menit tanpa anak nempel di kaki",
-   "status": "terbit",
-   "via": "Metricool",
-   "posted_wib": "2026-10-19 19:00",
-   "url_tiktok": "https://www.tiktok.com/@temantumbuhid/video/7698348325602381077",
-   "url_instagram": "https://www.instagram.com/p/DerNuhylRn_/"
-  },
-  {
-   "day": 4,
-   "date": "2026-10-29",
-   "series": "pintar",
-   "slug": "d04-mitos-bayi",
-   "job": "send",
-   "title": "Bukan salah Nenek. Ilmunya aja yang udah update",
-   "status": "terbit",
-   "via": "Metricool",
-   "posted_wib": "2026-10-18 12:00",
-   "url_tiktok": "https://www.tiktok.com/@temantumbuhid/video/7697868656813853959",
-   "url_instagram": "https://www.instagram.com/p/Den4t90iOW4/"
-  },
-  {
-   "day": 5,
-   "date": "2026-10-30",
-   "series": "ayah",
-   "slug": "d05-keluhan-suami",
-   "job": "send",
-   "title": "Keluhan suami minggu pertama punya bayi (versi jujur)",
-   "status": "terbit",
-   "posted_wib": "2026-10-17 12:37"
-  },
-  {
-   "day": 6,
-   "date": "2026-10-29",
-   "series": "main",
-   "slug": "d06-main-pas-hujan",
-   "job": "save",
-   "title": "Hujan dari pagi, anak mulai manjat lemari?",
-   "status": "terbit",
-   "scheduled_wib": "2026-10-29 19:00",
-   "via": "Tebar (TikTok, Public, auto music)",
-   "tebar_post_id": "2062851f-eb04-4705-a447-c00b987ec66e",
-   "url": "https://www.tiktok.com/@temantumbuhid/video/7702058320449916212"
-  },
-  {
-   "day": 7,
-   "date": "2026-11-01",
-   "series": "ayah",
-   "slug": "d07-suami-bisa-bantu",
-   "job": "send",
-   "title": "Bukan cuma gantian gendong (sekuel hari 5)",
-   "status": "terbit",
-   "via": "Metricool",
-   "posted_wib": "2026-10-18 19:00",
-   "url_tiktok": "https://www.tiktok.com/@temantumbuhid/video/7697976897409535250",
-   "url_instagram": "https://www.instagram.com/p/Deoo6AdFSv-/"
-  },
-  {
-   "day": 8,
-   "date": "2026-10-25",
-   "series": "pintar",
-   "slug": "d08-tummy-time",
-   "job": "save",
-   "title": "Tummy time nggak harus sambil nangis",
-   "status": "disetujui (manual post)",
-   "scheduled_wib": "2026-10-25 19:00"
-  },
-  {
-   "day": 9,
-   "date": "2026-10-26",
-   "series": "mpasi",
-   "slug": "d09-protein-hewani",
-   "job": "save",
-   "title": "Bubur sayur doang belum cukup",
-   "status": "disetujui (manual post)",
-   "scheduled_wib": "2026-10-26 19:00",
-   "via": "Tebar draft 26 Oct (test)"
-  },
-  {
-   "day": 10,
-   "date": "2026-10-27",
-   "series": "main",
-   "slug": "d10-rotasi-mainan",
-   "job": "save",
-   "title": "Sebelum beli mainan baru, umpetin setengahnya",
-   "status": "terbit",
-   "scheduled_wib": "2026-10-27 19:00",
-   "via": "Tebar (TikTok, Public, auto music)",
-   "tebar_post_id": "4723a690-3a7b-4140-8419-ac292cc708f8",
-   "url": "https://www.tiktok.com/@temantumbuhid/video/7701316153880120594"
-  },
-  {
-   "day": 11,
-   "date": "2026-11-05",
-   "series": "sekolah",
-   "slug": "d11-siap-sekolah",
-   "job": "send",
-   "title": "Masuk SD nggak ada tes calistung. Terus siapin apa?",
-   "status": "terbit",
-   "via": "Metricool",
-   "posted_wib": "2026-10-19 12:00",
-   "url_tiktok": "https://www.tiktok.com/@temantumbuhid/video/7698239691383917842",
-   "url_instagram": "https://www.instagram.com/p/Deqdei_FfqQ/"
-  },
-  {
-   "day": 12,
-   "date": "2026-10-23",
-   "series": "ayah",
-   "slug": "d12-nggak-apa-apa",
-   "job": "send",
-   "title": "Kata istri: nggak apa-apa. Artinya?",
-   "status": "terbit",
-   "scheduled_wib": "2026-10-23 19:00",
-   "via": "manual TikTok 23 Oct 20:51"
-  },
-  {
-   "day": 13,
-   "date": "2026-10-28",
-   "series": "main",
-   "slug": "d13-motorik-halus",
-   "job": "save",
-   "title": "Jangan buru-buru les nulis",
-   "status": "terbit",
-   "scheduled_wib": "2026-10-28 19:00",
-   "via": "Tebar (TikTok, Public, auto music)",
-   "tebar_post_id": "3f1db9cc-c424-44f7-891e-eeb05270dbab",
-   "url": "https://www.tiktok.com/@temantumbuhid/video/7701687191654714625"
-  },
-  {
-   "day": 14,
-   "date": "2026-10-23",
-   "series": "mpasi",
-   "slug": "d14-gtm",
-   "job": "comment",
-   "title": "Anakmu GTM lagi? Cek 4 hal ini dulu",
-   "status": "terbit",
-   "scheduled_wib": "2026-10-22 19:00",
-   "via": "manual TikTok 23 Oct 01:35"
-  },
-  {
-   "day": 15,
-   "date": "2026-11-09",
-   "series": "pintar",
-   "slug": "d15-screen-time",
-   "job": "save",
-   "title": "WHO bilang maksimal 1 jam. Realitanya? Cara ngurangin tanpa perang",
-   "status": "diganti versi w2e (design v2)"
-  },
-  {
-   "day": 16,
-   "date": "2026-10-31",
-   "series": "mpasi",
-   "slug": "d16-protein-pasar",
-   "job": "save",
-   "title": "Lauk MPASI seminggu, modal murah dari pasar",
-   "status": "terbit",
-   "scheduled_wib": "2026-10-31 19:00",
-   "via": "Tebar (TikTok, Public, auto music)",
-   "tebar_post_id": "e5b3be7b-cef0-4765-ae02-2f92da4c3f2c",
-   "url": "https://www.tiktok.com/@temantumbuhid/video/7702800754519674132"
-  },
-  {
-   "day": 17,
-   "date": "2026-11-01",
-   "series": "main",
-   "slug": "d17-main-5-menit",
-   "job": "save",
-   "title": "5 ide main 5 menit tanpa persiapan",
-   "status": "terbit",
-   "scheduled_wib": "2026-11-01 19:00",
-   "via": "Tebar (TikTok, Public, auto music)",
-   "tebar_post_id": "c48157b7-3f6f-4725-bb16-f83869f7c7b4",
-   "url": "https://www.tiktok.com/@temantumbuhid/video/7703171773512174854"
-  },
-  {
-   "day": 18,
-   "date": "2026-11-12",
-   "series": "ayah",
-   "slug": "d18-hari-ayah",
-   "job": "send",
-   "title": "HARI AYAH: Anak nggak inget mainan mahal dari ayahnya. Mereka inget ini",
-   "status": "ide"
-  },
-  {
-   "day": 19,
-   "date": "2026-11-13",
-   "series": "ayah",
-   "slug": "d19-ayah-sebelum-sesudah",
-   "job": "send",
-   "title": "Ayah sebelum dan sesudah punya anak",
-   "status": "draf di backlog"
-  },
-  {
-   "day": 20,
-   "date": "2026-11-14",
-   "series": "main",
-   "slug": "d20-10-menit-pulang-kerja",
-   "job": "save",
-   "title": "Kerja seharian? 10 menit ini lebih kerasa buat anak",
-   "status": "ide"
-  },
-  {
-   "day": 21,
-   "date": "2026-11-15",
-   "series": "mpasi",
-   "slug": "d21-kirim-ke-pengasuh",
-   "job": "send",
-   "title": "Anakmu dijagain nenek atau pengasuh? Kirim slide ini ke mereka",
-   "status": "diganti versi w2e (design v2)"
-  },
-  {
-   "day": 22,
-   "date": "2026-11-16",
-   "series": "pintar",
-   "slug": "d22-jawaban-sopan",
-   "job": "save",
-   "title": "'Kok anaknya kurus?' 5 jawaban sopan buat komentar keluarga",
-   "status": "diganti versi w2e (design v2)"
-  },
-  {
-   "day": 23,
-   "date": "2026-11-17",
-   "series": "mpasi",
-   "slug": "d23-alat-mpasi",
-   "job": "send",
-   "title": "Jangan checkout dulu: alat MPASI yang kepake vs pajangan",
-   "status": "diganti versi w2e (design v2)",
-   "affiliate": "alat MPASI"
-  },
-  {
-   "day": 24,
-   "date": "2026-11-18",
-   "series": "main",
-   "slug": "d24-mainan-100-cara",
-   "job": "save",
-   "title": "Mainan murah yang bisa dimainin 100 cara",
-   "status": "diganti versi w2e (design v2)",
-   "affiliate": "balok, mainan terbuka"
-  },
-  {
-   "day": 25,
-   "date": "2026-10-30",
-   "series": "pintar",
-   "slug": "d25-ternyata-normal",
-   "job": "send",
-   "title": "Bayimu suka lempar makanan? Tenang, itu bukan nakal",
-   "status": "terbit",
-   "scheduled_wib": "2026-10-30 19:00",
-   "via": "Tebar (TikTok, Public, auto music)",
-   "tebar_post_id": "83f46a23-97c7-4583-a1dc-dd828c03f31c",
-   "design": "v2 (hero hook, big scenes, cheat sheet)",
-   "spec": "posts/d25-ternyata-normal-v2.json",
-   "url": "https://www.tiktok.com/@temantumbuhid/video/7702429647857863944"
-  },
-  {
-   "day": 26,
-   "date": "2026-11-20",
-   "series": "ayah",
-   "slug": "d26-ayah-komentator",
-   "job": "send",
-   "title": "Bingung ngobrol sama bayi? Jadi komentator bola aja",
-   "status": "ide"
-  },
-  {
-   "day": 27,
-   "date": "2026-11-21",
-   "series": "pintar",
-   "slug": "d27-buku-per-usia",
-   "job": "save",
-   "title": "Buku pertama bayi nggak harus mahal: per usia 0-3 tahun",
-   "status": "diganti versi w2e (design v2)",
-   "affiliate": "soft book, buku kontras"
-  },
-  {
-   "day": 28,
-   "date": "2026-11-22",
-   "series": "mpasi",
-   "slug": "d28-tanda-siap-mpasi",
-   "job": "save",
-   "title": "Ngiler lihat kamu makan bukan tanda siap MPASI",
-   "status": "draf lama di backlog, perlu ditulis ulang"
-  },
-  {
-   "day": 29,
-   "date": "2026-11-23",
-   "series": "pintar",
-   "slug": "d29-belum-ngomong",
-   "job": "save",
-   "title": "Anakmu 18 bulan belum ngomong? Batas yang perlu dicek, bukan ditunggu",
-   "status": "diganti versi w2e (design v2)"
-  },
-  {
-   "day": 30,
-   "date": "2026-11-24",
-   "series": "ayah",
-   "slug": "d30-istri-butuh-bantuan",
-   "job": "send",
-   "title": "Bukan cuma capek biasa: tanda istri butuh bantuan setelah melahirkan",
-   "status": "ide, wajib sumber + arahkan ke tenaga kesehatan"
-  },
-  {
    "day": "s01",
    "date": "2026-10-20",
    "series": "ayah",
@@ -361,6 +36,28 @@
    "via": "manual TikTok 21 Oct (Metricool free quota habis)"
   },
   {
+   "day": 12,
+   "date": "2026-10-23",
+   "series": "ayah",
+   "slug": "d12-nggak-apa-apa",
+   "job": "send",
+   "title": "Kata istri: nggak apa-apa. Artinya?",
+   "status": "terbit",
+   "scheduled_wib": "2026-10-23 19:00",
+   "via": "manual TikTok 23 Oct 20:51"
+  },
+  {
+   "day": 14,
+   "date": "2026-10-23",
+   "series": "mpasi",
+   "slug": "d14-gtm",
+   "job": "comment",
+   "title": "Anakmu GTM lagi? Cek 4 hal ini dulu",
+   "status": "terbit",
+   "scheduled_wib": "2026-10-22 19:00",
+   "via": "manual TikTok 23 Oct 01:35"
+  },
+  {
    "day": "e01",
    "date": "2026-10-24",
    "series": "main",
@@ -370,6 +67,72 @@
    "status": "manual (Metricool gagal: kuota habis), cek terbit",
    "scheduled_wib": "2026-10-24 09:00",
    "via": "Merwyn posts by hand on TikTok and IG Reels"
+  },
+  {
+   "day": 8,
+   "date": "2026-10-25",
+   "series": "pintar",
+   "slug": "d08-tummy-time",
+   "job": "save",
+   "title": "Tummy time nggak harus sambil nangis",
+   "status": "disetujui (manual post)",
+   "scheduled_wib": "2026-10-25 19:00"
+  },
+  {
+   "day": "i01",
+   "date": "2026-10-25",
+   "series": "pintar",
+   "slug": "i01-kenalan-tunas",
+   "format": "video",
+   "job": "comment",
+   "title": "Video: Halo, aku Tunas (kenalan + 3 seri), untuk di-pin",
+   "status": "disetujui (manual post)",
+   "scheduled_wib": "2026-10-25 siang (sebelum 19:00)",
+   "via": "manual TikTok + IG Reels"
+  },
+  {
+   "day": 1,
+   "date": "2026-10-26",
+   "series": "pintar",
+   "slug": "d01-udah-stimulasi",
+   "job": "send",
+   "title": "Kamu udah stimulasi anak tiap hari, cuma nggak sadar",
+   "status": "terbit",
+   "posted_wib": "2026-10-17 12:02"
+  },
+  {
+   "day": 9,
+   "date": "2026-10-26",
+   "series": "mpasi",
+   "slug": "d09-protein-hewani",
+   "job": "save",
+   "title": "Bubur sayur doang belum cukup",
+   "status": "disetujui (manual post)",
+   "scheduled_wib": "2026-10-26 19:00",
+   "via": "Tebar draft 26 Oct (test)"
+  },
+  {
+   "day": 2,
+   "date": "2026-10-27",
+   "series": "mpasi",
+   "slug": "d02-potong-makanan",
+   "job": "send",
+   "title": "Anggur, sosis, kelengkeng. Potongnya jangan bulat",
+   "status": "terbit",
+   "posted_wib": "2026-10-17 15:01"
+  },
+  {
+   "day": 10,
+   "date": "2026-10-27",
+   "series": "main",
+   "slug": "d10-rotasi-mainan",
+   "job": "save",
+   "title": "Sebelum beli mainan baru, umpetin setengahnya",
+   "status": "terbit",
+   "scheduled_wib": "2026-10-27 19:00",
+   "via": "Tebar (TikTok, Public, auto music)",
+   "tebar_post_id": "4723a690-3a7b-4140-8419-ac292cc708f8",
+   "url": "https://www.tiktok.com/@temantumbuhid/video/7701316153880120594"
   },
   {
    "day": "v01",
@@ -385,6 +148,58 @@
    "via": "TikTok only, Test A"
   },
   {
+   "day": 3,
+   "date": "2026-10-28",
+   "series": "main",
+   "slug": "d03-mainan-dari-dapur",
+   "job": "save",
+   "title": "Masak 20 menit tanpa anak nempel di kaki",
+   "status": "terbit",
+   "via": "Metricool",
+   "posted_wib": "2026-10-19 19:00",
+   "url_tiktok": "https://www.tiktok.com/@temantumbuhid/video/7698348325602381077",
+   "url_instagram": "https://www.instagram.com/p/DerNuhylRn_/"
+  },
+  {
+   "day": 13,
+   "date": "2026-10-28",
+   "series": "main",
+   "slug": "d13-motorik-halus",
+   "job": "save",
+   "title": "Jangan buru-buru les nulis",
+   "status": "terbit",
+   "scheduled_wib": "2026-10-28 19:00",
+   "via": "Tebar (TikTok, Public, auto music)",
+   "tebar_post_id": "3f1db9cc-c424-44f7-891e-eeb05270dbab",
+   "url": "https://www.tiktok.com/@temantumbuhid/video/7701687191654714625"
+  },
+  {
+   "day": 4,
+   "date": "2026-10-29",
+   "series": "pintar",
+   "slug": "d04-mitos-bayi",
+   "job": "send",
+   "title": "Bukan salah Nenek. Ilmunya aja yang udah update",
+   "status": "terbit",
+   "via": "Metricool",
+   "posted_wib": "2026-10-18 12:00",
+   "url_tiktok": "https://www.tiktok.com/@temantumbuhid/video/7697868656813853959",
+   "url_instagram": "https://www.instagram.com/p/Den4t90iOW4/"
+  },
+  {
+   "day": 6,
+   "date": "2026-10-29",
+   "series": "main",
+   "slug": "d06-main-pas-hujan",
+   "job": "save",
+   "title": "Hujan dari pagi, anak mulai manjat lemari?",
+   "status": "terbit",
+   "scheduled_wib": "2026-10-29 19:00",
+   "via": "Tebar (TikTok, Public, auto music)",
+   "tebar_post_id": "2062851f-eb04-4705-a447-c00b987ec66e",
+   "url": "https://www.tiktok.com/@temantumbuhid/video/7702058320449916212"
+  },
+  {
    "day": "v02",
    "date": "2026-10-29",
    "series": "pintar",
@@ -397,16 +212,68 @@
    "via": "TikTok only, Test A"
   },
   {
-   "day": "i01",
-   "date": "2026-10-25",
+   "day": 5,
+   "date": "2026-10-30",
+   "series": "ayah",
+   "slug": "d05-keluhan-suami",
+   "job": "send",
+   "title": "Keluhan suami minggu pertama punya bayi (versi jujur)",
+   "status": "terbit",
+   "posted_wib": "2026-10-17 12:37"
+  },
+  {
+   "day": 25,
+   "date": "2026-10-30",
    "series": "pintar",
-   "slug": "i01-kenalan-tunas",
-   "format": "video",
-   "job": "comment",
-   "title": "Video: Halo, aku Tunas (kenalan + 3 seri), untuk di-pin",
-   "status": "disetujui (manual post)",
-   "scheduled_wib": "2026-10-25 siang (sebelum 19:00)",
-   "via": "manual TikTok + IG Reels"
+   "slug": "d25-ternyata-normal",
+   "job": "send",
+   "title": "Bayimu suka lempar makanan? Tenang, itu bukan nakal",
+   "status": "terbit",
+   "scheduled_wib": "2026-10-30 19:00",
+   "via": "Tebar (TikTok, Public, auto music)",
+   "tebar_post_id": "83f46a23-97c7-4583-a1dc-dd828c03f31c",
+   "design": "v2 (hero hook, big scenes, cheat sheet)",
+   "spec": "posts/d25-ternyata-normal-v2.json",
+   "url": "https://www.tiktok.com/@temantumbuhid/video/7702429647857863944"
+  },
+  {
+   "day": 16,
+   "date": "2026-10-31",
+   "series": "mpasi",
+   "slug": "d16-protein-pasar",
+   "job": "save",
+   "title": "Lauk MPASI seminggu, modal murah dari pasar",
+   "status": "terbit",
+   "scheduled_wib": "2026-10-31 19:00",
+   "via": "Tebar (TikTok, Public, auto music)",
+   "tebar_post_id": "e5b3be7b-cef0-4765-ae02-2f92da4c3f2c",
+   "url": "https://www.tiktok.com/@temantumbuhid/video/7702800754519674132"
+  },
+  {
+   "day": 7,
+   "date": "2026-11-01",
+   "series": "ayah",
+   "slug": "d07-suami-bisa-bantu",
+   "job": "send",
+   "title": "Bukan cuma gantian gendong (sekuel hari 5)",
+   "status": "terbit",
+   "via": "Metricool",
+   "posted_wib": "2026-10-18 19:00",
+   "url_tiktok": "https://www.tiktok.com/@temantumbuhid/video/7697976897409535250",
+   "url_instagram": "https://www.instagram.com/p/Deoo6AdFSv-/"
+  },
+  {
+   "day": 17,
+   "date": "2026-11-01",
+   "series": "main",
+   "slug": "d17-main-5-menit",
+   "job": "save",
+   "title": "5 ide main 5 menit tanpa persiapan",
+   "status": "terbit",
+   "scheduled_wib": "2026-11-01 19:00",
+   "via": "Tebar (TikTok, Public, auto music)",
+   "tebar_post_id": "c48157b7-3f6f-4725-bb16-f83869f7c7b4",
+   "url": "https://www.tiktok.com/@temantumbuhid/video/7703171773512174854"
   },
   {
    "day": "w2n-1",
@@ -486,6 +353,19 @@
    "design": "v2 hero",
    "via": "Tebar",
    "tebar_post_id": "ce869af4-4784-4591-8366-b0c1f8bde643"
+  },
+  {
+   "day": 11,
+   "date": "2026-11-05",
+   "series": "sekolah",
+   "slug": "d11-siap-sekolah",
+   "job": "send",
+   "title": "Masuk SD nggak ada tes calistung. Terus siapin apa?",
+   "status": "terbit",
+   "via": "Metricool",
+   "posted_wib": "2026-10-19 12:00",
+   "url_tiktok": "https://www.tiktok.com/@temantumbuhid/video/7698239691383917842",
+   "url_instagram": "https://www.instagram.com/p/Deqdei_FfqQ/"
   },
   {
    "day": "w2n-4",
@@ -590,6 +470,15 @@
    "design": "v2 hero",
    "via": "Tebar",
    "tebar_post_id": "818403f5-0e77-403b-9d9b-42f1a5ea28f2"
+  },
+  {
+   "day": 15,
+   "date": "2026-11-09",
+   "series": "pintar",
+   "slug": "d15-screen-time",
+   "job": "save",
+   "title": "WHO bilang maksimal 1 jam. Realitanya? Cara ngurangin tanpa perang",
+   "status": "diganti versi w2e (design v2)"
   },
   {
    "day": "w3n-1",
@@ -716,6 +605,15 @@
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7706882482268032277"
   },
   {
+   "day": 18,
+   "date": "2026-11-12",
+   "series": "ayah",
+   "slug": "d18-hari-ayah",
+   "job": "send",
+   "title": "HARI AYAH: Anak nggak inget mainan mahal dari ayahnya. Mereka inget ini",
+   "status": "ide"
+  },
+  {
    "day": "w3n-4",
    "date": "2026-11-12",
    "series": "pintar",
@@ -754,6 +652,15 @@
    "first_comment_auto": true,
    "pin_reminder_rule": "Pin reminder rule (9 Nov): get_post and read targets[0].first_comment.status. Say 'tap pin' only if it shows the comment posted (a comment_id is set). If pending, failed, or no permalink: send the drafted comment text to paste + pin, plus the link if known. Ngobrol 9 Nov: published 12:00:57, still no permalink and first_comment pending at 12:32.",
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7707253544121814279"
+  },
+  {
+   "day": 19,
+   "date": "2026-11-13",
+   "series": "ayah",
+   "slug": "d19-ayah-sebelum-sesudah",
+   "job": "send",
+   "title": "Ayah sebelum dan sesudah punya anak",
+   "status": "draf di backlog"
   },
   {
    "day": "w3n-5",
@@ -796,6 +703,15 @@
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7707624861547482388"
   },
   {
+   "day": 20,
+   "date": "2026-11-14",
+   "series": "main",
+   "slug": "d20-10-menit-pulang-kerja",
+   "job": "save",
+   "title": "Kerja seharian? 10 menit ini lebih kerasa buat anak",
+   "status": "ide"
+  },
+  {
    "day": "w3n-6",
    "date": "2026-11-14",
    "series": "pintar",
@@ -834,6 +750,15 @@
    "first_comment_auto": true,
    "pin_reminder_rule": "Pin reminder rule (9 Nov): get_post and read targets[0].first_comment.status. Say 'tap pin' only if it shows the comment posted (a comment_id is set). If pending, failed, or no permalink: send the drafted comment text to paste + pin, plus the link if known. Ngobrol 9 Nov: published 12:00:57, still no permalink and first_comment pending at 12:32.",
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7707995313780329734"
+  },
+  {
+   "day": 21,
+   "date": "2026-11-15",
+   "series": "mpasi",
+   "slug": "d21-kirim-ke-pengasuh",
+   "job": "send",
+   "title": "Anakmu dijagain nenek atau pengasuh? Kirim slide ini ke mereka",
+   "status": "diganti versi w2e (design v2)"
   },
   {
    "day": "w3n-7",
@@ -876,6 +801,15 @@
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7708366772482641173"
   },
   {
+   "day": 22,
+   "date": "2026-11-16",
+   "series": "pintar",
+   "slug": "d22-jawaban-sopan",
+   "job": "save",
+   "title": "'Kok anaknya kurus?' 5 jawaban sopan buat komentar keluarga",
+   "status": "diganti versi w2e (design v2)"
+  },
+  {
    "date": "2026-11-16",
    "scheduled_wib": "2026-11-16 12:00",
    "slug": "w4s-wake-window",
@@ -904,6 +838,16 @@
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7708738203435601160"
   },
   {
+   "day": 23,
+   "date": "2026-11-17",
+   "series": "mpasi",
+   "slug": "d23-alat-mpasi",
+   "job": "send",
+   "title": "Jangan checkout dulu: alat MPASI yang kepake vs pajangan",
+   "status": "diganti versi w2e (design v2)",
+   "affiliate": "alat MPASI"
+  },
+  {
    "date": "2026-11-17",
    "scheduled_wib": "2026-11-17 12:00",
    "slug": "w4l-asi-naik",
@@ -930,6 +874,16 @@
    "first_comment_auto": true,
    "media": "tebar-upload (13 Nov; media repo push returned 403)",
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7709108998485576981"
+  },
+  {
+   "day": 24,
+   "date": "2026-11-18",
+   "series": "main",
+   "slug": "d24-mainan-100-cara",
+   "job": "save",
+   "title": "Mainan murah yang bisa dimainin 100 cara",
+   "status": "diganti versi w2e (design v2)",
+   "affiliate": "balok, mainan terbuka"
   },
   {
    "date": "2026-11-18",
@@ -988,6 +942,15 @@
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7709851093248855302"
   },
   {
+   "day": 26,
+   "date": "2026-11-20",
+   "series": "ayah",
+   "slug": "d26-ayah-komentator",
+   "job": "send",
+   "title": "Bingung ngobrol sama bayi? Jadi komentator bola aja",
+   "status": "ide"
+  },
+  {
    "date": "2026-11-20",
    "scheduled_wib": "2026-11-20 12:00",
    "slug": "w4s-jam-tidur",
@@ -1014,6 +977,16 @@
    "first_comment_auto": true,
    "media": "tebar-upload (13 Nov; media repo push returned 403)",
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7710222180868574516"
+  },
+  {
+   "day": 27,
+   "date": "2026-11-21",
+   "series": "pintar",
+   "slug": "d27-buku-per-usia",
+   "job": "save",
+   "title": "Buku pertama bayi nggak harus mahal: per usia 0-3 tahun",
+   "status": "diganti versi w2e (design v2)",
+   "affiliate": "soft book, buku kontras"
   },
   {
    "date": "2026-11-21",
@@ -1044,18 +1017,13 @@
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7710593307537050881"
   },
   {
-   "date": "2026-11-23",
-   "scheduled_wib": "2026-11-23 12:00",
-   "slug": "w4s-growth-spurt",
-   "series": "pintar",
+   "day": 28,
+   "date": "2026-11-22",
+   "series": "mpasi",
+   "slug": "d28-tanda-siap-mpasi",
    "job": "save",
-   "status": "terbit",
-   "format": "short",
-   "test": "moved out of Test E (failed on 22 Nov)",
-   "tebar_post_id": "ec9a7f25-a2d8-48be-8a2e-47bf8517d6a7",
-   "first_comment_auto": true,
-   "media": "all 4 slides re-rendered and re-uploaded 22 Nov (slide 1 dropped by Tebar; noon post failed with photo_pull_failed)",
-   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7711227885142445330"
+   "title": "Ngiler lihat kamu makan bukan tanda siap MPASI",
+   "status": "draf lama di backlog, perlu ditulis ulang"
   },
   {
    "date": "2026-11-22",
@@ -1071,6 +1039,29 @@
    "media": "re-rendered slides 4 and 6 re-uploaded 22 Nov (Tebar had dropped them)"
   },
   {
+   "day": 29,
+   "date": "2026-11-23",
+   "series": "pintar",
+   "slug": "d29-belum-ngomong",
+   "job": "save",
+   "title": "Anakmu 18 bulan belum ngomong? Batas yang perlu dicek, bukan ditunggu",
+   "status": "diganti versi w2e (design v2)"
+  },
+  {
+   "date": "2026-11-23",
+   "scheduled_wib": "2026-11-23 12:00",
+   "slug": "w4s-growth-spurt",
+   "series": "pintar",
+   "job": "save",
+   "status": "terbit",
+   "format": "short",
+   "test": "moved out of Test E (failed on 22 Nov)",
+   "tebar_post_id": "ec9a7f25-a2d8-48be-8a2e-47bf8517d6a7",
+   "first_comment_auto": true,
+   "media": "all 4 slides re-rendered and re-uploaded 22 Nov (slide 1 dropped by Tebar; noon post failed with photo_pull_failed)",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7711227885142445330"
+  },
+  {
    "date": "2026-11-23",
    "scheduled_wib": "2026-11-23 19:00",
    "slug": "w5s-ww-isi",
@@ -1082,6 +1073,15 @@
    "first_comment_auto": true,
    "media": "tebar-upload 22 Nov",
    "permalink": "https://www.tiktok.com/@temantumbuhid/photo/7711336143630929160"
+  },
+  {
+   "day": 30,
+   "date": "2026-11-24",
+   "series": "ayah",
+   "slug": "d30-istri-butuh-bantuan",
+   "job": "send",
+   "title": "Bukan cuma capek biasa: tanda istri butuh bantuan setelah melahirkan",
+   "status": "ide, wajib sumber + arahkan ke tenaga kesehatan"
   },
   {
    "date": "2026-11-24",
@@ -1224,6 +1224,50 @@
    "tebar_post_id": "a83da572-7f4f-4996-960b-0b0c14a938bb",
    "note": "re-cut of w2n-gigi-pertama",
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7716051749890575634"
+  },
+  {
+   "slug": "w7-18bln-kata",
+   "date": "2026-12-08",
+   "slot": "20:45",
+   "format": "carousel",
+   "status": "terbit",
+   "tebar_post_id": "c9b64289-ac0d-4e33-a74c-afd9b6e2e68c"
+  },
+  {
+   "slug": "w7r-asip-stok",
+   "date": "2026-12-09",
+   "slot": "12:00",
+   "format": "carousel",
+   "status": "scheduled",
+   "tebar_post_id": "893878a2-3d2a-481c-bb4d-6c8357670e27"
+  },
+  {
+   "slug": "w7-imunisasi",
+   "date": "2026-12-09",
+   "slot": "19:00",
+   "format": "carousel",
+   "status": "scheduled",
+   "tebar_post_id": "8bab8eb9-518e-4c42-96dd-1f26156de328"
+  },
+  {
+   "slug": "w7-tummy-menit",
+   "status": "approved, move to 13-16 Dec",
+   "date": "TBD"
+  },
+  {
+   "slug": "w7-tekstur-mpasi",
+   "status": "approved, move to 13-16 Dec",
+   "date": "TBD"
+  },
+  {
+   "slug": "w7r-growth-spurt",
+   "status": "approved, move to 13-16 Dec",
+   "date": "TBD"
+  },
+  {
+   "slug": "w7r-kolik",
+   "status": "approved, move to 13-16 Dec",
+   "date": "TBD"
   }
  ],
  "backlog": [
