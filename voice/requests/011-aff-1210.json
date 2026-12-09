@@ -1,0 +1,12 @@
+[
+ {
+  "type": "tts",
+  "text": "[excited] Main sama bayi, jangan di kasur! Pindahin ke lantai. Kenapa? Di kasur yang empuk, dia susah nopang badan pakai siku. Kasur juga ada pinggirannya, padahal bayi bisa tiba-tiba guling, terus jatuh. Di lantai, ruang geraknya luas. Pilih alas yang nggak terlalu empuk, nggak licin, gampang dibersihin, dan ada label SNI. Karpet atau tikar bersih juga bisa kok. Dan tetap ditemenin, ya. [cheerfully] Contoh playmatnya ada di keranjang kuning!",
+  "voice_id": "Nw5xnsRTP8ISIAlgGom9",
+  "out": "aff-1210-mama.mp3",
+  "model_id": "eleven_v3",
+  "language_code": "id",
+  "timestamps": true,
+  "settings": {"stability": 0.5}
+ }
+]
