@@ -1263,9 +1263,10 @@
    "slot": "19:00",
    "slug": "aff-1210-main-di-lantai",
    "format": "video",
-   "status": "video draft in TikTok inbox, Merwyn adds product + music + posts from app",
-   "tebar_post_id": "05c890b2-594a-4fe3-8b7a-4f54de7dd429",
-   "affiliate": true
+   "status": "animated video draft in TikTok inbox (waiting for Merwyn ok); fallback slideshow draft 05c890b2",
+   "tebar_post_id": "b9522fc0-fd97-4d5d-9af1-6b5a10b461da",
+   "affiliate": true,
+   "note": "AI voice: Merwyn turns on AI label in app"
   },
   {
    "slug": "w7-tummy-menit",
