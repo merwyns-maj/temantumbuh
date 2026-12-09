@@ -1,0 +1,86 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "0-12 BULAN",
+ "affiliate": true,
+ "products": [
+  "TT-PLAY-DIDI",
+  "TT-PLAY-SPEEDS"
+ ],
+ "tiktok_title": "Kenapa main di lantai, bukan di kasur? Plus cara pilih alasnya",
+ "caption": "Main dan tummy time lebih gampang di lantai daripada di kasur. Di alas yang nggak terlalu empuk, bayi lebih gampang nopang badan pakai siku (Royal Children's Hospital Melbourne). Di lantai juga nggak ada pinggiran buat jatuh, padahal bayi bisa tiba-tiba guling buat pertama kali (HSE Irlandia). WHO nyaranin bayi di bawah 1 tahun main di lantai beberapa kali sehari.\n\nPilih alas yang nggak terlalu empuk, nggak licin, gampang dibersihin, dan ada label SNI. Karpet atau tikar bersih juga bisa, nggak harus beli. Selalu ditemenin ya, dan kalau dia ngantuk, pindahin ke tempat tidurnya, telentang.\n\nAnakmu lebih sering main di kasur atau di lantai?\n\nAda contoh playmat di keranjang kuning (link afiliasi).\n\nSumber: WHO (2019), Royal Children's Hospital Melbourne, HSE Irlandia\n\n#iklan #playmat #tummytime #bayi #SeriAnakPintar",
+ "first_comment": "Anakmu lebih sering main di kasur atau di lantai? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "TUMMY TIME & MAIN",
+   "lines": [
+    "MAIN DI KASUR?",
+    "PINDAHIN KE",
+    "LANTAI."
+   ],
+   "accent": 2,
+   "sub": "Di kasur empuk, dia susah nopang badan.",
+   "hero": "aff1210-lantai"
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KENAPA LANTAI",
+   "title": "Lantai menang di 3 hal:",
+   "rows": [
+    [
+     "Gampang nopang",
+     "alas yang nggak terlalu empuk bikin dia lebih gampang nopang pakai siku"
+    ],
+    [
+     "Nggak ada pinggiran",
+     "bayi bisa tiba-tiba guling buat pertama kali, dan jatuh dari kasur"
+    ],
+    [
+     "Ruang gerak luas",
+     "WHO nyaranin main di lantai beberapa kali sehari buat bayi di bawah 1 tahun"
+    ]
+   ],
+   "note": "Kalau dia ngantuk, pindahin ke tempat tidurnya. Tidur tetap telentang."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "ALAS YANG PAS",
+   "title": "Cek 4 hal ini:",
+   "rows": [
+    [
+     "Nggak terlalu empuk",
+     "pas ditekan nggak ambles"
+    ],
+    [
+     "Nggak licin",
+     "biar nggak kepeleset pas mulai merangkak"
+    ],
+    [
+     "Gampang dibersihin",
+     "bayi suka ngiler dan gumoh"
+    ],
+    [
+     "Ada label SNI",
+     "cek di keterangan produk"
+    ]
+   ],
+   "note": "Karpet atau tikar bersih juga bisa. Nggak harus beli."
+  },
+  {
+   "type": "cta",
+   "headline": "Alasnya pas,",
+   "accent": "latihannya lebih gampang.",
+   "pill": "SIMPAN BUAT CEK NANTI",
+   "sub2": "Contoh playmat ada di keranjang kuning. Tetap ditemenin ya.",
+   "source": "Sumber: WHO (2019), Royal Children's Hospital Melbourne, HSE Irlandia",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "WHO (2019) Guidelines on physical activity, sedentary behaviour and sleep for children under 5. Infants under 1 year: physically active several times a day, particularly through interactive floor-based play. not yet mobile: at least 30 minutes in prone position spread through the day while awake. not restrained more than 1 hour at a time. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+  "Royal Children's Hospital Melbourne, Tummy time for your baby: use a play mat that isn't too silky, soft or slippery and a surface that isn't too soft. tummy time is easier if they can take their weight through their elbows. always supervise. sleep on back. https://www.rch.org.au/kidsinfo/fact_sheets/Tummy_time_for_your_baby/",
+  "HSE Ireland, Preventing falls (babies 0-12 months): babies can fall when they roll over and move around for the first time. never leave a baby alone on a raised surface. give your baby time on the floor and watch them at all times. https://www.hse.ie/babies-children/child-safety/at-home/preventing-falls-babies-0-12-months/"
+ ]
+}
