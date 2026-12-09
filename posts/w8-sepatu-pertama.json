@@ -1,0 +1,81 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "9-24 BULAN",
+ "tiktok_title": "Sepatu pertama bayi: kapan perlu dan cara pilihnya",
+ "caption": "Belum bisa jalan? Nggak perlu sepatu dulu. Sebelum jalan, nyeker paling bagus buat nguatin otot kakinya (HSE Irlandia). Sepatu baru perlu pas dia mulai jalan di luar rumah, buat lindungin kaki (AAP). Kata HSE, biasanya siap setelah jalan sekitar 4-6 minggu.\n\nPilih yang depannya lentur, solnya antiselip, dan ada ruang sekitar 1 cm di depan jari. Sepatu sempit justru lebih buruk daripada nyeker. Kaki anak cepat tumbuh, jadi cek ukurannya sebulan sekali (AAP). Nggak perlu yang mahal, yang penting pas.\n\nAnakmu pakai sepatu pertama umur berapa?\n\nSumber: AAP (healthychildren.org), HSE Irlandia, KidsHealth\n\n#sepatubayi #bayibelajarjalan #tumbuhkembang #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Anakmu pakai sepatu pertama umur berapa? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "SEPATU PERTAMA",
+   "lines": [
+    "BELUM JALAN?",
+    "NGGAK PERLU",
+    "SEPATU DULU."
+   ],
+   "accent": 2,
+   "sub": "Nyeker paling bagus buat kakinya.",
+   "hero": "w8-sepatu"
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KAPAN PERLU",
+   "title": "Sesuai tahapnya:",
+   "rows": [
+    [
+     "Belum jalan",
+     "nyeker aja. Kalau dingin, kaus kaki antiselip"
+    ],
+    [
+     "Baru belajar jalan",
+     "di dalam rumah boleh tetap nyeker"
+    ],
+    [
+     "Jalan di luar",
+     "pakai sepatu buat lindungin kaki"
+    ]
+   ],
+   "note": "Kata HSE Irlandia, biasanya siap pakai sepatu setelah jalan sekitar 4-6 minggu."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "CARA PILIH",
+   "title": "Cek 4 hal ini:",
+   "rows": [
+    [
+     "Depannya lentur",
+     "bisa ditekuk, biar kakinya ikut nekuk"
+    ],
+    [
+     "Sol antiselip",
+     "biar nggak kepeleset di lantai licin"
+    ],
+    [
+     "Ruang di depan jari",
+     "sekitar 1 cm, kira-kira selebar 1 jari"
+    ],
+    [
+     "Nggak kesempitan",
+     "sepatu sempit lebih buruk daripada nyeker"
+    ]
+   ],
+   "note": "Kaki anak cepat tumbuh. Cek ukurannya sebulan sekali."
+  },
+  {
+   "type": "cta",
+   "headline": "Nggak perlu yang mahal,",
+   "accent": "yang penting pas.",
+   "pill": "SIMPAN BUAT CEK NANTI",
+   "sub2": "Kalau cara jalannya bikin kamu ragu, tanya dokter anak ya.",
+   "source": "Sumber: AAP (healthychildren.org), HSE Irlandia, KidsHealth",
+   "disclaimer": true,
+   "mascot": "hore"
+  }
+ ],
+ "sources": [
+  "AAP healthychildren.org, Shoes for Active Toddlers: babies' feet develop best if not confined in shoes. shoes needed once children start walking outdoors, for protection. nonskid soles. big toe about finger-width from the inside edge. better no shoes than shoes that are too tight. check the fit about once a month. https://healthychildren.org/English/ages-stages/toddler/Pages/Shoes-for-Active-Toddlers.aspx",
+  "HSE Ireland, Choosing shoes: ready for shoes when walking for 4 to 6 weeks. before they walk, barefoot is best to strengthen foot muscles. front of the shoe must be flexible. about 1cm of space between the toes and the tip. https://www.hse.ie/babies-children/parenting-advice/caring-for-a-child/choosing-shoes/",
+  "KidsHealth (Nemours), Baby shoes, reviewed by Mary L. Gavin MD 2019: hold off on shoes until walking. barefoot is best for foot development. lightweight, flexible, non-skid soles. https://kidshealth.org/en/parents/baby-shoes.html"
+ ]
+}

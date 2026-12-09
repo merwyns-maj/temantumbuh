@@ -1253,6 +1253,13 @@
   },
   {
    "date": "2026-12-10",
+   "slot": "12:00",
+   "slug": "w8-sepatu-pertama",
+   "format": "carousel",
+   "status": "waiting for Merwyn ok"
+  },
+  {
+   "date": "2026-12-10",
    "slot": "19:00",
    "slug": "aff-1210-main-di-lantai",
    "format": "video",
