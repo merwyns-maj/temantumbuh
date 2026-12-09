@@ -1238,24 +1238,26 @@
    "date": "2026-12-09",
    "slot": "12:00",
    "format": "carousel",
-   "status": "scheduled",
-   "tebar_post_id": "893878a2-3d2a-481c-bb4d-6c8357670e27"
+   "status": "terbit",
+   "tebar_post_id": "893878a2-3d2a-481c-bb4d-6c8357670e27",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7717165496176577812"
   },
   {
    "slug": "w7-imunisasi",
    "date": "2026-12-09",
    "slot": "19:00",
    "format": "carousel",
-   "status": "scheduled",
-   "tebar_post_id": "8bab8eb9-518e-4c42-96dd-1f26156de328"
+   "status": "terbit",
+   "tebar_post_id": "8bab8eb9-518e-4c42-96dd-1f26156de328",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/photo/7717274562479672597"
   },
   {
    "date": "2026-12-10",
    "slot": "19:00",
    "slug": "aff-1210-main-di-lantai",
-   "format": "carousel",
-   "status": "draft in TikTok inbox, Merwyn adds product + posts from app",
-   "tebar_post_id": "4e14e002-85e2-4d39-b7d4-4b391a3269b0",
+   "format": "video",
+   "status": "video draft in TikTok inbox, Merwyn adds product + music + posts from app",
+   "tebar_post_id": "05c890b2-594a-4fe3-8b7a-4f54de7dd429",
    "affiliate": true
   },
   {
