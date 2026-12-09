@@ -23,6 +23,8 @@ const T = {
   kenapa: at(words, 'kenapa') - 0.1,
   siku: at(words, 'siku'),
   pinggir: at(words, 'pinggiran'),
+  guling: at(words, 'guling'),
+  jatuh: at(words, 'jatuh'),
   lantai2: at(words, 'lantai', iKenapa),
   pilih: at(words, 'pilih') - 0.1,
   empuk: at(words, 'empuk', iPilih),
@@ -56,6 +58,88 @@ const Basket: React.FC<{w: number}> = ({w}) => (
   </svg>
 );
 
+
+// Animated stage for the "Kenapa?" scene: baby wobbles and sinks on a soft bed, rolls to the edge (stops there,
+// no fall shown), then pushes up steady on a firm mat.
+const SKIN = '#f3cba5', HAIR = '#3b2f2a', CHEEK = '#f2a38c';
+const BabyFig: React.FC<{lift: number; mood: 'meh' | 'happy'; armBend: number}> = ({lift, mood, armBend}) => (
+  <g>
+    <path d="M-70 -14 L-122 -8" stroke={SKIN} strokeWidth="22" strokeLinecap="round" />
+    <ellipse cx={-20} cy={-30} rx={70} ry={30} fill={C.sun} />
+    <path d={`M40 ${-40 - lift * 0.3} L${62 + armBend} -6`} stroke={SKIN} strokeWidth="20" strokeLinecap="round" />
+    <g transform={`translate(70 ${-82 - lift})`}>
+      <circle r={32} fill={SKIN} />
+      <path d="M-19 -24 Q0 -43 16 -26 Q5 -30 -19 -24Z" fill={HAIR} />
+      <circle cx={-11} cy={0} r={3.6} fill={C.ink} /><circle cx={11} cy={0} r={3.6} fill={C.ink} />
+      {mood === 'happy'
+        ? <path d="M-8 11 Q0 19 8 11" stroke={C.ink} strokeWidth="4" fill="none" strokeLinecap="round" />
+        : <path d="M-7 16 Q0 10 7 16" stroke={C.ink} strokeWidth="4" fill="none" strokeLinecap="round" />}
+      <circle cx={-20} cy={10} r={5} fill={CHEEK} opacity=".7" /><circle cx={20} cy={10} r={5} fill={CHEEK} opacity=".7" />
+    </g>
+  </g>
+);
+
+const Stage: React.FC<{t: number}> = ({t}) => {
+  const W = 820, H = 420;
+  const onFloor = interpolate(t, [T.lantai2 - 0.15, T.lantai2 + 0.35], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  // bed phase
+  const rollP = interpolate(t, [T.guling - 0.2, T.jatuh], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const atEdge = t >= T.jatuh - 0.05;
+  const bx = 300 + rollP * 290;
+  const wobble = rollP > 0 ? 0 : Math.sin(t * 7) * 5;
+  const sink = rollP > 0 ? 14 : 30 + Math.sin(t * 9) * 9;
+  const lift = rollP > 0 ? 6 : 12 + Math.max(0, Math.sin(t * 2.4)) * 16 - Math.max(0, Math.sin(t * 2.4 + 1.3)) * 10;
+  const rollRot = rollP * 360 + (atEdge ? Math.sin(t * 14) * 9 : wobble);
+  const surfY = 258;
+  const dipPath = (cx: number) => `M60 ${surfY} Q${cx - 120} ${surfY} ${cx - 60} ${surfY + sink * 0.7} Q${cx} ${surfY + sink * 1.15} ${cx + 60} ${surfY + sink * 0.7} Q${cx + 120} ${surfY} 650 ${surfY}`;
+  const warn = interpolate(t, [T.jatuh - 0.1, T.jatuh + 0.25], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  // floor phase
+  const bob = Math.sin(t * 3) * 2;
+  const floorLift = 26 + Math.sin(t * 1.6) * 3;
+  return (
+    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', left: 0, top: 0}}>
+      <g opacity={1 - onFloor}>
+        <rect x={56} y={surfY - 8} width={598} height={112} rx={30} fill="#fff" stroke={C.line} strokeWidth={6} />
+        <path d={dipPath(bx)} stroke={C.line} strokeWidth={6} fill="none" />
+        <rect x={56} y={surfY + 104} width={598} height={26} rx={10} fill="#d9a46b" />
+        <ellipse cx={120} cy={surfY - 22} rx={58} ry={26} fill={C.blush} />
+        <path d={`M652 ${surfY + 30} L652 ${H}`} stroke={C.terra} strokeWidth={5} strokeDasharray="10 9" opacity={0.4 + 0.6 * warn} />
+        <g transform={`translate(${bx} ${surfY + sink * 0.9}) rotate(${rollRot} -10 -40)`}>
+          <BabyFig lift={lift} mood="meh" armBend={rollP > 0 ? 0 : Math.sin(t * 9) * 8} />
+        </g>
+        <path d={`${dipPath(bx)} L650 ${surfY + 100} L60 ${surfY + 100} Z`} fill="#fff" />
+        <path d={dipPath(bx)} stroke={C.line} strokeWidth={6} fill="none" />
+        {rollP === 0 && [0, 1].map((k) => (
+          <path key={k} d={`M${bx + 40 + k * 26} ${surfY + 34} q6 -8 12 0 t12 0`} stroke={C.terra} strokeWidth={4} fill="none" opacity={0.5 + 0.5 * Math.abs(Math.sin(t * 9 + k))} />
+        ))}
+        <g transform={`translate(720 ${surfY - 40}) scale(${warn})`}>
+          <circle r={40} fill={C.terra} />
+          <text y={18} textAnchor="middle" style={{...display, fontSize: 56}} fill="#fff">!</text>
+        </g>
+        <g transform="translate(40 30)">
+          <rect width={250} height={58} rx={29} fill={C.terra} />
+          <text x={125} y={40} textAnchor="middle" style={{...display, fontSize: 34}} fill="#fff">kasur empuk</text>
+        </g>
+      </g>
+      <g opacity={onFloor}>
+        <rect x={60} y={300} width={700} height={70} rx={16} fill="#f0e2cf" />
+        {[0, 1, 2, 3, 4, 5].map((i) => <rect key={i} x={70 + i * 115} y={290} width={108} height={22} rx={8} fill={[C.sageTint, C.sun, C.blush, '#cfe3f2', C.sageTint, C.sun][i]} />)}
+        <ellipse cx={410} cy={300} rx={150} ry={12} fill={C.ink} opacity={0.08} />
+        <g transform={`translate(420 ${290 + bob * 0.3})`}>
+          <BabyFig lift={floorLift} mood="happy" armBend={0} />
+        </g>
+        {[0, 1, 2].map((k) => (
+          <path key={k} d={`M${560 + k * 28} ${160 + k * 6} l10 -16`} stroke={C.sage} strokeWidth={6} strokeLinecap="round" opacity={0.5 + 0.5 * Math.abs(Math.sin(t * 4 + k))} />
+        ))}
+        <g transform="translate(40 30)">
+          <rect width={260} height={58} rx={29} fill={C.sage} />
+          <text x={130} y={40} textAnchor="middle" style={{...display, fontSize: 34}} fill="#fff">lantai + alas</text>
+        </g>
+      </g>
+    </svg>
+  );
+};
+
 // Hook: "Main di kasur?" crossed out, then "Pindahin ke lantai."
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
@@ -88,7 +172,6 @@ const Why: React.FC = () => {
   const {fps} = useVideoConfig();
   const t0 = T.kenapa;
   const rel = (s: number) => s - t0;
-  const floorTurn = ease(f, fr(rel(T.lantai2)) - 4, fr(rel(T.lantai2)) + 10);
   const rows = [
     {at: T.siku, ok: false, title: 'Kasur empuk', sub: 'susah nopang pakai siku'},
     {at: T.pinggir, ok: false, title: 'Ada pinggiran', sub: 'bisa tiba-tiba guling, terus jatuh'},
@@ -98,9 +181,7 @@ const Why: React.FC = () => {
     <AbsoluteFill>
       <div style={{position: 'absolute', left: SAFE.left, top: 250, ...display, fontSize: 70, color: C.ink}}>Kenapa?</div>
       <div style={{position: 'absolute', left: SAFE.left, top: 360, width: 820, height: 420, overflow: 'hidden', borderRadius: 32, background: C.card, border: `5px solid ${C.line}`}}>
-        <div style={{position: 'absolute', left: 10, top: 20}}><Img src="hero-aff1210-lantai.svg" w={790} /></div>
-        <div style={{position: 'absolute', top: 0, height: 420, width: 410, left: 410, background: C.card, opacity: 0.82 * (1 - floorTurn)}} />
-        <div style={{position: 'absolute', top: 0, height: 420, width: 410, left: 0, background: C.card, opacity: 0.82 * floorTurn}} />
+        <Stage t={t0 + f / fps} />
       </div>
       <div style={{position: 'absolute', left: SAFE.left, top: 820, width: 820, display: 'flex', flexDirection: 'column', gap: 18}}>
         {rows.map((r, i) => {
