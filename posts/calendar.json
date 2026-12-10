@@ -1252,13 +1252,6 @@
    "permalink": "https://www.tiktok.com/@temantumbuhid/photo/7717274562479672597"
   },
   {
-   "date": "TBD",
-   "slot": "12:00",
-   "slug": "w8-sepatu-pertama",
-   "format": "carousel",
-   "status": "waiting for Merwyn ok (missed 10 Dec)"
-  },
-  {
    "date": "2026-12-10",
    "slot": "19:00",
    "slug": "aff-1210-main-di-lantai",
@@ -1269,6 +1262,15 @@
    "note": "AI voice: Merwyn turns on AI label in app",
    "posted_at": "2026-12-10 08:23 WIB (Merwyn, from app)",
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7717479845281762578"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "19:00",
+   "slug": "aff-1211-buku-bicara",
+   "format": "video",
+   "affiliate": true,
+   "tebar_post_id": "8d7feb67-dcd5-422f-86e2-8cb97cb48b0c",
+   "status": "animated draft in TikTok inbox, waiting for Merwyn ok"
   },
   {
    "slug": "w7-tummy-menit",
@@ -1289,6 +1291,13 @@
    "slug": "w7r-kolik",
    "status": "approved, move to 13-16 Dec",
    "date": "TBD"
+  },
+  {
+   "date": "TBD",
+   "slot": "12:00",
+   "slug": "w8-sepatu-pertama",
+   "format": "carousel",
+   "status": "waiting for Merwyn ok (missed 10 Dec)"
   }
  ],
  "backlog": [

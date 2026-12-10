@@ -1,0 +1,20 @@
+{
+ "series": "pintar",
+ "job": "comment",
+ "usia": "0-24 BULAN",
+ "format": "video",
+ "affiliate": true,
+ "products": [
+  "TT-BOOK-100KATA",
+  "TT-BOOK-VOCAB"
+ ],
+ "video": "motion/src/BukuBicara.tsx",
+ "caption": "Latihan tiup peluit atau tiup-tiupan sering disaranin biar anak cepat ngomong. Tapi kata tinjauan bukti dari ASHA (asosiasi terapis wicara Amerika), bukti latihan ini buat bantu bicara masih lemah.\n\nYang lebih jelas manfaatnya: ajak ngobrol, baca buku bareng dari bayi, tunjuk gambarnya dan sebut namanya (AAP). Cukup beberapa menit, dan kalau bukunya digigit, itu wajar. Pilih buku tebal (board book) yang kuat.\n\nCek ke dokter anak kalau umur 12 bulan belum nunjuk pakai jari, atau 16 bulan belum ada 1 kata yang ada artinya (IDAI).\n\nAnakmu paling suka buku tentang apa?\n\nAda contoh buku tebal di keranjang kuning (link afiliasi).\n\nSumber: ASHA (McCauley dkk., 2009), AAP (healthychildren.org), IDAI\n\n#iklan #bukuanak #speechdelay #stimulasibayi #SeriAnakPintar",
+ "first_comment": "Anakmu paling suka buku tentang apa? 👇",
+ "slides": [],
+ "sources": [
+  "ASHA Evidence Map, McCauley, Strand, Lof, Schooling & Frymark (2009) EBSR nonspeech oral motor exercises: evidence equivocal, exploratory. https://apps.asha.org/EvidenceMaps/Articles/ArticleSummary/1a12cafa-810b-4ecc-b2b4-39f035563b2c",
+  "AAP healthychildren.org How to Share Books with Your Baby: read from birth, sturdy board books, name and point to pictures, a few minutes at a time, mouthing books is normal. https://www.healthychildren.org/English/ages-stages/baby/Pages/How-to-Share-Books-with-Your-Baby.aspx",
+  "IDAI red flags (as in posts/w7-18bln-kata.json): not pointing at 12 months, no meaningful word at 16 months."
+ ]
+}
