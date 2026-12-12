@@ -1265,39 +1265,50 @@
   },
   {
    "date": "2026-12-11",
+   "slot": "12:00",
+   "slug": "w8-sepatu-pertama",
+   "format": "carousel",
+   "status": "terbit",
+   "tebar_post_id": "39ff9a98-8b36-4ad9-9ae5-719f52792246",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7717907841570458881"
+  },
+  {
+   "date": "2026-12-11",
    "slot": "19:00",
    "slug": "aff-1211-buku-bicara",
    "format": "video",
    "affiliate": true,
    "tebar_post_id": "8d7feb67-dcd5-422f-86e2-8cb97cb48b0c",
-   "status": "animated draft in TikTok inbox, waiting for Merwyn ok"
-  },
-  {
-   "slug": "w7-tummy-menit",
-   "status": "approved, move to 13-16 Dec",
-   "date": "TBD"
+   "status": "draft in TikTok inbox, not posted yet (approved 10 Dec)"
   },
   {
    "slug": "w7-tekstur-mpasi",
-   "status": "approved, move to 13-16 Dec",
-   "date": "TBD"
+   "status": "terbit",
+   "date": "2026-12-12",
+   "slot": "18:00",
+   "format": "carousel",
+   "tebar_post_id": "5ee265c1-7ebc-4961-9504-8f7d2fd29e7c"
   },
   {
    "slug": "w7r-growth-spurt",
-   "status": "approved, move to 13-16 Dec",
-   "date": "TBD"
+   "status": "scheduled",
+   "date": "2026-12-13",
+   "slot": "12:00",
+   "format": "carousel",
+   "tebar_post_id": "0ccc533e-7793-42c0-b618-05355be3cae1"
+  },
+  {
+   "slug": "w7-tummy-menit",
+   "status": "scheduled",
+   "date": "2026-12-13",
+   "slot": "19:00",
+   "format": "carousel",
+   "tebar_post_id": "ad88c5ad-ba47-4a8c-8428-a96708591a19"
   },
   {
    "slug": "w7r-kolik",
    "status": "approved, move to 13-16 Dec",
    "date": "TBD"
-  },
-  {
-   "date": "TBD",
-   "slot": "12:00",
-   "slug": "w8-sepatu-pertama",
-   "format": "carousel",
-   "status": "waiting for Merwyn ok (missed 10 Dec)"
   }
  ],
  "backlog": [
