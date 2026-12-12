@@ -4,6 +4,7 @@ import {AlergiMpasi, alergiDuration} from './AlergiMpasi';
 import {GigiUrutan, gigiDuration} from './GigiUrutan';
 import {MainLantai, lantaiDuration} from './MainLantai';
 import {BukuBicara, bukuDuration} from './BukuBicara';
+import {PastaFluoride, pastaDuration} from './PastaFluoride';
 export const RemotionRoot = () => (
   <>
     <Composition id="AsipMl" component={AsipMl} durationInFrames={asipDuration()} fps={30} width={1080} height={1920} />
@@ -11,5 +12,6 @@ export const RemotionRoot = () => (
     <Composition id="GigiUrutan" component={GigiUrutan} durationInFrames={gigiDuration()} fps={30} width={1080} height={1920} />
     <Composition id="MainLantai" component={MainLantai} durationInFrames={lantaiDuration()} fps={30} width={1080} height={1920} />
     <Composition id="BukuBicara" component={BukuBicara} durationInFrames={bukuDuration()} fps={30} width={1080} height={1920} />
+    <Composition id="PastaFluoride" component={PastaFluoride} durationInFrames={pastaDuration()} fps={30} width={1080} height={1920} />
   </>
 );
