@@ -1287,7 +1287,8 @@
    "date": "2026-12-12",
    "slot": "18:00",
    "format": "carousel",
-   "tebar_post_id": "5ee265c1-7ebc-4961-9504-8f7d2fd29e7c"
+   "tebar_post_id": "5ee265c1-7ebc-4961-9504-8f7d2fd29e7c",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7718367104331762964"
   },
   {
    "slug": "w7r-growth-spurt",
@@ -1316,8 +1317,11 @@
   },
   {
    "slug": "w7r-kolik",
-   "status": "approved, move to 13-16 Dec",
-   "date": "TBD"
+   "status": "scheduled",
+   "date": "2026-12-14",
+   "slot": "12:00",
+   "format": "carousel",
+   "tebar_post_id": "6acc230d-d80f-488d-a36e-c8193fe5ce03"
   }
  ],
  "backlog": [
