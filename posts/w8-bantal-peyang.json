@@ -3,7 +3,7 @@
  "job": "send",
  "usia": "0-12 BULAN",
  "tiktok_title": "Bantal anti peyang? Dokter anak bilang jangan. Ini yang dianjurkan",
- "caption": "Bantal pembentuk kepala kelihatannya solusi, tapi dokter anak justru nyaranin bayi tidur tanpa bantal: telentang, alas datar, kasur kosong. FDA (AS) juga udah memperingatkan bantal kayak gini karena risiko sesak napas, dan manfaatnya buat bentuk kepala belum terbukti.\n\nYang dianjurkan AAP: tummy time pas dia bangun dan ditemenin, gantian arah kepala tiap tidur, gantian tangan waktu gendong dan nyusuin, jangan kelamaan di kursi atau bouncer. Kepala yang agak peyang kebanyakan membaik sendiri dan menurut AAP nggak ganggu perkembangan otak. Kalau makin jelas, cek ke dokter anak.\n\nDi rumahmu, siapa yang paling semangat beliin bantal bayi?\n\nSumber: American Academy of Pediatrics (2020), FDA (2022)\n\n#kepalapeyang #newborn #tidurbayi #parentingindonesia #SeriAnakPintar",
+ "caption": "Bantal pembentuk kepala kelihatannya solusi, tapi dokter anak justru nyaranin bayi tidur tanpa bantal: telentang, alas datar, kasur kosong. FDA (AS) juga udah memperingatkan bantal kayak gini karena risiko sesak napas, dan manfaatnya buat bentuk kepala belum terbukti.\n\nYang dianjurkan AAP: tummy time pas dia bangun dan ditemenin, gantian arah kepala tiap tidur, gantian tangan waktu gendong dan nyusuin, jangan kelamaan di kursi atau bouncer. Kepala agak peyang itu umum: hampir 1 dari 5 bayi umur 7 minggu, dan makin besar makin jarang. Tapi studi nemuin bayi yang kepalanya peyang lebih sering telat di gerak motorik, jadi pantau juga tengkurap, duduk dan merangkaknya. Kalau makin jelas atau geraknya telat, cek ke dokter anak.\n\nDi rumahmu, siapa yang paling semangat beliin bantal bayi?\n\nSumber: American Academy of Pediatrics, FDA (2022), tinjauan sistematis 2008, 2017, 2023\n\n#kepalapeyang #newborn #tidurbayi #parentingindonesia #SeriAnakPintar",
  "first_comment": "Di rumahmu, siapa yang paling semangat beliin bantal bayi? 👇",
  "slides": [
   {
@@ -64,22 +64,26 @@
   {
    "type": "cheatsheet",
    "kicker": "UDAH AGAK PEYANG?",
-   "title": "Tenang dulu:",
+   "title": "Tenang, tapi pantau:",
    "rows": [
     [
-     "Kebanyakan",
-     "membaik sendiri, makin aktif makin bagus"
+     "Umur 7 minggu",
+     "hampir 1 dari 5 bayi agak peyang"
     ],
     [
-     "Otaknya",
-     "menurut AAP, nggak terganggu"
+     "Umur 2 tahun",
+     "tinggal sekitar 3 dari 100"
+    ],
+    [
+     "Pantau juga",
+     "tengkurap, duduk, merangkak sesuai usia"
     ],
     [
      "Cek dokter",
-     "kalau makin jelas atau lehernya susah nengok"
+     "makin jelas, leher susah nengok, atau gerak telat"
     ]
    ],
-   "note": "Makin cepat dicek, makin gampang ditangani."
+   "note": "Kalau perlu, terapi fisik biasanya jadi langkah pertama."
   },
   {
    "type": "cta",
@@ -87,7 +91,7 @@
    "accent": "Biar bukan kamu yang ngomong.",
    "pill": "KIRIM KE NENEK",
    "sub2": "Atau ke grup WA keluarga.",
-   "source": "Sumber: American Academy of Pediatrics (2020), FDA (2022)",
+   "source": "Sumber: AAP, FDA (2022), tinjauan sistematis 2008, 2017, 2023",
    "disclaimer": true,
    "mascot": "sayang"
   }
@@ -95,7 +99,11 @@
  "sources": [
   "AAP 2020 clinical report and news release: positional plagiocephaly is an aesthetic condition with no credible evidence it affects brain development. often improves as the child lies less on the flat side. AAP recommends supervised tummy time and varying head position. https://www.aap.org/en/news-room/news-releases/aap/2020/american-academy-of-pediatrics-releases-clinical-report-differentiating-infant-head-shape-abnormalities",
   "AAP healthychildren.org: head-shaping pillows are not safe. alternate arms when holding and feeding. alternate crib end. https://www.healthychildren.org/English/health-issues/conditions/Cleft-Craniofacial/Pages/Positional-Skull-Deformities-and-Torticollis.aspx",
-  "FDA (2022) warning: do not use infant head shaping pillows due to risk of SUID and suffocation. no proven benefit. KidsHealth: no pillows, wedges or positioners. see the doctor if not improving."
+  "FDA (2022) warning: do not use infant head shaping pillows due to risk of SUID and suffocation. no proven benefit. KidsHealth: no pillows, wedges or positioners. see the doctor if not improving.",
+  "Bialocerkowski et al. 2008, Dev Med Child Neurol 50(8):577-86, systematic review (abstract read): point prevalence up to 22.1% at 7 weeks, as low as 3.3% at 2 years. https://pubmed.ncbi.nlm.nih.gov/18754894/",
+  "Martiniuk et al. 2017, J Dev Behav Pediatr 38(1):67-78, systematic review of 19 studies (abstract read): positive association with developmental delay in 13 of 19, motor delay most common in high-quality studies. Plagiocephaly is a marker of elevated risk, not proven cause. https://pubmed.ncbi.nlm.nih.gov/28009719/",
+  "Children (Basel) 2023 systematic review, 9 studies, PMID 37508680 (abstract read): physical therapy first line, helmet second line for moderate-severe, caregiver counselling best for prevention.",
+  "Research note 13 Dec: earlier draft said 'AAP: brain not affected'. Evidence is mixed (AAP calls it aesthetic, reviews find an association with motor delay). Slide changed to 'pantau gerak' instead of a reassurance claim."
  ],
  "status": "draf, menunggu review Merwyn",
  "slot": "2026-12-15 12:00"
