@@ -1322,6 +1322,42 @@
    "slot": "12:00",
    "format": "carousel",
    "tebar_post_id": "6acc230d-d80f-488d-a36e-c8193fe5ce03"
+  },
+  {
+   "slug": "w8-bantal-peyang",
+   "status": "scheduled",
+   "date": "2026-12-15",
+   "slot": "12:00",
+   "format": "carousel",
+   "tebar_post_id": "e4abd4bb-a93a-4b4d-87d2-475014e70224",
+   "approved": "Merwyn, 13 Dec (chat)"
+  },
+  {
+   "slug": "w8-gendong-m",
+   "status": "scheduled",
+   "date": "2026-12-15",
+   "slot": "19:00",
+   "format": "carousel",
+   "tebar_post_id": "9ba229eb-640a-40e6-b96c-1973a457b81e",
+   "approved": "Merwyn, 13 Dec (chat)"
+  },
+  {
+   "slug": "w8-baby-walker",
+   "status": "scheduled",
+   "date": "2026-12-16",
+   "slot": "12:00",
+   "format": "carousel",
+   "tebar_post_id": "36696d38-6944-4a18-9289-cc4a7dbad096",
+   "approved": "Merwyn, 13 Dec (chat)"
+  },
+  {
+   "slug": "w8-diare-hujan",
+   "status": "scheduled",
+   "date": "2026-12-16",
+   "slot": "19:00",
+   "format": "carousel",
+   "tebar_post_id": "19bac605-558c-4195-9396-23305a0ac166",
+   "approved": "Merwyn, 13 Dec (chat)"
   }
  ],
  "backlog": [
