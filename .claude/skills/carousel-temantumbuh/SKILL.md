@@ -21,6 +21,8 @@ Pairs with `suara-temantumbuh` (voice), `skor-konten` (score) and `tools/render.
 | 7 | Watch out / when to see a doctor | `cheatsheet` | Safety limits and red flags. Calm, not scary. |
 | last | CTA | `cta` | Headline that matches the job, `pill` (SIMPAN… / KIRIM KE… / a question), `sub2` naming who to send it to, `source`, `disclaimer: true`. |
 
+**Kata riset slide (test from 13 Dec, see `experiment-design`):** one `cheatsheet` slide, kicker "KATA RISET", with 2-3 numbers from a guideline or systematic review, each turned into everyday terms ("hampir 1 dari 5 bayi", not "22,1%"), plus one line on what it means for the parent. Rules: only numbers from sources read with `research-papers` (at least the abstract); say "studi nemuin" for associations, never "bikin" or "menyebabkan"; name the source and year on the slide; one study is never the whole story, so prefer reviews.
+
 **Swipe pull:** every slide ends with a reason to see the next one (a number still to come, "yang sering kelewat:", a question the next slide answers). The hook's `sub` sets that up.
 
 ## 3. Art notes
