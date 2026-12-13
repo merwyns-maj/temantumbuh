@@ -1,0 +1,106 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "18-36 BULAN",
+ "tiktok_title": "Toilet training mulai umur berapa? 5 tanda anak siap, bukan cuma umur",
+ "caption": "Toilet training itu bukan soal umur pas, tapi soal siapnya badan dan kepalanya. Kebanyakan anak mulai nunjukin tanda bisa nahan pipis dan pup di 18 sampai 24 bulan (AAP), dan banyak yang baru siap mendekati 2,5 tahun (AAFP).\n\nTanda siap: kering minimal 2 jam atau bangun tidur siang masih kering, kelihatan mau pup (ngeden, diam, jongkok), bisa ikut perintah sederhana, bisa jalan ke kamar mandi dan bantu buka celana, dan nggak suka popoknya basah.\n\nJangan mulai pas lagi ada perubahan besar (pindah rumah, adik baru). Jangan dimarahi kalau ngompol, itu bisa bikin dia nahan pup dan sembelit. Malam hari biasanya kering jauh lebih belakangan, itu normal.\n\nAnakmu udah nunjukin tanda yang mana?\n\nSumber: AAP HealthyChildren, AAFP (2019)\n\n#toilettraining #pottytraining #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Anakmu udah ada tanda yang mana? Ketik nomornya 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "TOILET TRAINING",
+   "lines": [
+    "BUKAN SOAL",
+    "UMUR, TAPI",
+    "TANDA SIAP."
+   ],
+   "accent": 2,
+   "sub": "Ini 5 tandanya, plus umur patokannya."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "UMUR PATOKAN",
+   "title": "Kebanyakan anak:",
+   "rows": [
+    [
+     "18-24 bulan",
+     "mulai bisa nahan pipis dan pup"
+    ],
+    [
+     "Sampai 2,5 tahun",
+     "banyak yang baru siap, normal"
+    ],
+    [
+     "Malam hari",
+     "keringnya jauh lebih belakangan"
+    ]
+   ],
+   "note": "Sumber: AAP HealthyChildren, AAFP 2019."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "5 TANDA SIAP",
+   "title": "Cek anakmu:",
+   "rows": [
+    [
+     "1",
+     "kering 2 jam, atau bangun tidur kering"
+    ],
+    [
+     "2",
+     "kelihatan mau pup: ngeden, diam, jongkok"
+    ],
+    [
+     "3",
+     "bisa ikut perintah sederhana"
+    ],
+    [
+     "4",
+     "jalan ke WC, bantu buka celana"
+    ],
+    [
+     "5",
+     "nggak suka popoknya basah"
+    ]
+   ],
+   "note": "Ada 3-4 tanda? Bisa mulai pelan-pelan."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "JANGAN",
+   "title": "Yang bikin mundur:",
+   "rows": [
+    [
+     "Mulai pas",
+     "pindah rumah atau adik baru lahir"
+    ],
+    [
+     "Dimarahi",
+     "waktu ngompol"
+    ],
+    [
+     "Dipaksa",
+     "duduk lama di pispot"
+    ]
+   ],
+   "note": "Dimarahi bisa bikin dia nahan pup, lalu sembelit."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan buat pas tandanya mulai muncul.",
+   "accent": "Siapnya dia, bukan target kalender.",
+   "pill": "SIMPAN BUAT NANTI",
+   "sub2": "Kirim ke yang ikut ngasuh di rumah.",
+   "source": "Sumber: AAP HealthyChildren, AAFP (2019)",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "AAP HealthyChildren, The Right Age to Toilet Train: in general children show signs of bladder and bowel control between 18 and 24 months. readiness signs incl. dry at least 2 hours or after naps, signs before peeing/pooping (grunting, freezing, squatting), follows simple instructions, walks to bathroom and helps undress, dislikes wet diapers. https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx",
+  "AAFP, Toilet Training: Common Questions and Answers (Am Fam Physician 2019, vol 100 issue 8, pages 468-474): more than two-thirds of US children reach readiness by 18 to 30 months. as many as one-third may not be ready until closer to 30 months. https://www.aafp.org/pubs/afp/issues/2019/1015/p468.html",
+  "Nationwide Children's: don't start during stressful changes (moving, new baby). don't punish accidents, which can lead to constipation. night control takes months longer. https://www.nationwidechildrens.org/family-resources-education/family-resources-library/is-it-time-for-toilet-training"
+ ],
+ "status": "draft",
+ "slot": "2026-12-18 12:00"
+}

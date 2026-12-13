@@ -750,5 +750,29 @@
   "trust": 4,
   "fresh": 4,
   "note": "Moment post; mom is the hero, dad laughs at himself. No stats."
+ },
+ "w8-takut-ditinggal": {
+  "hook": 4,
+  "job": 5,
+  "relief": 5,
+  "trust": 5,
+  "fresh": 4,
+  "note": "Age-range lookup (8 / 10-18 / 24 months), reassuring. From the topic bank #8."
+ },
+ "w8-toilet-training": {
+  "hook": 4,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 4,
+  "note": "Readiness checklist + age anchors, numbered for comments."
+ },
+ "w8-mudik-bayi": {
+  "hook": 5,
+  "job": 5,
+  "relief": 4,
+  "trust": 4,
+  "fresh": 5,
+  "note": "Seasonal (Nataru mudik). 2 hours framed as rule of thumb, not official."
  }
 }

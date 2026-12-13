@@ -1,0 +1,107 @@
+{
+ "series": "main",
+ "job": "save",
+ "usia": "0-24 BULAN",
+ "tiktok_title": "Mudik bawa bayi naik mobil: berapa jam sekali berhenti, dan kenapa jangan dipangku",
+ "caption": "Mau mudik Nataru bawa bayi naik mobil? Yang paling penting: bayi di car seat yang menghadap ke belakang, di kursi belakang, bukan dipangku. Kata AAP, bayi dan anak nggak boleh naik mobil di pelukan orang dewasa, dan car seat menghadap belakang dipakai selama mungkin, banyak yang muat sampai lewat 2 tahun.\n\nBerapa jam sekali berhenti? Nggak ada angka resmi, tapi Lullaby Trust bilang bayi butuh istirahat rutin. Banyak panduan pakai patokan 2 jam: keluarin dari car seat, susui, ganti popok, peregangan. Kalau bisa, ada orang dewasa duduk di belakang buat ngecek posisinya. Kalau kepalanya jatuh ke depan, langsung berhenti dan betulin.\n\nSampai tujuan, jangan biarin dia lanjut tidur di car seat. Pindahin ke kasur yang datar.\n\nMudik ke mana tahun ini?\n\nSumber: AAP HealthyChildren, The Lullaby Trust\n\n#mudikbawabayi #carseat #nataru #parentingindonesia",
+ "first_comment": "Mudik ke mana tahun ini? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "MUDIK BAWA BAYI",
+   "lines": [
+    "BERHENTI",
+    "TIAP",
+    "2 JAM."
+   ],
+   "accent": 1,
+   "sub": "Plus 1 hal yang jangan: dipangku."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "DI MOBIL",
+   "title": "Yang paling aman:",
+   "rows": [
+    [
+     "Car seat",
+     "menghadap ke belakang"
+    ],
+    [
+     "Di kursi",
+     "belakang, bukan depan"
+    ],
+    [
+     "Dipangku",
+     "jangan, walau pelan-pelan"
+    ],
+    [
+     "Menghadap belakang",
+     "selama mungkin, bisa lewat 2 tahun"
+    ]
+   ],
+   "note": "Sumber: AAP HealthyChildren."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "BERAPA JAM",
+   "title": "Tiap berhenti:",
+   "rows": [
+    [
+     "Sekitar 2 jam",
+     "patokan yang banyak dipakai"
+    ],
+    [
+     "Keluarin",
+     "dari car seat, gendong tegak"
+    ],
+    [
+     "Susui",
+     "ganti popok, peregangan"
+    ],
+    [
+     "Kepala jatuh ke depan",
+     "langsung berhenti, betulin"
+    ]
+   ],
+   "note": "Nggak ada angka resmi, tapi bayi butuh istirahat rutin (Lullaby Trust)."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "SAMPAI TUJUAN",
+   "title": "Jangan lupa:",
+   "rows": [
+    [
+     "Tidur di car seat",
+     "pindahin ke kasur datar"
+    ],
+    [
+     "Orang dewasa",
+     "duduk di belakang kalau bisa"
+    ],
+    [
+     "Bayi baru lahir",
+     "perjalanan sependek mungkin"
+    ]
+   ],
+   "note": "Car seat buat di jalan, bukan tempat tidur."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan sebelum berangkat mudik.",
+   "accent": "Pelan-pelan, yang penting sampai.",
+   "pill": "SIMPAN BUAT MUDIK",
+   "sub2": "Kirim ke yang nyetir nanti.",
+   "source": "Sumber: AAP HealthyChildren, The Lullaby Trust",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "AAP HealthyChildren, Where We Stand: Car Seats for Children: infants and young children always ride in car safety seats, preferably in the back seat. an infant or child should never ride in an adult's arms. never a rear-facing seat in front of an airbag. https://www.healthychildren.org/English/safety-prevention/on-the-go/pages/Where-We-Stand-Car-Seats-For-Children.aspx",
+  "AAP HealthyChildren, How long should my child ride rear-facing (Hoffman): rear facing as long as possible until the seat's highest weight or height. most convertible seats permit rear-facing past the second birthday. https://www.healthychildren.org/english/tips-tools/ask-the-pediatrician/pages/how-long-should-my-child-ride-rear-facing.aspx",
+  "AAP HealthyChildren, rear-facing-only seats: use only for travel, not sleeping. give baby travel breaks. head flopping forward can narrow the airway. https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Baby-Carriers-Always-Use-in-the-Car.aspx",
+  "The Lullaby Trust (via Mumsnet/NCT 2025): no official length of time a baby can travel in a car seat, but babies need regular breaks. take baby out of the seat on long journeys. ideally an adult in the back. don't leave baby asleep in the seat on arrival. The '2 hours' is a widely used rule of thumb (NHS trust factsheets, manufacturers), framed on the slide as 'patokan', not an official limit. https://www.mumsnet.com/articles/2-hour-car-seat-rule . https://www.nct.org.uk/life-parent/lifestyle/driving-your-baby-or-toddler-long-distance-tips-for-road-trips"
+ ],
+ "status": "draft",
+ "slot": "2026-12-19 12:00"
+}

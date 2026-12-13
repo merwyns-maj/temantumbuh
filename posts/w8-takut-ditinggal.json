@@ -1,0 +1,102 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "8-24 BULAN",
+ "tiktok_title": "Nangis tiap ditinggal ke kamar mandi? Takut ditinggal itu normal: mulai, puncak, selesai umur berapa",
+ "caption": "Tiba-tiba nangis tiap kamu keluar kamar, bahkan cuma ke kamar mandi? Itu takut ditinggal (separation anxiety), dan itu tahap tumbuh kembang yang normal. Biasanya mulai sekitar 8 bulan, paling kuat di 10 sampai 18 bulan, dan umumnya selesai di 2 tahun (MSD Manual).\n\nKenapa? Dia udah sadar kamu orang yang beda dari dia, tapi belum paham kalau kamu pasti balik. Nangisnya tanda dia lekat sama kamu, bukan karena manja.\n\nYang bantu: pamit singkat dan tenang, jangan pergi diam-diam, main cilukba, dan latihan pisah sebentar dulu. Jangan berhenti pergi sama sekali. Kalau masih berat setelah umur 2 tahun dan ganggu kesehariannya, obrolin sama dokter anak.\n\nAnakmu umur berapa mulai nempel terus?\n\nSumber: MSD Manual (2025), AAP HealthyChildren\n\n#separationanxiety #tumbuhkembanganak #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Anakmu mulai nempel terus umur berapa? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "TAKUT DITINGGAL",
+   "lines": [
+    "NANGIS TIAP",
+    "KAMU KE",
+    "KAMAR MANDI?"
+   ],
+   "accent": 0,
+   "sub": "Normal. Ini umur mulai sampai selesainya."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "UMUR BERAPA",
+   "title": "Biasanya begini:",
+   "rows": [
+    [
+     "8 bulan",
+     "mulai nangis kalau kamu pergi"
+    ],
+    [
+     "10-18 bulan",
+     "paling kuat, nempel terus"
+    ],
+    [
+     "2 tahun",
+     "umumnya udah reda"
+    ]
+   ],
+   "note": "Tiap anak beda, ini patokan umum (MSD Manual, 2025)."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KENAPA",
+   "title": "Yang terjadi di kepalanya:",
+   "rows": [
+    [
+     "Dia sadar",
+     "kamu orang yang beda dari dia"
+    ],
+    [
+     "Tapi belum paham",
+     "kalau kamu pasti balik"
+    ],
+    [
+     "Nangisnya",
+     "tanda lekat, bukan manja"
+    ]
+   ],
+   "note": "Lama-lama dia ingat: kemarin kamu pergi, terus balik lagi."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "YANG BANTU",
+   "title": "Coba ini:",
+   "rows": [
+    [
+     "Pamit",
+     "singkat, tenang, jangan diam-diam"
+    ],
+    [
+     "Cilukba",
+     "ngajarin: nggak kelihatan bukan hilang"
+    ],
+    [
+     "Latihan",
+     "pisah sebentar dulu, baru lama"
+    ],
+    [
+     "Pengasuh",
+     "yang udah dia kenal"
+    ]
+   ],
+   "note": "Jangan berhenti pergi sama sekali. Itu malah bikin dia susah belajar."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan buat pas dia nempel terus.",
+   "accent": "Nangisnya tanda dia sayang kamu.",
+   "pill": "SIMPAN BUAT NANTI",
+   "sub2": "Kalau masih berat lewat 2 tahun, obrolin sama dokter anak.",
+   "source": "Sumber: MSD Manual (2025), AAP HealthyChildren",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "MSD Manual Professional, Separation Anxiety and Stranger Anxiety (full review Mar 2025): typically begins at about 8 months, peaks between 10 and 18 months, generally resolves by 24 months. parents should not limit or forgo separations. if it persists past 2 years it may need attention depending on how much it interferes. https://www.msdmanuals.com/professional/pediatrics/symptoms-in-infants-and-children/separation-anxiety-and-stranger-anxiety",
+  "MSD Manual Consumer: crying when parents leave indicates attachment, not being spoiled. peek-a-boo helps teach that out of sight is not gone. familiar temporary caregiver, calm brief goodbye. https://www.msdmanuals.com/home/children-s-health-issues/symptoms-in-infants-and-children/separation-anxiety-and-stranger-anxiety",
+  "AAP HealthyChildren, Social and Emotional Development 9 Months: reacts when you leave, stranger anxiety common at this age. https://www.healthychildren.org/English/ages-stages/baby/pages/emotional-and-social-development-8-12-months.aspx"
+ ],
+ "status": "draft",
+ "slot": "2026-12-17 19:00"
+}
