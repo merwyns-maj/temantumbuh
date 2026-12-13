@@ -1,0 +1,131 @@
+{
+ "series": "mpasi",
+ "job": "save",
+ "usia": "6-12 BULAN",
+ "tiktok_title": "Susah BAB pas mulai MPASI? Ngeden belum tentu sembelit. Cara bantu plus kapan ke dokter",
+ "caption": "Mulai MPASI, pupnya berubah: lebih padat, lebih jarang, warnanya lebih gelap. Ngeden atau nangis sebelum pup yang lembek itu bukan sembelit, dia lagi belajar pakai otot perutnya. Sembelit itu kalau pupnya keras, sakit, atau udah 2 sampai 3 hari lebih lama dari biasanya.\n\nYang bantu: ASI terus, mulai kenalin air putih pakai gelas, tambah makanan berserat kayak pir, pepaya, kacang yang dihaluskan. Untuk sembelit, NASPGHAN membolehkan jus pir atau apel murni sedikit (15 sampai 30 ml di umur 6 sampai 8 bulan). Ke dokter kalau ada darah, demam, muntah, perutnya bengkak, atau nggak membaik.\n\nMPASI pertama anakmu apa?\n\nSumber: NASPGHAN (2018), MSD Manual (2025), MedlinePlus\n\n#mpasi #sembelitbayi #pupbayi #parentingindonesia #SeriMPASI",
+ "first_comment": "MPASI pertama anakmu apa? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "MULAI MPASI",
+   "lines": [
+    "NGEDEN",
+    "BELUM TENTU",
+    "SEMBELIT."
+   ],
+   "accent": 2,
+   "sub": "Pupnya berubah pas MPASI. Ini bedanya."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "NORMAL ATAU NGGAK",
+   "title": "Bedain dulu:",
+   "rows": [
+    [
+     "Normal",
+     "ngeden, nangis, tapi pupnya lembek"
+    ],
+    [
+     "Normal",
+     "lebih padat, lebih gelap, lebih jarang"
+    ],
+    [
+     "Sembelit",
+     "keras, sakit, kayak kerikil"
+    ],
+    [
+     "Sembelit",
+     "2-3 hari lebih lama dari biasanya"
+    ]
+   ],
+   "note": "Ngeden itu dia lagi belajar pakai otot perutnya."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KATA RISET",
+   "title": "Yang perlu kamu tahu:",
+   "rows": [
+    [
+     "95 dari 100",
+     "sembelit anak karena makanan atau kebiasaan"
+    ],
+    [
+     "Tahun pertama",
+     "biasanya 2 sampai 4 kali sehari"
+    ],
+    [
+     "Tapi",
+     "ada bayi sehat yang 3-4 hari sekali"
+    ]
+   ],
+   "note": "Yang dilihat itu pupnya keras atau nggak, bukan cuma jumlahnya. Sumber: MSD Manual, 2025."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "CARA BANTU",
+   "title": "Yang bantu:",
+   "rows": [
+    [
+     "ASI",
+     "terus, jangan dikurangi"
+    ],
+    [
+     "Air putih",
+     "sedikit-sedikit pakai gelas"
+    ],
+    [
+     "Serat",
+     "pir, pepaya, kacang dihaluskan"
+    ],
+    [
+     "Jus pir/apel",
+     "murni, 15-30 ml (6-8 bulan)"
+    ]
+   ],
+   "note": "Jus cuma buat bantu sembelit, bukan minuman harian (NASPGHAN)."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KE DOKTER",
+   "title": "Langsung ke dokter kalau:",
+   "rows": [
+    [
+     "Ada darah",
+     "di pupnya"
+    ],
+    [
+     "Demam, muntah",
+     "atau perutnya bengkak"
+    ],
+    [
+     "Belum MPASI",
+     "bayi di bawah 6 bulan sembelit"
+    ],
+    [
+     "Nggak membaik",
+     "setelah seminggu dibantu"
+    ]
+   ],
+   "note": "Obat pencahar atau sabun di anus jangan tanpa saran dokter."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan buat pas pupnya mulai keras.",
+   "accent": "Hampir semua bisa dibantu dari piring.",
+   "pill": "SIMPAN BUAT MPASI",
+   "sub2": "Kirim ke yang nyiapin MPASI di rumah.",
+   "source": "Sumber: NASPGHAN (2018), MSD Manual (2025), MedlinePlus",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "MSD/Merck Manual Consumer, Constipation in Children (reviewed Mar 2025, updated Oct 2025): in 95% of children constipation results from dietary or behavioral issues. First year 2 to 4 BMs a day, some infants once every 3 to 4 days. Constipation if no BMs for 2 or 3 more days than usual, or hard or painful BMs. Warning signs: blood, fever, vomiting, abdominal swelling. Straining and crying before a soft stool usually do not indicate constipation. https://www.merckmanuals.com/home/children-s-health-issues/symptoms-in-infants-and-children/constipation-in-children",
+  "NASPGHAN / GIKids, Nutrition and Constipation in the First 12 Months (Aug 2018): 6-8 months continue breast milk, sips of water from a cup, 0.5-1 oz undiluted prune, pear or apple juice. 8-12 months 1-2 oz, high-fiber solids. https://gikids.org/wp-content/uploads/2020/02/Nutrition_and_ConstipationFINAL.pdf",
+  "MedlinePlus: switching to solid foods is a common cause of constipation in infants. Note: AAP generally advises no juice under 1 year. The slide frames juice as a short-term constipation aid only, per NASPGHAN. 'Nggak membaik setelah seminggu' and 'no laxatives or soap without a doctor' are conservative safety lines, not quoted figures."
+ ],
+ "experiment": "kata-riset #3",
+ "status": "draf, menunggu review Merwyn",
+ "slot": "2026-12-19 19:00"
+}

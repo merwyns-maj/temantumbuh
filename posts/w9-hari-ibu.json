@@ -1,0 +1,102 @@
+{
+ "series": "ayah",
+ "job": "send",
+ "usia": "SEMUA USIA",
+ "tiktok_title": "Hari Ibu: kerja ibu yang nggak kelihatan. Kirim ke suami, biar bukan kamu yang ngomong",
+ "caption": "Selamat Hari Ibu buat semua ibu yang hari ini juga udah mikirin puluhan hal sebelum jam 7 pagi.\n\nBanyak kerja ibu itu nggak kelihatan: inget stok popok, inget jadwal imunisasi, tahu baju mana yang udah kekecilan, nyusun menu seminggu. Bukan karena ayah nggak peduli, tapi karena kerja mikir ini jarang dibagi. Hadiah Hari Ibu yang paling kerasa: ambil satu urusan, pegang sampai beres, tanpa perlu diingetin.\n\nPak, kamu mau pegang urusan yang mana?\n\n#hariibu #ayahbaru #parentingindonesia #SeriAyahBaru",
+ "first_comment": "Pak, kamu mau pegang urusan yang mana? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "HARI IBU",
+   "lines": [
+    "KERJA IBU",
+    "YANG NGGAK",
+    "KELIHATAN."
+   ],
+   "accent": 2,
+   "sub": "Kirim ke suami. Biar bukan kamu yang ngomong."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "YANG KEINGET",
+   "title": "Yang ibu inget tiap hari:",
+   "rows": [
+    [
+     "Stok",
+     "popok, tisu basah, sabun bayi"
+    ],
+    [
+     "Jadwal",
+     "imunisasi, posyandu, kontrol"
+    ],
+    [
+     "Ukuran",
+     "baju mana yang udah kekecilan"
+    ],
+    [
+     "Menu",
+     "besok masak apa, seminggu ke depan"
+    ]
+   ],
+   "note": "Semua ini kerja, walau nggak ada yang lihat."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "BUAT AYAH",
+   "title": "Hadiah paling kerasa:",
+   "rows": [
+    [
+     "Pilih satu",
+     "urusan yang mau kamu pegang"
+    ],
+    [
+     "Pegang penuh",
+     "dari inget sampai beres"
+    ],
+    [
+     "Tanpa ditanya",
+     "nggak nunggu disuruh"
+    ]
+   ],
+   "note": "Bukan bantu. Pegang."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "CONTOH",
+   "title": "Bisa mulai dari:",
+   "rows": [
+    [
+     "Jadwal imunisasi",
+     "catat dan ingetin"
+    ],
+    [
+     "Stok popok",
+     "cek dan beli sebelum habis"
+    ],
+    [
+     "Mandi malam",
+     "tiap hari, jadi urusanmu"
+    ],
+    [
+     "Menu Sabtu",
+     "kamu yang mikir, kamu yang masak"
+    ]
+   ],
+   "note": "Ternyata listnya panjang, ya? Mulai dari satu dulu."
+  },
+  {
+   "type": "cta",
+   "headline": "Selamat Hari Ibu.",
+   "accent": "Kamu hebat, walau nggak ada yang lihat.",
+   "pill": "KIRIM KE SUAMI",
+   "sub2": "Atau ke grup WA keluarga.",
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "No health claims. Mental-load framing is general. No statistic used."
+ ],
+ "status": "draf, menunggu review Merwyn",
+ "slot": "2026-12-22 19:00"
+}
