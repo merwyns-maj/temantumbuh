@@ -1,0 +1,102 @@
+{
+ "series": "pintar",
+ "job": "send",
+ "usia": "0-12 BULAN",
+ "tiktok_title": "Bantal anti peyang? Dokter anak bilang jangan. Ini yang dianjurkan",
+ "caption": "Bantal pembentuk kepala kelihatannya solusi, tapi dokter anak justru nyaranin bayi tidur tanpa bantal: telentang, alas datar, kasur kosong. FDA (AS) juga udah memperingatkan bantal kayak gini karena risiko sesak napas, dan manfaatnya buat bentuk kepala belum terbukti.\n\nYang dianjurkan AAP: tummy time pas dia bangun dan ditemenin, gantian arah kepala tiap tidur, gantian tangan waktu gendong dan nyusuin, jangan kelamaan di kursi atau bouncer. Kepala yang agak peyang kebanyakan membaik sendiri dan menurut AAP nggak ganggu perkembangan otak. Kalau makin jelas, cek ke dokter anak.\n\nDi rumahmu, siapa yang paling semangat beliin bantal bayi?\n\nSumber: American Academy of Pediatrics (2020), FDA (2022)\n\n#kepalapeyang #newborn #tidurbayi #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Di rumahmu, siapa yang paling semangat beliin bantal bayi? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "KEPALA PEYANG",
+   "lines": [
+    "BANTAL",
+    "ANTI PEYANG?",
+    "JANGAN DULU."
+   ],
+   "accent": 2,
+   "sub": "Dokter anak justru nyaranin tanpa bantal."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KENAPA",
+   "title": "Kenapa tanpa bantal:",
+   "rows": [
+    [
+     "Napas",
+     "bantal di kasur bayi naikin risiko sesak"
+    ],
+    [
+     "Belum terbukti",
+     "manfaatnya buat bentuk kepala belum ada buktinya"
+    ],
+    [
+     "Aturan tidur",
+     "telentang, alas datar, kasur kosong"
+    ]
+   ],
+   "note": "FDA (AS) udah memperingatkan soal bantal pembentuk kepala."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "BIAR NGGAK PEYANG",
+   "title": "Yang dianjurkan:",
+   "rows": [
+    [
+     "Pas bangun",
+     "tummy time, ditemenin"
+    ],
+    [
+     "Tiap tidur",
+     "gantian arah kepala"
+    ],
+    [
+     "Gendong, nyusuin",
+     "gantian tangan kiri dan kanan"
+    ],
+    [
+     "Kursi, bouncer",
+     "jangan kelamaan"
+    ]
+   ],
+   "note": "Tummy time cuma pas dia bangun. Tidurnya tetap telentang."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "UDAH AGAK PEYANG?",
+   "title": "Tenang dulu:",
+   "rows": [
+    [
+     "Kebanyakan",
+     "membaik sendiri, makin aktif makin bagus"
+    ],
+    [
+     "Otaknya",
+     "menurut AAP, nggak terganggu"
+    ],
+    [
+     "Cek dokter",
+     "kalau makin jelas atau lehernya susah nengok"
+    ]
+   ],
+   "note": "Makin cepat dicek, makin gampang ditangani."
+  },
+  {
+   "type": "cta",
+   "headline": "Kirim ke yang mau beliin bantal.",
+   "accent": "Biar bukan kamu yang ngomong.",
+   "pill": "KIRIM KE NENEK",
+   "sub2": "Atau ke grup WA keluarga.",
+   "source": "Sumber: American Academy of Pediatrics (2020), FDA (2022)",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "AAP 2020 clinical report and news release: positional plagiocephaly is an aesthetic condition with no credible evidence it affects brain development. often improves as the child lies less on the flat side. AAP recommends supervised tummy time and varying head position. https://www.aap.org/en/news-room/news-releases/aap/2020/american-academy-of-pediatrics-releases-clinical-report-differentiating-infant-head-shape-abnormalities",
+  "AAP healthychildren.org: head-shaping pillows are not safe. alternate arms when holding and feeding. alternate crib end. https://www.healthychildren.org/English/health-issues/conditions/Cleft-Craniofacial/Pages/Positional-Skull-Deformities-and-Torticollis.aspx",
+  "FDA (2022) warning: do not use infant head shaping pillows due to risk of SUID and suffocation. no proven benefit. KidsHealth: no pillows, wedges or positioners. see the doctor if not improving."
+ ],
+ "status": "draf, menunggu review Merwyn",
+ "slot": "2026-12-15 12:00"
+}

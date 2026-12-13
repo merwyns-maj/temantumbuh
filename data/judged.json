@@ -686,5 +686,21 @@
   "trust": 5,
   "fresh": 5,
   "note": "New topic in the walking cluster that hit (Motorik). 'Nggak perlu yang mahal' relief."
+ },
+ "w8-gendong-m": {
+  "hook": 4,
+  "job": 4,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 4,
+  "note": "Weakest: hook is a rule, not a surprise. Nenek/pengasuh gendong angle carries the save."
+ },
+ "w8-bantal-peyang": {
+  "hook": 5,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 4,
+  "note": "Myth-busting a product parents buy; 'kirim ke nenek' is a clear send. Watch it doesn't read as shaming the buyer."
  }
 }

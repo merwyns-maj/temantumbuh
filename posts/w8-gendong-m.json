@@ -1,0 +1,110 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "0-12 BULAN",
+ "tiktok_title": "Gendong bayi: kakinya bentuk M, bukan menjuntai. Plus cek TICKS biar napasnya aman",
+ "caption": "Waktu digendong, kaki bayi idealnya bentuk huruf M: lutut lebih tinggi dari pantat, paha ditopang dari lutut ke lutut, kaki terbuka di sekitar badanmu. Ini posisi yang disarankan International Hip Dysplasia Institute buat panggul yang lagi tumbuh, apalagi di 6 bulan pertama.\n\nTerus cek TICKS tiap pakai gendongan: kencang, wajahnya kelihatan, cukup dekat buat dicium, dagu nggak nempel dada, punggung ditopang. Kalau dia ketiduran, pindahin ke kasur, telentang.\n\nKamu biasa pakai gendongan apa?\n\nSumber: International Hip Dysplasia Institute, UK Sling Consortium (TICKS)\n\n#gendongbayi #babywearing #newborn #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Kamu biasa pakai gendongan apa: kain, hipseat, atau ergo? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "GENDONG BAYI",
+   "lines": [
+    "KAKINYA",
+    "BENTUK M,",
+    "BUKAN LURUS."
+   ],
+   "accent": 1,
+   "sub": "Panggulnya lagi tumbuh. Ini cara ceknya."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "POSISI M",
+   "title": "Posisi M itu gini:",
+   "rows": [
+    [
+     "Lutut",
+     "lebih tinggi dari pantat"
+    ],
+    [
+     "Paha",
+     "ditopang dari lutut ke lutut"
+    ],
+    [
+     "Kaki",
+     "terbuka di sekitar badanmu"
+    ],
+    [
+     "Arah",
+     "hadap ke dadamu, apalagi di bawah 6 bulan"
+    ]
+   ],
+   "note": "Panggul bayi paling cepat berkembang di 6 bulan pertama."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "CEK TICKS",
+   "title": "Biar napasnya aman:",
+   "rows": [
+    [
+     "Kencang",
+     "nempel di badanmu, nggak melorot"
+    ],
+    [
+     "Kelihatan",
+     "wajahnya kelihatan tiap kamu nunduk"
+    ],
+    [
+     "Dekat",
+     "kepalanya bisa kamu cium"
+    ],
+    [
+     "Dagu naik",
+     "nggak nempel ke dada"
+    ]
+   ],
+   "note": "Punggungnya juga harus ditopang, bukan ketekuk."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "SERING KELEWAT",
+   "title": "Yang sering kelewat:",
+   "rows": [
+    [
+     "Kain kendor",
+     "bayi melorot, napasnya bisa ketekuk"
+    ],
+    [
+     "Muka ketutup",
+     "kain atau badanmu nutupin hidungnya"
+    ],
+    [
+     "Ketiduran",
+     "pindahin ke kasur, telentang"
+    ],
+    [
+     "Lagi masak",
+     "jangan sambil gendong di depan kompor"
+    ]
+   ],
+   "note": "Bayi prematur atau punya masalah napas: tanya dokter dulu."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan, cek tiap pakai gendongan.",
+   "accent": "Lima detik aja.",
+   "pill": "SIMPAN BUAT CEK",
+   "sub2": "Kirim juga ke nenek atau pengasuh yang sering gendong.",
+   "source": "Sumber: International Hip Dysplasia Institute, UK Sling Consortium (TICKS)",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "International Hip Dysplasia Institute, Baby Wearing: M-position, thighs spread, hips bent, knees slightly higher than buttocks, thighs supported. inward-facing recommended for the first six months. hip development most rapid in the first six months. https://hipdysplasia.org/baby-wearing/",
+  "UK Sling Consortium TICKS rule (via NHS, HSE Ireland, ACCC productsafety.gov.au): Tight, In view at all times, Close enough to kiss, Keep chin off the chest, Supported back. HSE: if baby falls asleep, remove from the sling as soon as possible. https://www.hse.ie/babies-children/child-safety/choking-strangulation-suffocation/baby-carriers-sling-safety/",
+  "Raising Children Network: don't carry a child in a front carrier while cooking (burns). QLD Gov: talk to a doctor before using a sling with a premature baby or one with breathing difficulties."
+ ],
+ "status": "draf, menunggu review Merwyn",
+ "slot": "2026-12-15 19:00"
+}
