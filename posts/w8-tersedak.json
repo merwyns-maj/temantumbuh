@@ -1,0 +1,126 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "0-12 BULAN",
+ "tiktok_title": "Bayi tersedak? 5 tepukan punggung, 5 tekanan dada. Cara yang benar di bawah 1 tahun",
+ "caption": "Kalau bayi tersedak tapi masih bisa batuk keras atau nangis, biarin dia batuk. Tolong pakai 5 tepuk 5 tekan kalau dia nggak bisa nangis, batuknya tanpa suara, napasnya bunyi atau bibirnya membiru. Suruh orang lain telepon 112 atau 119 sambil kamu menolong.\n\nTelungkupkan di lenganmu dengan kepala lebih rendah, tepuk 5 kali di antara tulang belikat. Balik telentang, tekan 5 kali di tengah dada pakai 2 jari. Ulangi sampai bendanya keluar atau dia bisa nangis. Jangan korek mulutnya kalau bendanya nggak kelihatan. Kalau dia nggak sadar, mulai RJP.\n\nUdah pernah ikut pelatihan P3K bayi?\n\nSumber: American Heart Association (2020), Palang Merah Amerika, MedlinePlus\n\n#bayitersedak #p3kbayi #keselamatananak #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Udah pernah ikut pelatihan P3K bayi? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "BAYI TERSEDAK",
+   "lines": [
+    "BAYI TERSEDAK?",
+    "5 TEPUK,",
+    "5 TEKAN."
+   ],
+   "accent": 1,
+   "sub": "Kalau dia nggak bisa nangis atau batuk."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KENALI DULU",
+   "title": "Kapan harus ditolong:",
+   "rows": [
+    [
+     "Masih batuk keras",
+     "biarin batuk, jangan ditepuk"
+    ],
+    [
+     "Nggak bisa nangis",
+     "atau batuknya tanpa suara"
+    ],
+    [
+     "Napas bunyi",
+     "atau bibirnya membiru"
+    ]
+   ],
+   "note": "Suruh orang lain telepon 112 atau 119 sambil kamu menolong."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "LANGKAH 1",
+   "title": "5 tepukan punggung:",
+   "rows": [
+    [
+     "Posisi",
+     "telungkup di lenganmu, kepala lebih rendah"
+    ],
+    [
+     "Topang",
+     "rahangnya, bukan lehernya"
+    ],
+    [
+     "Tepuk",
+     "5 kali di antara tulang belikat"
+    ]
+   ],
+   "note": "Pakai pangkal telapak tanganmu, tegas."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "LANGKAH 2",
+   "title": "5 tekanan dada:",
+   "rows": [
+    [
+     "Balik",
+     "telentang, kepala tetap lebih rendah"
+    ],
+    [
+     "2 jari",
+     "tengah dada, di bawah garis puting"
+    ],
+    [
+     "Tekan",
+     "5 kali, cepat, sekitar 4 cm"
+    ],
+    [
+     "Ulangi",
+     "sampai bendanya keluar atau bisa nangis"
+    ]
+   ],
+   "note": "Bayi di bawah 1 tahun: bukan tekan perut."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "JANGAN",
+   "title": "Yang jangan:",
+   "rows": [
+    [
+     "Korek mulut",
+     "kalau bendanya nggak kelihatan"
+    ],
+    [
+     "Digantung terbalik",
+     "terus diguncang"
+    ],
+    [
+     "Tekan perut",
+     "itu buat anak di atas 1 tahun"
+    ],
+    [
+     "Nggak sadar",
+     "mulai RJP, terus minta bantuan"
+    ]
+   ],
+   "note": "Paling aman: ikut pelatihan P3K bayi sekali."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan. Semoga nggak pernah kepakai.",
+   "accent": "Tapi kalau perlu, kamu udah tahu.",
+   "pill": "SIMPAN BUAT DARURAT",
+   "sub2": "Kirim ke pengasuh dan nenek di rumah.",
+   "source": "Sumber: American Heart Association (2020), Palang Merah Amerika, MedlinePlus",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "AHA Heartsaver Infant Choking poster (2021): severe block when infant cannot breathe or make a sound, or cough has no sound. Up to 5 back slaps and up to 5 chest thrusts with 2 fingers at the center of the chest, repeat until breathing, coughing or crying, or unresponsive. https://cpr.heart.org/-/media/CPR-Files/Training-Programs/Community-Programs/Infant-CPR/KJ1708_Infant_Choking_Dig_Poster.pdf",
+  "MedlinePlus (reviewed 2/10/2026): back blows between shoulder blades with heel of hand, head lower than body. Chest thrusts with 2 fingers just below the nipples, 1/3 to 1/2 chest depth. Red Cross: about 1.5 inches deep. Abdominal thrusts not for infants. No blind finger sweep (MSD Manual, Red Cross). Do not do back blows if the infant can cry or cough forcefully (Merck). https://medlineplus.gov/ency/article/000048.htm",
+  "Indonesia emergency numbers: 112 (general), 119 (ambulance)."
+ ],
+ "status": "draf, menunggu review Merwyn",
+ "slot": "2026-12-18 19:00"
+}

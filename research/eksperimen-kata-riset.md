@@ -11,7 +11,7 @@ Win rule: 2x the control median on saves/1k
 Stop rule: 3 test posts under 200 views at 24h = distribution problem, re-run later
 ```
 
-Test posts (all job = save): w8-diare-hujan, w8-nyamuk-dbd, w8-tersedak.
+Test posts (all job = save): w8-diare-hujan (16 Dec), w8-nyamuk-dbd (17 Dec), and one more save post next week (w8-tersedak stays a pure first-aid post: numbers would distract from the steps).
 Not in the test: w8-bantal-peyang (job = send; its stats slide is a bonus, not a test arm).
 
 Result: _to fill on 31 Dec_

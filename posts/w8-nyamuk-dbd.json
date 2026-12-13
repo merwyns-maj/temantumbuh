@@ -1,0 +1,131 @@
+{
+ "series": "pintar",
+ "job": "save",
+ "usia": "0-5 TAHUN",
+ "tiktok_title": "Lotion nyamuk buat bayi? Cek umurnya dulu. Aturan per usia plus 3M Plus musim hujan",
+ "caption": "Musim hujan, nyamuk DBD lagi banyak. Tapi lotion anti nyamuk ada aturan umurnya. Di bawah 2 bulan jangan pakai lotion, pakai kelambu. Dari 2 bulan, DEET boleh sampai 30% (AAP). Minyak lemon eucalyptus jangan buat anak di bawah 3 tahun.\n\nCara pakainya: oles ke tanganmu dulu baru ke kulit anak, hindari tangan, mata, mulut dan kulit yang luka, cuci setelah pulang. Di rumah, jalanin 3M Plus dari Kemenkes. Demam tinggi 2 hari lebih? Periksa ke dokter.\n\nDi rumahmu, nyamuk paling banyak jam berapa?\n\nSumber: American Academy of Pediatrics, CDC, Kemenkes (2026)\n\n#demamberdarah #nyamuk #musimhujan #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Di rumahmu, nyamuk paling banyak jam berapa? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "NYAMUK DBD",
+   "lines": [
+    "LOTION NYAMUK",
+    "BUAT BAYI?",
+    "CEK UMURNYA."
+   ],
+   "accent": 2,
+   "sub": "Musim hujan. Ini aturan per usianya."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "PER USIA",
+   "title": "Lotion nyamuk, aturannya:",
+   "rows": [
+    [
+     "Di bawah 2 bulan",
+     "jangan pakai lotion, pakai kelambu"
+    ],
+    [
+     "2 bulan ke atas",
+     "DEET paling tinggi 30%"
+    ],
+    [
+     "Lemon eucalyptus",
+     "jangan di bawah 3 tahun"
+    ],
+    [
+     "Picaridin",
+     "pilihan lain, ikut label"
+    ]
+   ],
+   "note": "Kelambu di stroller dan boks bayi aman buat semua umur."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "CARA PAKAI",
+   "title": "Biar aman:",
+   "rows": [
+    [
+     "Tanganmu dulu",
+     "baru oles ke kulit anak"
+    ],
+    [
+     "Hindari",
+     "tangan, mata, mulut anak"
+    ],
+    [
+     "Jangan",
+     "di kulit yang luka"
+    ],
+    [
+     "Pulang",
+     "cuci kulitnya"
+    ]
+   ],
+   "note": "Simpan lotionnya di tempat yang nggak terjangkau anak."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KATA RISET",
+   "title": "DBD di Indonesia, 2026:",
+   "rows": [
+    [
+     "98.946 kasus",
+     "Januari sampai Oktober"
+    ],
+    [
+     "265 orang",
+     "meninggal"
+    ],
+    [
+     "Kematian terbanyak",
+     "anak 5 sampai 14 tahun"
+    ]
+   ],
+   "note": "Kabar baiknya: angka kematian DBD makin turun dari tahun ke tahun (Kemenkes)."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "DI RUMAH",
+   "title": "3M Plus:",
+   "rows": [
+    [
+     "Menguras",
+     "bak mandi, tiap minggu"
+    ],
+    [
+     "Menutup",
+     "tempat penampungan air"
+    ],
+    [
+     "Mendaur ulang",
+     "barang yang bisa nampung air"
+    ],
+    [
+     "Plus",
+     "kelambu, baju panjang, kasa jendela"
+    ]
+   ],
+   "note": "Demam tinggi 2 hari lebih? Periksa ke dokter."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan sebelum beli lotion nyamuk.",
+   "accent": "Cek umur, cek label.",
+   "pill": "SIMPAN BUAT BELANJA",
+   "sub2": "Kirim ke yang jaga anak di rumah.",
+   "source": "Sumber: AAP, CDC, Kemenkes (2026)",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "CDC (via fact sheets): no insect repellent on babies younger than 2 months. Do not use oil of lemon eucalyptus or PMD under 3 years. AAP: repellents with up to 30% DEET can be used on children over 2 months. AAP: mosquito netting over carriers and strollers reduces need for repellent. https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Insect-Repellents.aspx",
+  "Kemenkes via NU Online, 19 Nov 2026: 98,946 DBD cases January to October 2026, 265 deaths. Kemenkes 2025-2026: deaths highest in children 5-14. Kemenkes: CFR fell from 0.9% (2021) to a record low 0.4% (2025). https://www.kemkes.go.id/id/bangkit-dari-el-nino-indonesia-cetak-rekor-terendah-kematian-dbd",
+  "Application tips (apply to your hands first, avoid hands, eyes, mouth and cuts, wash off) follow AAP HealthyChildren guidance. 3M Plus is Kemenkes' standard PSN message."
+ ],
+ "experiment": "kata-riset #2",
+ "status": "draf, menunggu review Merwyn",
+ "slot": "2026-12-17 12:00"
+}

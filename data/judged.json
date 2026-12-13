@@ -718,5 +718,21 @@
   "trust": 5,
   "fresh": 4,
   "note": "Seasonal save; no doses by design. Hook is a rule, not a surprise."
+ },
+ "w8-nyamuk-dbd": {
+  "hook": 4,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 5,
+  "note": "Seasonal with fresh Kemenkes numbers. Hook is a rule; mosquito season gives the peg."
+ },
+ "w8-tersedak": {
+  "hook": 5,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 3,
+  "note": "Classic topic, but every parent saves it. Keep steps exact; no stats by design."
  }
 }
