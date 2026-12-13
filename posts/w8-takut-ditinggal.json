@@ -18,24 +18,43 @@
    "sub": "Normal. Ini umur mulai sampai selesainya."
   },
   {
-   "type": "cheatsheet",
+   "type": "timeline",
    "kicker": "UMUR BERAPA",
-   "title": "Biasanya begini:",
-   "rows": [
-    [
-     "8 bulan",
-     "mulai nangis kalau kamu pergi"
-    ],
-    [
-     "10-18 bulan",
-     "paling kuat, nempel terus"
-    ],
-    [
-     "2 tahun",
-     "umumnya udah reda"
-    ]
+   "title": "Takut ditinggal, dari mulai sampai reda:",
+   "start": 0,
+   "end": 30,
+   "ticks": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30
    ],
-   "note": "Tiap anak beda, ini patokan umum (MSD Manual, 2025)."
+   "band": [
+    10,
+    18,
+    "Paling kuat"
+   ],
+   "mascot": "kaget",
+   "marks": [
+    {
+     "at": 8,
+     "label": "8 bln",
+     "sub": "mulai nangis kalau ditinggal"
+    },
+    {
+     "at": 14,
+     "label": "10-18",
+     "sub": "nempel terus, puncaknya"
+    },
+    {
+     "at": 24,
+     "label": "2 thn",
+     "sub": "umumnya udah reda"
+    }
+   ],
+   "note": "Patokan umum, tiap anak beda (MSD Manual, 2025)."
   },
   {
    "type": "cheatsheet",
@@ -58,28 +77,32 @@
    "note": "Lama-lama dia ingat: kemarin kamu pergi, terus balik lagi."
   },
   {
-   "type": "cheatsheet",
+   "type": "cheat",
    "kicker": "YANG BANTU",
    "title": "Coba ini:",
    "rows": [
-    [
-     "Pamit",
-     "singkat, tenang, jangan diam-diam"
-    ],
-    [
-     "Cilukba",
-     "ngajarin: nggak kelihatan bukan hilang"
-    ],
-    [
-     "Latihan",
-     "pisah sebentar dulu, baru lama"
-    ],
-    [
-     "Pengasuh",
-     "yang udah dia kenal"
-    ]
+    {
+     "text": "Pamit singkat",
+     "small": "tenang, jangan diam-diam",
+     "art": "pamit-singkat"
+    },
+    {
+     "text": "Main cilukba",
+     "small": "nggak kelihatan bukan hilang",
+     "art": "cilukba-kain"
+    },
+    {
+     "text": "Latihan pisah",
+     "small": "sebentar dulu, baru lama",
+     "art": "latihan-pisah"
+    },
+    {
+     "text": "Pengasuh dikenal",
+     "small": "orang yang udah dia kenal",
+     "art": "pengasuh-kenal"
+    }
    ],
-   "note": "Jangan berhenti pergi sama sekali. Itu malah bikin dia susah belajar."
+   "note": "Jangan berhenti pergi sama sekali."
   },
   {
    "type": "cta",

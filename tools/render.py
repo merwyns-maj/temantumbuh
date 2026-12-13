@@ -540,6 +540,55 @@ class Slide:
             fn(y)
             y += h + gap
 
+    def timeline(self):
+        """Age ruler (design v3): a lookup post's ages drawn on one line, so the answer is seen, not read."""
+        d, s, m = self.d, self.spec, self.m
+        self.chip(m, 210, s.get("kicker", "UMUR BERAPA"), "sage-ink", "on-accent", size=26)
+        hf, hlh = style_font("slide-title")
+        y = 262
+        for line in wrap(d, s["title"], hf, W - 2 * m):
+            d.text((m, y), line, font=hf, fill=self.c("ink"))
+            y += hlh
+        a0, a1 = s.get("start", 0), s["end"]
+        x0, x1 = m + 30, W - m - 30
+        X = lambda a: x0 + (x1 - x0) * (a - a0) / (a1 - a0)
+        ly = y + 330  # the ruler line
+        band = s.get("band")
+        if band:
+            bx0, bx1 = X(band[0]), X(band[1])
+            d.rounded_rectangle([bx0, ly - 34, bx1, ly + 34], radius=34, fill=self.c("blush"))
+            d.text(((bx0 + bx1) / 2, ly - 64), band[2], font=font("body800", 34), fill=self.c("terra-ink"), anchor="ms")
+            pose = s.get("mascot", "kaget")
+            im = svg_image(f"tunas/tunas-{pose}.svg", 150, 175)
+            self.img.paste(im, (int((bx0 + bx1) / 2 - 75), int(ly - 64 - 40 - 175)), im)
+        d.line([x0, ly, x1, ly], fill=self.c("ink-muted"), width=6)
+        tf = font("body600", 28)
+        for a in s.get("ticks", []):
+            tx = X(a)
+            d.line([tx, ly - 12, tx, ly + 12], fill=self.c("ink-muted"), width=4)
+            d.text((tx, ly + 44), str(a), font=tf, fill=self.c("ink-muted"), anchor="mm")
+        d.text((x1, ly + 84), s.get("unit", "bulan"), font=tf, fill=self.c("ink-muted"), anchor="rm")
+        mf, sf = font("display", 56), font("body700", 30)
+        cards_y = ly + 130
+        marks = s["marks"]
+        cw = (W - 2 * m - 24 * (len(marks) - 1)) / len(marks)
+        for i, mk in enumerate(marks):
+            mx = X(mk["at"])
+            d.ellipse([mx - 18, ly - 18, mx + 18, ly + 18], fill=self.c(f"seri-{self.series}-ink"), outline=self.c("surface-card"), width=5)
+            cx0 = m + i * (cw + 24)
+            lines = wrap(d, mk.get("sub", ""), sf, cw - 40)
+            ch = 40 + 66 + len(lines) * 40 + 30
+            d.rounded_rectangle([cx0, cards_y, cx0 + cw, cards_y + ch], radius=RADIUS["radius-md"], fill=self.c("surface-card"),
+                                outline=self.c("line"), width=3)
+            d.line([mx, ly + 20, cx0 + cw / 2, cards_y], fill=self.c("line"), width=3)
+            d.text((cx0 + cw / 2, cards_y + 40), mk["label"], font=mf, fill=self.c(f"seri-{self.series}-ink"), anchor="mt")
+            ty = cards_y + 40 + 72
+            for line in lines:
+                d.text((cx0 + cw / 2, ty), line, font=sf, fill=self.c("ink-muted"), anchor="mt")
+                ty += 40
+        if s.get("note"):
+            d.text((W / 2, H - SPACE["footer-zone"] - 30), s["note"], font=font("body700", 30), fill=self.c("ink-muted"), anchor="ms")
+
     def cheatsheet(self):
         """One-pager summary: title plus rows of [what, how]. Built to be screenshotted and forwarded."""
         d, s, m = self.d, self.spec, self.m
