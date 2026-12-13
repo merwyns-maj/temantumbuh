@@ -1358,6 +1358,42 @@
    "format": "carousel",
    "tebar_post_id": "19bac605-558c-4195-9396-23305a0ac166",
    "approved": "Merwyn, 13 Dec (chat)"
+  },
+  {
+   "slug": "w8-nyamuk-dbd",
+   "status": "scheduled",
+   "date": "2026-12-17",
+   "slot": "12:00",
+   "format": "carousel",
+   "tebar_post_id": "9c920b6b-1927-4248-a137-da3c1f6501ff",
+   "approved": "Merwyn, 13 Dec (chat)"
+  },
+  {
+   "slug": "w8-tersedak",
+   "status": "scheduled",
+   "date": "2026-12-18",
+   "slot": "19:00",
+   "format": "carousel",
+   "tebar_post_id": "70f80597-d429-446f-9f5d-cc2ff856e495",
+   "approved": "Merwyn, 13 Dec (chat)"
+  },
+  {
+   "slug": "w8-sembelit-mpasi",
+   "status": "scheduled",
+   "date": "2026-12-19",
+   "slot": "19:00",
+   "format": "carousel",
+   "tebar_post_id": "d30b6a64-b3bb-4795-bde3-1c183df43038",
+   "approved": "Merwyn, 13 Dec (chat)"
+  },
+  {
+   "slug": "w9-hari-ibu",
+   "status": "scheduled",
+   "date": "2026-12-22",
+   "slot": "19:00",
+   "format": "carousel",
+   "tebar_post_id": "9a169d46-d65f-4820-a47d-ae1751135e98",
+   "approved": "Merwyn, 13 Dec (chat)"
   }
  ],
  "backlog": [
