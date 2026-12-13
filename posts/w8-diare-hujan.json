@@ -1,0 +1,133 @@
+{
+ "series": "mpasi",
+ "job": "save",
+ "usia": "0-5 TAHUN",
+ "tiktok_title": "Anak diare? Oralit dulu, zinc 10-14 hari. Contekan WHO buat di rumah plus tanda harus ke dokter",
+ "caption": "Anak diare, yang paling penting itu cairannya. Kasih oralit sedikit-sedikit tapi sering, terutama tiap habis BAB cair. Zinc dikasih 10 sampai 14 hari, dosisnya ikut resep atau aturan pakai. ASI terus, makan juga jangan distop. Obat antidiare jangan dikasih tanpa resep dokter.\n\nCek tanda kurang cairan: rewel atau malah lemas, mata lebih cekung, haus banget atau nggak mau minum, kulit perut yang dicubit baliknya pelan. Kalau lemas, nggak bisa minum, ada darah di BAB, atau diare udah 14 hari, langsung ke dokter.\n\nAnakmu biasanya mau minum oralit nggak?\n\nSumber: WHO (2024), WHO dan UNICEF\n\n#diareanak #oralit #musimhujan #parentingindonesia #SeriMPASI",
+ "first_comment": "Anakmu biasanya mau minum oralit nggak? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "ANAK DIARE",
+   "lines": [
+    "ANAK DIARE?",
+    "ORALIT DULU,",
+    "ZINC 10-14 HARI"
+   ],
+   "accent": 1,
+   "sub": "Ini contekan WHO buat di rumah."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "DI RUMAH",
+   "title": "Yang dikasih:",
+   "rows": [
+    [
+     "Oralit",
+     "sedikit-sedikit tapi sering, tiap habis BAB cair"
+    ],
+    [
+     "Zinc",
+     "10 sampai 14 hari, dosis ikut resep atau aturan pakai"
+    ],
+    [
+     "ASI",
+     "terus, malah lebih sering"
+    ],
+    [
+     "Makan",
+     "jangan distop, porsi kecil tapi sering"
+    ]
+   ],
+   "note": "Obat antidiare jangan dikasih tanpa resep dokter."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "CEK CAIRAN",
+   "title": "Tanda kurang cairan:",
+   "rows": [
+    [
+     "Sikapnya",
+     "rewel, atau malah lemas"
+    ],
+    [
+     "Mata",
+     "lebih cekung dari biasanya"
+    ],
+    [
+     "Minum",
+     "haus banget, atau nggak mau minum"
+    ],
+    [
+     "Kulit perut",
+     "dicubit, baliknya pelan"
+    ]
+   ],
+   "note": "Popok yang jarang basah juga tanda."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KATA RISET",
+   "title": "Kenapa oralit dan zinc:",
+   "rows": [
+    [
+     "Zinc",
+     "rekomendasi kuat WHO 2024 buat diare cair"
+    ],
+    [
+     "Manfaatnya",
+     "diare lebih singkat dan lebih ringan"
+    ],
+    [
+     "Oralit",
+     "terbukti menyelamatkan nyawa anak"
+    ]
+   ],
+   "note": "Diare masih penyebab kematian balita nomor 2 di dunia (WHO)."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KE DOKTER",
+   "title": "Langsung ke dokter kalau:",
+   "rows": [
+    [
+     "Lemas",
+     "susah dibangunin"
+    ],
+    [
+     "Nggak bisa minum",
+     "atau muntah terus"
+    ],
+    [
+     "Ada darah",
+     "di BAB-nya"
+    ],
+    [
+     "Udah 14 hari",
+     "diarenya belum berhenti"
+    ]
+   ],
+   "note": "Bayi di bawah 6 bulan: konsultasi lebih cepat."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan buat jaga-jaga musim hujan.",
+   "accent": "Panik itu wajar. Contekan ini bantu.",
+   "pill": "SIMPAN BUAT JAGA-JAGA",
+   "sub2": "Kirim juga ke pengasuh di rumah.",
+   "source": "Sumber: WHO (2024), WHO dan UNICEF",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "WHO eLENA, Zinc supplementation in the management of diarrhoea (updated 9 Aug 2023): zinc for 10-14 days. Low-osmolarity ORS. Zinc reduces duration and severity. https://www.who.int/tools/elena/interventions/zinc-diarrhoea",
+  "WHO 2024 Guideline on management of pneumonia and diarrhoea in children up to 10 years: oral zinc for acute watery diarrhoea, strong recommendation, moderate certainty.",
+  "WHO diarrhoea topic page: second leading cause of death in children under five. ORS is a proven life-saving commodity. Exclusive breastfeeding protective. https://www.who.int/health-topics/diarrhoea",
+  "WHO dehydration assessment (Manual for Health Care of Children in Humanitarian Emergencies 2008, MSF appendix 2025): restless or lethargic, sunken eyes, thirsty or drinks poorly, skin pinch slow, reduced urine. Continue breastfeeding and feeding. Persistent diarrhoea = 14 days or more. Blood in stool = dysentery, needs care.",
+  "No doses on slides by design (children's medicine: follow prescription or label)."
+ ],
+ "experiment": "kata-riset #1",
+ "status": "draf, menunggu review Merwyn",
+ "slot": "2026-12-16 19:00"
+}

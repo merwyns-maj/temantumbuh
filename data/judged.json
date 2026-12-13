@@ -702,5 +702,21 @@
   "trust": 5,
   "fresh": 4,
   "note": "Now backed by 3 systematic reviews; dropped the 'otak nggak terganggu' claim (evidence mixed). Watch it doesn't read as shaming the buyer."
+ },
+ "w8-baby-walker": {
+  "hook": 4,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 4,
+  "note": "Strong send to grandparents; US data, said so on the slide. Development claim kept soft (evidence mixed)."
+ },
+ "w8-diare-hujan": {
+  "hook": 4,
+  "job": 5,
+  "relief": 4,
+  "trust": 5,
+  "fresh": 4,
+  "note": "Seasonal save; no doses by design. Hook is a rule, not a surprise."
  }
 }

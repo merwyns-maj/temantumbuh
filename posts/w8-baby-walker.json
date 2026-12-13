@@ -1,0 +1,118 @@
+{
+ "series": "pintar",
+ "job": "send",
+ "usia": "6-15 BULAN",
+ "tiktok_title": "Baby walker bukan pelatih jalan. Data 230 ribu bayi masuk IGD, kebanyakan jatuh dari tangga",
+ "caption": "Baby walker kelihatannya bantu bayi cepat jalan, tapi belum ada bukti yang kuat soal itu. Yang jelas tercatat malah cederanya: di Amerika, sekitar 230 ribu bayi di bawah 15 bulan masuk IGD karena baby walker dalam 25 tahun, kebanyakan karena jatuh dari tangga, dan hampir semuanya di kepala atau leher. Dokter anak di sana (AAP) sampai minta baby walker dilarang, dan Kanada udah melarangnya.\n\nGantinya gampang: banyak main di lantai, tengkurap, dan merambat di sofa yang kokoh. Jalan sendiri itu normalnya di umur 8 sampai 17,5 bulan, jadi santai aja.\n\nDi rumahmu masih ada baby walker nggak?\n\nSumber: Pediatrics (2018), American Academy of Pediatrics, tinjauan sistematis 2017, WHO\n\n#babywalker #bayibelajarjalan #parentingindonesia #SeriAnakPintar",
+ "first_comment": "Di rumahmu masih ada baby walker nggak? 👇",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "BABY WALKER",
+   "lines": [
+    "BABY WALKER",
+    "BUKAN",
+    "PELATIH JALAN."
+   ],
+   "accent": 2,
+   "sub": "Yang tercatat malah risiko jatuhnya."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KATA RISET",
+   "title": "Data 25 tahun di Amerika:",
+   "rows": [
+    [
+     "230 ribu bayi",
+     "masuk IGD karena baby walker"
+    ],
+    [
+     "3 dari 4",
+     "jatuh dari tangga"
+    ],
+    [
+     "9 dari 10",
+     "cederanya di kepala atau leher"
+    ]
+   ],
+   "note": "Studi Pediatrics 2018, anak di bawah 15 bulan."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "KENAPA",
+   "title": "Kenapa bahaya:",
+   "rows": [
+    [
+     "Cepat banget",
+     "lebih dari 1 meter per detik"
+    ],
+    [
+     "Bisa meraih",
+     "kompor, gelas panas, kabel"
+    ],
+    [
+     "Tangga, teras",
+     "meluncur dalam sekejap"
+    ]
+   ],
+   "note": "Lebih cepat dari kamu sempat nengok."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "CEPAT JALAN?",
+   "title": "Bikin cepat jalan?",
+   "rows": [
+    [
+     "Belum terbukti",
+     "tinjauan 2017: datanya campur"
+    ],
+    [
+     "Yang bantu",
+     "main di lantai, tengkurap, merambat"
+    ],
+    [
+     "Jalan sendiri",
+     "normalnya 8 sampai 17,5 bulan"
+    ]
+   ],
+   "note": "Rentangnya lebar. Telat sedikit belum tentu masalah."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "GANTINYA",
+   "title": "Ganti dengan:",
+   "rows": [
+    [
+     "Lantai aman",
+     "alas, mainan di depannya"
+    ],
+    [
+     "Pegangan kokoh",
+     "sofa atau meja buat merambat"
+    ],
+    [
+     "Mainan dorong",
+     "didorong berdiri, ditemenin"
+    ]
+   ],
+   "note": "Pas belum bisa jalan umur 18 bulan, cek ke dokter anak."
+  },
+  {
+   "type": "cta",
+   "headline": "Kirim ke yang mau beliin baby walker.",
+   "accent": "Niatnya baik, kok.",
+   "pill": "KIRIM KE NENEK",
+   "sub2": "Atau ke grup WA keluarga.",
+   "source": "Sumber: Pediatrics (2018), AAP, tinjauan sistematis 2017, WHO",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "Sims et al., Pediatrics Oct 2018, Infant Walker-Related Injuries in the United States (AAP news release read): an estimated 230,676 children under 15 months treated in US EDs 1990-2014. Most from falls down stairs, head and neck. AAP calls for a ban. Walkers banned in Canada. Press coverage (CBS, from the study): about 91% head or neck, almost three-quarters falls down stairs, walkers move up to 4 feet per second. https://www.aap.org/en/news-room/news-releases/pediatrics2/2018/infant-walkers-remain-a-source-of-serious-injury-in-the-us/",
+  "Badihian et al. 2017, Iran J Child Neurol, systematic review of 9 studies (abstract read): 1 cohort and 2 cross-sectional studies found delay, other studies including trials did not. Evidence not enough either way. https://pubmed.ncbi.nlm.nih.gov/29201117/",
+  "WHO Multicentre Growth Reference: walking alone window 8 to 17.5 months. CDC: check if not walking at 18 months (as used in earlier posts)."
+ ],
+ "status": "draf, menunggu review Merwyn",
+ "slot": "2026-12-16 12:00"
+}
