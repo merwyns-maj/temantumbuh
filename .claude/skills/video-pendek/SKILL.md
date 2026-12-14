@@ -15,9 +15,10 @@ All 5 voiced videos (ASIP ml, alergi, urutan gigi, main di lantai, pasta gigi) l
 2. **12 to 20 seconds.** One question, one answer, one "kapan cek". Anything longer is a carousel.
 3. **Something moves in the first 0.5 s**: a hand, the character turning, the number counting up. No static opening.
 4. **Voice from 0.0 s.** ElevenLabs Melati (the voice Merwyn liked, v4 with emotion tags), warm and a bit amused, like a friend who's been there. Use `[excited]`, `[whispers]`, `[laughs softly]` sparingly.
-5. **Every action has a sound** (pop, swoosh, page turn, tick) from ElevenLabs Sound Effects; music bed under -18 LUFS so the voice wins. Loudness -14 LUFS overall.
-6. **Captions** burned in, large, centre-upper third, never in the bottom 25% (caption zone) or the right 170 px (action rail).
-7. **Look distinct from the carousels.** Use one lemo-opuscar style as the video look (candidates: `crayon-book`, `marker-paper`, `sketchnote`, `paper-popup`), adapted once to the brand palette and kept. Follow lemo-opuscar `DIRECTOR.md`: hook in 3 s, one native move, sound is half the film.
+5. **Sound only on story actions, kept quiet** (a focus shimmer, a stamp pop, a sparkle) from ElevenLabs Sound Effects, at 0.3 to 0.4 volume. **No whoosh or swoosh on scene changes**: Merwyn found transition sounds annoying (14 Dec 2026). Music bed low so the voice wins. Loudness -14 LUFS overall (ffmpeg loudnorm).
+6. **No progress bar of our own.** TikTok shows its own; ours only takes space at the top (dropped 14 Dec 2026).
+7. **Captions** burned in, large, centre-upper third, never in the bottom 25% (caption zone) or the right 170 px (action rail).
+8. **Look distinct from the carousels.** Use one lemo-opuscar style as the video look (candidates: `crayon-book`, `marker-paper`, `sketchnote`, `paper-popup`), adapted once to the brand palette and kept. Follow lemo-opuscar `DIRECTOR.md`: hook in 3 s, one native move, sound is half the film.
 
 ## Formats
 
@@ -26,6 +27,10 @@ All 5 voiced videos (ASIP ml, alergi, urutan gigi, main di lantai, pasta gigi) l
 | **Balas komentar** (reply-with-video to a real comment) | 2 to 3 a week, weekends | 12 to 18 s |
 | **Patokan 15 detik** (video twin of a carousel hit, new angle) | after a carousel passes 5K views | 15 to 20 s |
 | **Demo produk** (affiliate) | only on a topic that already won as a carousel | 15 to 20 s |
+
+## Cover
+
+Render a cover still (e.g. `LihatJelasCover`): the question as a headline at y 260 to 520 and the answer number visible, so it survives the 3:4 grid crop (y 240 to 1680). Check with `tools/feed_preview.py grid`. On the business account, upload it as `cover_media_id`.
 
 ## Checks before sending to Merwyn
 

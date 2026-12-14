@@ -3,7 +3,7 @@
 // Sources: AOA Infant Vision (8-10 in focus, wandering eyes first 2 months, 3D at ~5 months), AAO (tracking by 3 months, colour by ~5 months).
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate} from 'remotion';
-import {C, Fonts, display, body, wordsFrom, at, usePop, ease, Progress, Word, SAFE, CX, merge} from './kit';
+import {C, Fonts, display, body, wordsFrom, at, usePop, ease, Word, SAFE, CX, merge} from './kit';
 import align from './data/v01-align.json';
 
 const FPS = 30;
@@ -227,21 +227,26 @@ export const LihatJelas: React.FC = () => {
       <Sequence from={s4} durationInFrames={s5 - s4}><SceneColour /></Sequence>
       <Sequence from={s5}><SceneEnd /></Sequence>
       {f < s5 && <TopCaptions until={T.tapi} />}
-      <Progress total={durationInFrames} />
       <Audio src={staticFile('v01-lihat-melati.mp3')} />
       <Audio src={staticFile('v01-bed.mp3')} volume={bedVol} />
-      <Sfx src="sfx-focus.mp3" at={2} />
-      <Sfx src="sfx-tape.mp3" at={8} vol={0.5} />
-      <Sfx src="sfx-pop.mp3" at={fr(T.pas) + 12} />
-      <Sfx src="sfx-sparkle.mp3" at={fr(T.pas) + 14} vol={0.5} />
-      <Sfx src="sfx-whoosh.mp3" at={s2 - 4} vol={0.5} />
-      <Sfx src="sfx-boing.mp3" at={s2 + 10} vol={0.45} />
-      <Sfx src="sfx-pop.mp3" at={fr(T.normal)} />
-      <Sfx src="sfx-whoosh.mp3" at={s3 - 4} vol={0.5} />
-      <Sfx src="sfx-whoosh.mp3" at={s4 - 4} vol={0.5} />
-      <Sfx src="sfx-focus.mp3" at={s4 + 6} />
-      <Sfx src="sfx-whoosh.mp3" at={s5 - 4} vol={0.5} />
-      <Sfx src="sfx-pop.mp3" at={s5 + fr(1.0)} />
+      <Sfx src="sfx-focus.mp3" at={2} vol={0.35} />
+      <Sfx src="sfx-tape.mp3" at={8} vol={0.3} />
+      <Sfx src="sfx-pop.mp3" at={fr(T.pas) + 12} vol={0.4} />
+      <Sfx src="sfx-sparkle.mp3" at={fr(T.pas) + 14} vol={0.3} />
+      <Sfx src="sfx-pop.mp3" at={fr(T.normal)} vol={0.4} />
+      <Sfx src="sfx-focus.mp3" at={s4 + 6} vol={0.35} />
+      <Sfx src="sfx-pop.mp3" at={s5 + fr(1.0)} vol={0.4} />
     </AbsoluteFill>
   );
 };
+
+// Cover still for TikTok (cover_media_id / thumbnail): focus scene after Mama enters, with the question as headline.
+export const LihatJelasCover: React.FC = () => (
+  <AbsoluteFill style={{background: C.bg}}>
+    <Fonts />
+    <Sequence from={-fr(T.pas) - 20}><SceneFocus /></Sequence>
+    <div style={{position: 'absolute', left: SAFE.left, right: 1080 - SAFE.right, top: 260, ...display, fontSize: 80, lineHeight: 1.08, color: C.ink}}>
+      Bayi baru lahir lihat jelas <span style={{color: C.terraDeep}}>sejauh apa?</span>
+    </div>
+  </AbsoluteFill>
+);
