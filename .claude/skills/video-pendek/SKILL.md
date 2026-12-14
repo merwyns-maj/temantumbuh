@@ -9,6 +9,8 @@ description: Make TemanTumbuh short videos that people keep watching past second
 
 All 5 voiced videos (ASIP ml, alergi, urutan gigi, main di lantai, pasta gigi) lost most viewers **at 0:01**. They were 37 to 43 seconds long, opened on a still prop with a slow text line, and the voice started after the text. Median views 223; the two affiliate videos got 80 and 85. Follows on the alergi video were mostly from Promote (20% "Other" traffic), so they don't prove video converts.
 
+**Characters match the covers (from 15 Dec 2026).** Draw people in the kit v2 style (`tools/kit.py`, gambar-svg): one dark-brown outline, egg heads, far-side shade, glinting eyes, blush; or animate traced stickers from `design/stickers/`. Never the old round-head faces. v01 (`motion/src/LihatJelas.tsx`) is the reference.
+
 ## Rules
 
 1. **Answer in the first frame.** The number or the verdict is on screen at 0.0 s and the voice says it in the first second ("Delapan belas bulan? Normalnya tiga kata.").

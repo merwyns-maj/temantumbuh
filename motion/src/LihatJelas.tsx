@@ -55,42 +55,60 @@ const Room: React.FC<{gray?: number}> = ({gray = 0}) => {
   );
 };
 
-// A baby face whose pupils can be moved: dx (-1..1 each eye) and cross (0..1 makes them meet in the middle).
+// Kit v2 style (tools/kit.py): one dark-brown outline, egg head, far-side shade, glinting eyes, blush.
+const INK = '#4A3F35', KSKIN = '#F6CDBD', KSKIN_SH = '#E9B19E', KBLUSH = '#F2A08C';
+const EGG = 'M0.0,-102.0 C28.0,-102.0 67.3,-81.5 84.0,-62.0 C100.7,-42.5 102.3,-9.0 100.0,15.0 C97.7,39.0 86.7,68.2 70.0,82.0 C53.3,95.8 23.3,98.0 0.0,98.0 C-23.3,98.0 -53.3,95.8 -70.0,82.0 C-86.7,68.2 -97.7,39.0 -100.0,15.0 C-102.3,-9.0 -100.7,-42.5 -84.0,-62.0 C-67.3,-81.5 -28.0,-102.0 0.0,-102.0 Z';
+const EGG_SH = 'M55.0,-70.0 C70,-50 93.8,-15.0 95.0,10.0 C96.2,35.0 71.2,67.3 62.0,80.0 C52.8,92.7 37.3,97.7 40.0,86.0 C42.7,74.3 75.5,36.0 78.0,10.0 C80.5,-16.0 66,-48 55.0,-70.0 Z';
+const ONESIE = 'M0.0,80.0 C20.7,80.0 47.3,90.0 62.0,105.0 C76.7,120.0 98.3,158.3 88.0,170.0 C77.7,181.7 29.3,175.0 0.0,175.0 C-29.3,175.0 -77.7,181.7 -88.0,170.0 C-98.3,158.3 -76.7,120.0 -62.0,105.0 C-47.3,90.0 -20.7,80.0 0.0,80.0 Z';
+
+// A baby face whose pupils can be moved: look (-1..1) and cross (0..1 makes them meet in the middle).
 const BabyFace: React.FC<{size: number; look?: number; cross?: number; happy?: number}> = ({size, look = 0, cross = 0, happy = 1}) => {
-  const r = 100;
   const eye = (side: -1 | 1) => {
-    const ex = side * 36, ey = -5;
-    const px = ex + look * 10 - side * cross * 16;
+    const ex = side * 38, ey = 8;
+    const px = ex + look * 8 - side * cross * 12;
     return (<g key={side}>
-      <ellipse cx={ex} cy={ey} rx={17} ry={19} fill="#fff" />
-      <circle cx={px} cy={ey + 2} r={11} fill={HAIR} />
-      <circle cx={px + 4} cy={ey - 3} r={4} fill="#fff" />
+      <ellipse cx={ex} cy={ey} rx={17} ry={19} fill="#fff" stroke={INK} strokeWidth={4} />
+      <ellipse cx={px} cy={ey + 2} rx={10} ry={11.5} fill={INK} />
+      <circle cx={px + 3.5} cy={ey - 3} r={3.6} fill="#fff" />
+      <path d={`M${ex - 12} ${ey - 30} Q${ex} ${ey - 36} ${ex + 12} ${ey - 31}`} stroke={INK} strokeWidth={4} fill="none" strokeLinecap="round" />
     </g>);
   };
   return (
     <svg width={size} height={size * 1.2} viewBox="-130 -150 260 312">
-      <rect x={-70} y={90} width={140} height={80} rx={40} fill={C.sun} />
-      <circle cx={0} cy={0} r={r} fill={SKIN} />
-      <path d={`M-95 -25 Q-90 -105 0 -102 Q90 -105 95 -25 Q50 -60 0 -55 Q-50 -65 -95 -25Z`} fill={HAIR} />
-      <path d="M-5 -100 Q20 -135 35 -115" stroke={HAIR} strokeWidth={12} fill="none" strokeLinecap="round" />
-      <ellipse cx={-55} cy={32} rx={16} ry={10} fill={CHEEK} opacity={0.6} />
-      <ellipse cx={55} cy={32} rx={16} ry={10} fill={CHEEK} opacity={0.6} />
+      <path d={ONESIE} fill="#E07856" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      <path d="M-24 96 Q0 110 24 96" stroke={INK} strokeWidth={4} fill="none" strokeLinecap="round" />
+      <ellipse cx={-98} cy={14} rx={17} ry={22} fill={KSKIN} stroke={INK} strokeWidth={5} />
+      <ellipse cx={98} cy={14} rx={17} ry={22} fill={KSKIN} stroke={INK} strokeWidth={5} />
+      <path d={EGG} fill={KSKIN} />
+      <path d={EGG_SH} fill={KSKIN_SH} />
+      <path d={EGG} fill="none" stroke={INK} strokeWidth={5} />
+      <path d="M-12 -100 Q-4 -124 14 -120 Q22 -114 10 -104" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <ellipse cx={-58} cy={40} rx={16} ry={10} fill={KBLUSH} />
+      <ellipse cx={58} cy={40} rx={16} ry={10} fill={KBLUSH} />
       {eye(-1)}{eye(1)}
-      <path d={`M-18 45 Q0 ${45 + 18 * happy} 18 45`} stroke={C.terraDeep} strokeWidth={7} fill="none" strokeLinecap="round" />
+      <path d={`M-17 52 Q0 ${52 + 16 * happy} 17 52`} stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
     </svg>
   );
 };
 
+const HIJAB_P = 'M0.0,-128.0 C30.7,-128.0 73.3,-104.7 92.0,-80.0 C110.7,-55.3 111.3,-13.0 112.0,20.0 C112.7,53.0 114.7,98.0 96.0,118.0 C77.3,138.0 32.0,140.0 0.0,140.0 C-32.0,140.0 -77.3,138.0 -96.0,118.0 C-114.7,98.0 -112.7,53.0 -112.0,20.0 C-111.3,-13.0 -110.7,-55.3 -92.0,-80.0 C-73.3,-104.7 -30.7,-128.0 0.0,-128.0 Z';
+const FACE_P = 'M0.0,-82.0 C22.0,-82.0 53.3,-66.0 66.0,-50.0 C78.7,-34.0 78.7,-6.7 76.0,14.0 C73.3,34.7 62.7,61.0 50.0,74.0 C37.3,87.0 16.7,92.0 0.0,92.0 C-16.7,92.0 -37.3,87.0 -50.0,74.0 C-62.7,61.0 -73.3,34.7 -76.0,14.0 C-78.7,-6.7 -78.7,-34.0 -66.0,-50.0 C-53.3,-66.0 -22.0,-82.0 0.0,-82.0 Z';
+
+// Mama in a terracotta hijab, eyes softly closed and smiling (matches the ibu-hijab stickers).
 const MamaFace: React.FC<{size: number}> = ({size}) => (
-  <svg width={size} height={size} viewBox="-130 -130 260 260">
-    <circle cx={0} cy={0} r={118} fill={HIJAB} />
-    <ellipse cx={0} cy={8} rx={86} ry={92} fill={SKIN} />
-    <path d="M-88 -10 Q-80 -95 0 -92 Q80 -95 88 -10 Q60 -70 0 -72 Q-60 -70 -88 -10Z" fill={HIJAB2} />
-    <path d="M-48 0 Q-36 -12 -24 0" stroke={HAIR} strokeWidth={7} fill="none" strokeLinecap="round" />
-    <path d="M24 0 Q36 -12 48 0" stroke={HAIR} strokeWidth={7} fill="none" strokeLinecap="round" />
-    <ellipse cx={-52} cy={30} rx={15} ry={9} fill={CHEEK} opacity={0.6} />
-    <ellipse cx={52} cy={30} rx={15} ry={9} fill={CHEEK} opacity={0.6} />
-    <path d="M-20 42 Q0 62 20 42" stroke={C.terraDeep} strokeWidth={7} fill="none" strokeLinecap="round" />
+  <svg width={size} height={size} viewBox="-130 -140 260 280">
+    <path d={HIJAB_P} fill="#D46F4F" stroke={INK} strokeWidth={5} />
+    <path d="M60 -96 Q98 -50 100 30 Q90 -40 50 -92 Z" fill="#BD5C3E" />
+    <path d={FACE_P} fill={KSKIN} stroke={INK} strokeWidth={5} />
+    <path d="M40 -70 Q72 -30 70 20 Q64 60 46 76 Q62 30 58 -10 Q54 -48 40 -70 Z" fill={KSKIN_SH} />
+    <path d={FACE_P} fill="none" stroke={INK} strokeWidth={5} />
+    <path d="M-46 4 Q-34 -8 -22 4" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
+    <path d="M22 4 Q34 -8 46 4" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
+    <path d="M-48 -22 Q-36 -30 -24 -24" stroke={INK} strokeWidth={4} fill="none" strokeLinecap="round" />
+    <path d="M24 -24 Q36 -30 48 -22" stroke={INK} strokeWidth={4} fill="none" strokeLinecap="round" />
+    <ellipse cx={-50} cy={34} rx={15} ry={9} fill={KBLUSH} />
+    <ellipse cx={50} cy={34} rx={15} ry={9} fill={KBLUSH} />
+    <path d="M-18 46 Q0 64 18 46" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
   </svg>
 );
 
