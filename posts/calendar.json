@@ -1397,6 +1397,42 @@
    "format": "carousel",
    "tebar_post_id": "9a169d46-d65f-4820-a47d-ae1751135e98",
    "approved": "Merwyn, 13 Dec (chat)"
+  },
+  {
+   "slug": "w8-takut-ditinggal",
+   "status": "scheduled",
+   "date": "2026-12-17",
+   "slot": "19:00",
+   "format": "carousel",
+   "tebar_post_id": "e00cc3ef-1702-49d3-844c-f024964b4495",
+   "approved": "2026-12-14"
+  },
+  {
+   "slug": "w8-toilet-training",
+   "status": "scheduled",
+   "date": "2026-12-18",
+   "slot": "12:00",
+   "format": "carousel",
+   "tebar_post_id": "6fae3770-bb6a-463f-9ee4-8ee06ead6190",
+   "approved": "2026-12-14"
+  },
+  {
+   "slug": "w8-mudik-bayi",
+   "status": "scheduled",
+   "date": "2026-12-19",
+   "slot": "12:00",
+   "format": "carousel",
+   "tebar_post_id": "1ea1498b-7abc-44da-8530-ef71c5c4d92b",
+   "approved": "2026-12-14"
+  },
+  {
+   "slug": "w9-gelas-pertama",
+   "status": "approved-app-post",
+   "date": "2026-12-25",
+   "slot": "19:00",
+   "format": "carousel",
+   "approved": "2026-12-14",
+   "note": "Affiliate: Merwyn posts from the TikTok app with the yellow basket; product TBD"
   }
  ],
  "backlog": [
