@@ -23,7 +23,7 @@ From 14 Dec 2026 the art comes from an image model, not from `people.py` shapes.
 - Ask the image model for single subjects on a plain cream background when the picture is meant for the library; they cut cleanly. Scenes with doors, windows or furniture behind a person do not (the 14 Dec mother at the door was left out).
 - `tools/vectorize.py <png> [clean|detail]` traces a whole picture. `clean` can drop faint marks (it lost the p01 soft-spot marker), so re-run the safety check on any traced or composed picture.
 
-Tools: ElevenLabs MCP `creative_generate_image`. References: `creative_add_flow_asset_node` (a past generation, e.g. the style anchor) and `creative_attach_reference_file` (a public https file; push pose references to `design/refs/` in the public repo and use the raw.githubusercontent.com link). One flow per post, one run of 4 per post; never re-run to retry (each run charges credits). Pick, then download the SVG or PNG from `full_res_url` (signed, about 2 h) into `design/svg/ai/<slug>-<name>.svg|png`, and set `"art"` in the spec.
+Tools: ElevenLabs MCP `creative_generate_image`. References: `creative_add_flow_asset_node` (a past generation, e.g. the style anchor) and `creative_attach_reference_file` (a public https file; push pose references to `design/refs/` in the public repo and use the raw.githubusercontent.com link). One flow per post, one picture per post (generations_count 1); never re-run to retry (each run charges credits). Pick, then download the SVG or PNG from `full_res_url` (signed, about 2 h) into `design/svg/ai/<slug>-<name>.svg|png`, and set `"art"` in the spec.
 
 ## Prompt template
 
