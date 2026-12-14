@@ -94,7 +94,7 @@
   },
   {
    "type": "close_v3",
-   "next": "Bayi bisa lihat jelas umur berapa?",
+   "next": "Lingkar kepala normal per usia berapa?",
    "pill": "SIMPAN BUAT CEK NANTI",
    "source": "Sumber: MedlinePlus (NIH) Fontanelles, bulging and sunken. American Family Physician (2003), The Abnormal Fontanel. AAP HealthyChildren.org. Kemenkes, Buku KIA (grafik lingkar kepala).",
    "disclaimer": true,

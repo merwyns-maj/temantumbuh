@@ -272,4 +272,4 @@ Evaluation doc: claude.ai Docs "TemanTumbuh revamp v3: evaluation and plan". Pip
 5. Yellow basket only on lookup topics, at most 1 post in 5.
 6. Branch `revamp-v3` merged into main: the v3 agents and skills are the default pipeline.
 
-Test G starts with #PatokanUmur 01 (Tue 15 Dec 12:00). #PatokanUmur 02 (bayi bisa lihat jelas umur berapa?) is promised for Mon 21 Dec 19:00.
+Test G starts with #PatokanUmur 01 (Tue 15 Dec 12:00). #PatokanUmur 02 (lingkar kepala normal per usia) is promised for Mon 21 Dec 19:00. The vision topic became video v01 (Melati v4 voice, ElevenLabs music and sfx).
