@@ -260,3 +260,16 @@ Run it across all posts, add the table to the weekly review, and feed it into th
 **Input from Merwyn:** product screenshots from the TikTok Shop affiliate marketplace, due Mon 8 Dec.
 
 **Ads:** the Rp 200k Promote test is already running (Merwyn, 3 Dec). The affiliate posts themselves are not boosted.
+
+## 16. Revamp v3 decisions (Merwyn, 14 Dec 2026: "all good, proceed")
+
+Evaluation doc: claude.ai Docs "TemanTumbuh revamp v3: evaluation and plan". Pipeline: `docs/pipeline-v3.md`.
+
+1. v3 look approved for Test G (big number cover, colour rotation, drawn slide 2, 4 slides). Renderer: `tools/render_v3.py`.
+2. Tue 15 Dec 12:00 Bantal peyang is swapped for #PatokanUmur 01 (ubun-ubun) once Merwyn approves the slides. Bantal goes back to the backlog.
+3. Instagram Reels and Threads parked until TikTok reaches 5K followers.
+4. Dad, play and parenting-skill posts stopped on TikTok. Play ideas move to the worksheet product.
+5. Yellow basket only on lookup topics, at most 1 post in 5.
+6. Branch `revamp-v3` merged into main: the v3 agents and skills are the default pipeline.
+
+Test G starts with #PatokanUmur 01 (Tue 15 Dec 12:00). #PatokanUmur 02 (bayi bisa lihat jelas umur berapa?) is promised for Mon 21 Dec 19:00.
