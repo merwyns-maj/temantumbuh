@@ -2,7 +2,7 @@
 // Native move: the whole world is blurred except a sharp focus bubble at 20-25 cm.
 // Sources: AOA Infant Vision (8-10 in focus, wandering eyes first 2 months, 3D at ~5 months), AAO (tracking by 3 months, colour by ~5 months).
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate} from 'remotion';
+import {AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate} from 'remotion';
 import {C, Fonts, display, body, wordsFrom, at, usePop, ease, Word, SAFE, CX, merge} from './kit';
 import align from './data/v01-align.json';
 
@@ -213,6 +213,14 @@ const SceneColour: React.FC = () => {
   );
 };
 
+// TemanTumbuh mark, left, just under the scene area and above where TikTok's caption text starts on a 9:16 video.
+const Brand: React.FC<{dark?: boolean}> = ({dark = false}) => (
+  <div style={{position: 'absolute', left: SAFE.left, top: 1515, display: 'flex', alignItems: 'center', gap: 14}}>
+    <Img src={staticFile(dark ? 'tt-primary-dark.svg' : 'tt-primary.svg')} style={{height: 84}} />
+    <div style={{...body, fontSize: 40, color: dark ? '#FBF4EA' : C.ink}}>TemanTumbuh</div>
+  </div>
+);
+
 const SceneEnd: React.FC = () => {
   const a = usePop(0), b = usePop(fr(1.0)), c = usePop(fr(1.6));
   return (
@@ -223,7 +231,11 @@ const SceneEnd: React.FC = () => {
         <div style={{...body, fontSize: 32, color: C.muted, marginTop: 20}}>Sumber: AOA, American Academy of Ophthalmology</div>
       </div>
       <div style={{position: 'absolute', left: SAFE.left, top: 1010, transform: `scale(${b})`, transformOrigin: 'left', background: C.terraDeep, color: '#fff', ...body, fontSize: 46, padding: '20px 40px', borderRadius: 50}}>SIMPAN BUAT CEK NANTI</div>
-      <div style={{position: 'absolute', left: SAFE.left, top: 1150, opacity: c, ...body, fontSize: 40, color: C.sun}}>#PatokanUmur · TemanTumbuh</div>
+      <div style={{position: 'absolute', left: SAFE.left, top: 300, transform: `scale(${a})`, transformOrigin: 'left', display: 'flex', alignItems: 'center', gap: 22}}>
+        <Img src={staticFile('tt-primary-dark.svg')} style={{height: 150}} />
+        <div style={{...display, fontSize: 70, color: '#FBF4EA'}}>TemanTumbuh</div>
+      </div>
+      <div style={{position: 'absolute', left: SAFE.left, top: 1150, opacity: c, ...body, fontSize: 40, color: C.sun}}>#PatokanUmur</div>
     </AbsoluteFill>
   );
 };
@@ -245,6 +257,7 @@ export const LihatJelas: React.FC = () => {
       <Sequence from={s4} durationInFrames={s5 - s4}><SceneColour /></Sequence>
       <Sequence from={s5}><SceneEnd /></Sequence>
       {f < s5 && <TopCaptions until={T.tapi} />}
+      {f < s5 && <Brand />}
       <Audio src={staticFile('v01-lihat-melati.mp3')} />
       <Audio src={staticFile('v01-bed.mp3')} volume={bedVol} />
       <Sfx src="sfx-focus.mp3" at={2} vol={0.35} />
@@ -266,5 +279,6 @@ export const LihatJelasCover: React.FC = () => (
     <div style={{position: 'absolute', left: SAFE.left, right: 1080 - SAFE.right, top: 260, ...display, fontSize: 80, lineHeight: 1.08, color: C.ink}}>
       Bayi baru lahir lihat jelas <span style={{color: C.terraDeep}}>sejauh apa?</span>
     </div>
+    <Brand />
   </AbsoluteFill>
 );
