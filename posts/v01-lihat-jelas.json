@@ -1,0 +1,16 @@
+{
+ "design": "v3",
+ "format": "video",
+ "series": "patokan",
+ "job": "save",
+ "video": "motion/src/LihatJelas.tsx",
+ "voice": "ElevenLabs Melati (wwJyGJhlbQfNmPt9DbbT), eleven_v4, audio tags. Bed: ElevenLabs music. Sfx: ElevenLabs sound effects",
+ "tiktok_title": "Bayi baru lahir bisa lihat jelas sejauh apa?",
+ "first_comment": "Anakmu sekarang umur berapa? 👇",
+ "caption": "Bayi baru lahir paling jelas lihat benda sekitar 20-25 cm dari wajahnya, kira-kira jarak wajahmu waktu nyusuin (AOA). Dua bulan pertama matanya kadang kelihatan juling atau melirik ke mana-mana, itu biasanya normal. Sekitar 3 bulan, matanya mulai bisa ngikutin benda. Sekitar 5 bulan, jarak dan warna makin jelas (AAO).\n\nTapi kalau matanya terus-terusan juling atau belum bisa ngikutin benda di umur 3 bulan, cek ke dokter.\n\nAnakmu sekarang umur berapa?\n\nSumber: American Optometric Association (AOA), American Academy of Ophthalmology (AAO)\n\n#penglihatanbayi #tumbuhkembang #bayi #parentingindonesia #PatokanUmur",
+ "slides": [],
+ "sources": [
+  "AOA, Infant Vision: Birth to 24 Months, https://www.aoa.org/healthy-eyes/eye-health-for-life/infant-vision: primary focus 8 to 10 inches from the face, the distance to a parent's face. First two months eyes may wander or look crossed, usually normal, constant turning needs evaluation. Eyes work together for 3D at around 5 months.",
+  "AAO, Baby vision development: first year, https://www.aao.org/eye-health/diseases/baby-vision-development-first-year: by 3 months eyes should work together to focus and track objects, otherwise talk with the pediatrician. Around 5 months depth perception and good colour vision."
+ ]
+}
