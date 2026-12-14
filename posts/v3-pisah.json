@@ -1,0 +1,96 @@
+{
+ "design": "v3",
+ "series": "v3",
+ "job": "save",
+ "disclaimer": true,
+ "slot": "2026-12-15T19:00:00+07:00",
+ "tebar_post": "e00cc3ef-1702-49d3-844c-f024964b4495",
+ "tiktok_title": "Nangis tiap kamu pergi? Takut ditinggal itu normal: mulai 8 bulan, reda di 2 tahun",
+ "first_comment": "Anakmu umur berapa mulai nempel terus? 👇",
+ "caption": "(caption kept as approved in Tebar)",
+ "slides": [
+  {
+   "type": "cover_v3",
+   "ground": "malam",
+   "chip": "TAKUT DITINGGAL · 8-24 BULAN",
+   "big": "8",
+   "big_unit": "bulan",
+   "lines": [
+    "nangis tiap",
+    "kamu pergi?"
+   ],
+   "sub": "Itu normal. Ini patokannya →",
+   "sub_top": 680,
+   "art": "hero-v3-pisah"
+  },
+  {
+   "type": "ruler",
+   "title": "Takut ditinggal itu ada masanya.",
+   "accent": "ada masanya.",
+   "from": 0,
+   "to": 30,
+   "unit": "bulan",
+   "ticks": [
+    0,
+    8,
+    10,
+    18,
+    24
+   ],
+   "bands": [
+    {
+     "from": 8,
+     "to": 24,
+     "label": "Mulai sekitar 8 bulan",
+     "sub": "umumnya selesai 2 tahun",
+     "tone": "sky"
+    },
+    {
+     "from": 10,
+     "to": 18,
+     "label": "Paling kuat",
+     "sub": "10-18 bulan",
+     "tone": "terra"
+    }
+   ],
+   "pins": [
+    {
+     "at": 24,
+     "label": "2 tahun",
+     "sub": "biasanya udah reda"
+    }
+   ],
+   "source": "Sumber: MSD Manual (2025), AAP HealthyChildren"
+  },
+  {
+   "type": "split",
+   "title": "Yang bantu, dan kapan diobrolin",
+   "left": {
+    "label": "Bantu",
+    "items": [
+     "Pamit singkat dan tenang",
+     "Jangan pergi diam-diam",
+     "Main cilukba",
+     "Latihan pisah sebentar dulu"
+    ]
+   },
+   "right": {
+    "label": "Obrolin",
+    "items": [
+     "Masih berat setelah umur 2 tahun",
+     "Sampai ganggu kesehariannya: ke dokter anak"
+    ]
+   },
+   "note": "Nangisnya tanda dia lekat sama kamu, bukan manja."
+  },
+  {
+   "type": "close_v3",
+   "when": "BESOK, RABU 12.00",
+   "next": "Baby walker bikin cepat jalan? Cek datanya.",
+   "pill": "SIMPAN BUAT NANTI",
+   "source": "Sumber: MSD Manual (2025), AAP HealthyChildren",
+   "disclaimer": true
+  }
+ ],
+ "sources": []
+}

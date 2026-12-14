@@ -1,0 +1,77 @@
+{
+ "design": "v3",
+ "series": "v3",
+ "job": "save",
+ "disclaimer": true,
+ "slot": "2026-12-17T19:00:00+07:00",
+ "tebar_post": "9ba229eb-640a-40e6-b96c-1973a457b81e",
+ "tiktok_title": "Gendong bayi: kakinya bentuk M, bukan menjuntai. Plus cek TICKS biar napasnya aman",
+ "first_comment": "Kamu biasa pakai gendongan apa? 👇",
+ "caption": "(caption kept as approved in Tebar)",
+ "slides": [
+  {
+   "type": "cover_v3",
+   "ground": "blush",
+   "chip": "GENDONG BAYI · 0-12 BULAN",
+   "big": "M",
+   "big_unit": "bentuk kaki",
+   "lines": [
+    "bukan lurus",
+    "menjuntai"
+   ],
+   "accent": 0,
+   "sub": "Panggulnya lagi tumbuh. Cek ini →",
+   "sub_top": 680,
+   "art": "big-v3-gendong-cmp"
+  },
+  {
+   "type": "art",
+   "title": "Bedanya kelihatan di kakinya:",
+   "art": "big-v3-gendong-cmp",
+   "note": "Lutut lebih tinggi dari pantat, paha ditopang dari lutut ke lutut, hadap dadamu.",
+   "source": "Sumber: International Hip Dysplasia Institute"
+  },
+  {
+   "type": "cards",
+   "title": "Cek ini biar napasnya aman:",
+   "cols": 1,
+   "top": 300,
+   "cards": [
+    {
+     "head": "Kencang",
+     "line": "nempel di badanmu, nggak melorot",
+     "tone": "terra"
+    },
+    {
+     "head": "Kelihatan",
+     "line": "wajahnya kelihatan tiap kamu nunduk",
+     "tone": "terra"
+    },
+    {
+     "head": "Dekat dicium",
+     "line": "kepalanya bisa kamu cium",
+     "tone": "terra"
+    },
+    {
+     "head": "Dagu naik",
+     "line": "nggak nempel ke dada",
+     "tone": "terra"
+    },
+    {
+     "head": "Punggung ditopang",
+     "line": "ditopang, bukan ketekuk",
+     "tone": "terra"
+    }
+   ]
+  },
+  {
+   "type": "close_v3",
+   "when": "BESOK, JUMAT 12.00",
+   "next": "Toilet training mulai umur berapa?",
+   "pill": "SIMPAN BUAT CEK",
+   "source": "Sumber: International Hip Dysplasia Institute, UK Sling Consortium (TICKS)",
+   "disclaimer": true
+  }
+ ],
+ "sources": []
+}

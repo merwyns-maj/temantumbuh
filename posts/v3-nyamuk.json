@@ -1,0 +1,107 @@
+{
+ "design": "v3",
+ "series": "v3",
+ "job": "save",
+ "disclaimer": true,
+ "slot": "2026-12-17T12:00:00+07:00",
+ "tebar_post": "9c920b6b-1927-4248-a137-da3c1f6501ff",
+ "tiktok_title": "Lotion nyamuk buat bayi? Cek umurnya dulu. Aturan per usia plus 3M Plus musim hujan",
+ "first_comment": "Di rumahmu, nyamuk paling banyak jam berapa? 👇",
+ "caption": "(caption kept as approved in Tebar)",
+ "slides": [
+  {
+   "type": "cover_v3",
+   "ground": "malam",
+   "chip": "LOTION NYAMUK · 0-5 TAHUN",
+   "big": "2",
+   "big_unit": "bulan",
+   "lines": [
+    "lotion nyamuk",
+    "boleh mulai?"
+   ],
+   "sub": "Cek aturan per usianya →",
+   "sub_top": 680,
+   "art": "hero-v3-nyamuk"
+  },
+  {
+   "type": "ruler",
+   "title": "Lotion nyamuk ada aturan umurnya.",
+   "accent": "aturan umurnya.",
+   "from": 0,
+   "to": 48,
+   "unit": "bulan",
+   "ticks": [
+    0,
+    12,
+    24,
+    36,
+    48
+   ],
+   "bands": [
+    {
+     "from": 0,
+     "to": 2,
+     "label": "Di bawah 2 bulan",
+     "sub": "kelambu aja",
+     "tone": "sky"
+    },
+    {
+     "from": 2,
+     "to": 48,
+     "label": "2 bulan ke atas",
+     "sub": "DEET paling tinggi 30%",
+     "tone": "sage"
+    }
+   ],
+   "pins": [
+    {
+     "at": 36,
+     "label": "3 tahun",
+     "sub": "baru boleh lemon eucalyptus"
+    }
+   ],
+   "source": "Sumber: AAP, CDC"
+  },
+  {
+   "type": "cards",
+   "title": "Pakainya, plus 3M Plus di rumah:",
+   "cards": [
+    {
+     "icon": "👐",
+     "head": "Tanganmu dulu",
+     "line": "baru oles ke kulit anak",
+     "tone": "sage"
+    },
+    {
+     "icon": "🚫",
+     "head": "Hindari",
+     "line": "tangan, mata, mulut, kulit luka",
+     "tone": "terra"
+    },
+    {
+     "icon": "🪣",
+     "head": "3M",
+     "line": "menguras, menutup, mendaur ulang",
+     "tone": "sun"
+    },
+    {
+     "icon": "🛏️",
+     "head": "Plus",
+     "line": "kelambu, baju panjang, kasa jendela",
+     "tone": "sun"
+    }
+   ],
+   "note": "Demam tinggi 2 hari lebih? Periksa ke dokter.",
+   "source": "Sumber: AAP, CDC, Kemenkes (2026)"
+  },
+  {
+   "type": "close_v3",
+   "when": "NANTI MALAM, 19.00",
+   "next": "Gendong bayi: kakinya harus bentuk M.",
+   "pill": "SIMPAN BUAT BELANJA",
+   "source": "Sumber: AAP, CDC, Kemenkes (2026)",
+   "disclaimer": true
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,63 @@
+{
+ "design": "v3",
+ "series": "v3",
+ "job": "save",
+ "disclaimer": true,
+ "slot": "2026-12-19T12:00:00+07:00",
+ "tebar_post": "1ea1498b-7abc-44da-8530-ef71c5c4d92b",
+ "tiktok_title": "Mudik Nataru bawa bayi: car seat hadap belakang, bukan dipangku",
+ "first_comment": "Mudik ke mana tahun ini? 👇",
+ "caption": "(caption kept as approved in Tebar)",
+ "slides": [
+  {
+   "type": "cover_v3",
+   "qfirst": true,
+   "ground": "malam",
+   "chip": "MUDIK NAIK MOBIL · 0-2 TAHUN",
+   "lines": [
+    "Mudik naik mobil,",
+    "bayi dipangku",
+    "aman nggak?"
+   ],
+   "accent": 2,
+   "sub": "Bedanya kelihatan di sini →",
+   "art": "big-v3-mudik-cmp",
+   "art_top": 760
+  },
+  {
+   "type": "art",
+   "title": "Di mobil, bedanya gini:",
+   "art": "big-v3-mudik-cmp",
+   "note": "Hadap belakang, di kursi belakang, selama mungkin.",
+   "source": "Sumber: AAP HealthyChildren"
+  },
+  {
+   "type": "split",
+   "title": "Pas perjalanan",
+   "left": {
+    "label": "Istirahat rutin",
+    "items": [
+     "Banyak panduan pakai patokan 2 jam",
+     "Keluarin dari car seat, susui, ganti popok"
+    ]
+   },
+   "right": {
+    "label": "Segera",
+    "items": [
+     "Kepalanya jatuh ke depan: berhenti, betulin",
+     "Sampai tujuan: pindah ke kasur datar"
+    ]
+   },
+   "note": "Nggak ada angka resmi soal jam istirahat. Yang penting rutin."
+  },
+  {
+   "type": "close_v3",
+   "when": "NANTI MALAM, 19.00",
+   "next": "Video: bayi baru lahir bisa lihat jelas sejauh apa?",
+   "pill": "SIMPAN BUAT MUDIK",
+   "source": "Sumber: AAP HealthyChildren, The Lullaby Trust",
+   "disclaimer": true
+  }
+ ],
+ "sources": []
+}

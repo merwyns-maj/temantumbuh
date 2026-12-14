@@ -1323,60 +1323,6 @@
    "status": "proposed: draft in TikTok inbox (approved 10 Dec), Merwyn posts from app"
   },
   {
-   "slug": "w8-bantal-peyang",
-   "status": "scheduled",
-   "date": "2026-12-15",
-   "slot": "12:00",
-   "format": "carousel",
-   "tebar_post_id": "e4abd4bb-a93a-4b4d-87d2-475014e70224",
-   "approved": "Merwyn, 13 Dec (chat)"
-  },
-  {
-   "slug": "w8-gendong-m",
-   "status": "scheduled",
-   "date": "2026-12-15",
-   "slot": "19:00",
-   "format": "carousel",
-   "tebar_post_id": "9ba229eb-640a-40e6-b96c-1973a457b81e",
-   "approved": "Merwyn, 13 Dec (chat)"
-  },
-  {
-   "slug": "w8-baby-walker",
-   "status": "scheduled",
-   "date": "2026-12-16",
-   "slot": "12:00",
-   "format": "carousel",
-   "tebar_post_id": "36696d38-6944-4a18-9289-cc4a7dbad096",
-   "approved": "Merwyn, 13 Dec (chat)"
-  },
-  {
-   "slug": "w8-diare-hujan",
-   "status": "scheduled",
-   "date": "2026-12-16",
-   "slot": "19:00",
-   "format": "carousel",
-   "tebar_post_id": "19bac605-558c-4195-9396-23305a0ac166",
-   "approved": "Merwyn, 13 Dec (chat)"
-  },
-  {
-   "slug": "w8-nyamuk-dbd",
-   "status": "scheduled",
-   "date": "2026-12-17",
-   "slot": "12:00",
-   "format": "carousel",
-   "tebar_post_id": "9c920b6b-1927-4248-a137-da3c1f6501ff",
-   "approved": "Merwyn, 13 Dec (chat)"
-  },
-  {
-   "slug": "w8-tersedak",
-   "status": "scheduled",
-   "date": "2026-12-18",
-   "slot": "19:00",
-   "format": "carousel",
-   "tebar_post_id": "70f80597-d429-446f-9f5d-cc2ff856e495",
-   "approved": "Merwyn, 13 Dec (chat)"
-  },
-  {
    "slug": "w8-sembelit-mpasi",
    "status": "published",
    "date": "2026-12-14",
@@ -1386,29 +1332,100 @@
    "approved": "Merwyn, 13 Dec (chat)"
   },
   {
-   "slug": "w9-hari-ibu",
-   "status": "scheduled",
-   "date": "2026-12-22",
-   "slot": "19:00",
-   "format": "carousel",
-   "tebar_post_id": "9a169d46-d65f-4820-a47d-ae1751135e98",
-   "approved": "Merwyn, 13 Dec (chat)"
-  },
-  {
-   "slug": "p01-ubun-ubun",
-   "status": "review",
    "date": "2026-12-15",
    "slot": "12:00",
-   "format": "carousel",
+   "slug": "p01-ubun-ubun",
+   "status": "dijadwalkan",
    "design": "v3",
-   "replaces": "w8-bantal-peyang",
-   "tebar_media_ids": [
-    "b462d3e1-28a9-42ed-a2f7-207fa72a8a37",
-    "1ddfe998-da00-4b66-ad12-249c21a6d603",
-    "bf130d91-d8de-448e-8f70-c3b68a293677",
-    "030b1c87-026b-473c-b78f-c1d5811de7d6"
-   ],
-   "note": "On approval: update Tebar post e4abd4bb (Bantal) with this text and media; Bantal goes back to backlog. Slide 4 teaser changed to lingkar kepala (Merwyn, 14 Dec)."
+   "tebar_post": "e4abd4bb"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "19:00",
+   "slug": "v3-pisah",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "e00cc3ef"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "12:00",
+   "slug": "v3-walker",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "36696d38"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "19:00",
+   "slug": "v3-diare",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "19bac605"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "12:00",
+   "slug": "v3-nyamuk",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "9c920b6b"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "19:00",
+   "slug": "v3-gendong",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "9ba229eb"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "12:00",
+   "slug": "v3-potty",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "6fae3770"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "19:00",
+   "slug": "v3-tersedak",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "70f80597"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "12:00",
+   "slug": "v3-mudik",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "1ea1498b"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "19:00",
+   "slug": "v01-lihat-jelas",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "21f246e7"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "19:00",
+   "slug": "p02-lingkar-kepala",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "960cbdb3"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "19:00",
+   "slug": "v3-ibu",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "tebar_post": "9a169d46"
   }
  ],
  "backlog": [

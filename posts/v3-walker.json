@@ -1,0 +1,100 @@
+{
+ "design": "v3",
+ "series": "v3",
+ "job": "send",
+ "disclaimer": true,
+ "slot": "2026-12-16T12:00:00+07:00",
+ "tebar_post": "36696d38-6944-4a18-9289-cc4a7dbad096",
+ "tiktok_title": "Baby walker bukan pelatih jalan. 230 ribu bayi masuk IGD, kebanyakan jatuh dari tangga",
+ "first_comment": "Di rumahmu masih ada baby walker nggak? 👇",
+ "caption": "(caption kept as approved in Tebar)",
+ "slides": [
+  {
+   "type": "cover_v3",
+   "ground": "sun",
+   "chip": "BABY WALKER · 6-15 BULAN",
+   "big": "230rb",
+   "big_unit": "bayi",
+   "lines": [
+    "ke IGD di AS",
+    "karena baby walker"
+   ],
+   "sub": "Bikin cepat jalan? Belum terbukti →",
+   "sub_top": 680,
+   "art": "hero-v3-walker"
+  },
+  {
+   "type": "cards",
+   "title": "Data 25 tahun di Amerika:",
+   "cards": [
+    {
+     "icon": "🏥",
+     "head": "230 ribu",
+     "line": "bayi di bawah 15 bulan masuk IGD",
+     "tone": "terra"
+    },
+    {
+     "icon": "🪜",
+     "head": "3 dari 4",
+     "line": "jatuh dari tangga",
+     "tone": "terra"
+    },
+    {
+     "icon": "🧠",
+     "head": "9 dari 10",
+     "line": "cederanya di kepala atau leher",
+     "tone": "terra"
+    },
+    {
+     "icon": "💨",
+     "head": "1 m/detik",
+     "line": "lebih cepat dari kamu sempat nengok",
+     "tone": "sun"
+    }
+   ],
+   "note": "AAP sampai minta baby walker dilarang. Kanada udah melarangnya.",
+   "source": "Sumber: Pediatrics (2018), AAP"
+  },
+  {
+   "type": "ruler",
+   "title": "Jalan sendiri itu rentangnya lebar.",
+   "accent": "rentangnya lebar.",
+   "from": 0,
+   "to": 24,
+   "unit": "bulan",
+   "ticks": [
+    0,
+    8,
+    12,
+    18,
+    24
+   ],
+   "bands": [
+    {
+     "from": 8,
+     "to": 17.5,
+     "label": "Normalnya jalan sendiri",
+     "sub": "8 sampai 17,5 bulan",
+     "tone": "sage"
+    }
+   ],
+   "pins": [
+    {
+     "at": 18,
+     "label": "18 bulan",
+     "sub": "belum jalan? cek dokter"
+    }
+   ],
+   "source": "Sumber: WHO Motor Development Study, tinjauan sistematis 2017"
+  },
+  {
+   "type": "close_v3",
+   "when": "NANTI MALAM, 19.00",
+   "next": "Anak diare? Oralit dulu, ini contekannya.",
+   "pill": "KIRIM KE NENEK",
+   "source": "Sumber: Pediatrics (2018), AAP, tinjauan sistematis 2017, WHO",
+   "disclaimer": true
+  }
+ ],
+ "sources": []
+}
