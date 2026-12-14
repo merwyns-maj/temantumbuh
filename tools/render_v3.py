@@ -62,7 +62,8 @@ def brand(dark=False):
 def cover(sl):
     g, ink, acc, card = GROUNDS[sl.get('ground', 'malam')]
     lines = ''.join(f'<div style="color:{acc if i == sl.get("accent") else ink}">{E(l)}</div>' for i, l in enumerate(sl['lines']))
-    art = (ROOT / 'design/svg/food' / f"{sl['art']}.svg").as_uri()
+    art = ((ROOT / sl['art_path']) if sl.get('art_path') else (ROOT / 'design/svg/food' / f"{sl['art']}.svg")).as_uri()
+    imgcss = 'width:100%;height:100%;object-fit:cover' if sl.get('art_path') else 'max-width:96%;max-height:92%'
     chip = f'<div style="position:absolute;left:72px;top:96px;border:3px solid {acc};color:{acc};font:800 28px Nunito;padding:8px 22px;border-radius:30px;letter-spacing:1px">{E(sl["chip"])}</div>' if sl.get('chip') else ''
     q = f'<div style="position:absolute;left:72px;right:72px;top:110px;font:600 58px/1.15 Fredoka;color:{acc}">{E(sl["question"])}</div>' if sl.get('question') else ''
     sub = f'<div style="position:absolute;left:72px;right:72px;top:{sl.get("sub_top", 700)}px;font:600 56px Fredoka;color:{acc}">{E(sl["sub"])}</div>' if sl.get('sub') else ''
@@ -75,13 +76,13 @@ def cover(sl):
 <div style="position:absolute;left:72px;right:72px;top:170px">
 <div style="font:600 {sl.get('q_size', 96)}px/1.05 Fredoka">{qlines}</div>{bigblk}
 <div style="font:600 52px Fredoka;color:{acc};margin-top:18px">{E(sl.get('sub',''))}</div></div>
-<div style="position:absolute;left:72px;right:190px;top:{sl.get('art_top', 820)}px;bottom:150px;background:{card};border-radius:48px;display:flex;align-items:center;justify-content:center;overflow:hidden"><img src="{art}" style="max-width:96%;max-height:92%"></div>
+<div style="position:absolute;left:72px;right:190px;top:{sl.get('art_top', 820)}px;bottom:150px;background:{card};border-radius:48px;display:flex;align-items:center;justify-content:center;overflow:hidden"><img src="{art}" style="{imgcss}"></div>
 {brand(dark=sl.get('ground','malam') == 'malam')}</div>"""
     return f"""<div class="s" style="background:{g};color:{ink}">
 {chip}{q}<div style="position:absolute;right:72px;top:104px;font:800 28px Nunito;opacity:.8">{E(sl.get('series_no',''))}</div>
 <div style="position:absolute;left:60px;top:{sl.get('big_top', 170)}px;font:600 260px/1 Fredoka;letter-spacing:-6px">{E(sl['big'])}<span style="font-size:110px;letter-spacing:0;color:{acc}"> {E(sl.get('big_unit',''))}</span></div>
 <div style="position:absolute;left:72px;top:{sl.get('lines_top', 440)}px;font:600 104px/1.02 Fredoka">{lines}</div>{sub}
-<div style="position:absolute;left:72px;right:190px;top:820px;height:450px;background:{card};border-radius:48px;display:flex;align-items:center;justify-content:center;overflow:hidden"><img src="{art}" style="max-width:96%;max-height:92%"></div>
+<div style="position:absolute;left:72px;right:190px;top:820px;height:450px;background:{card};border-radius:48px;display:flex;align-items:center;justify-content:center;overflow:hidden"><img src="{art}" style="{imgcss}"></div>
 {pill}{brand(dark=sl.get('ground','malam') == 'malam')}</div>"""
 
 

@@ -1,111 +1,112 @@
 {
- "design": "v3",
- "series": "patokan",
- "series_no": "#PatokanUmur 01",
- "job": "save",
- "usia": "0-24 BULAN",
- "disclaimer": true,
- "replaces": "w8-bantal-peyang (Tue 15 Dec 12:00), swap approved by Merwyn 14 Dec",
- "tiktok_title": "Ubun-ubun nutup umur berapa? Rentang normal dan kapan ke dokter",
- "first_comment": "Ubun-ubun anakmu nutup umur berapa? 👇",
- "caption": "Ubun-ubun nutup umur berapa? Ada dua. Yang kecil di belakang biasanya udah nutup di umur 1-2 bulan. Yang besar di atas kepala nutupnya pelan, rentangnya 7 sampai 19 bulan (MedlinePlus). Di umur 1 tahun, baru sekitar 4 dari 10 anak yang ubun-ubunnya udah nutup. Di umur 2 tahun, 96 dari 100 udah nutup (AAFP).\n\nKelihatan berdenyut pelan itu normal. Dipegang pelan atau keramas juga aman.\n\nLangsung periksa kalau ubun-ubunnya menonjol padahal bayi lagi tenang dan tegak, apalagi kalau demam atau ngantuk banget. Cekung dalam juga perlu dicek, bisa tanda kurang cairan. Umur 2 tahun belum nutup? Tanyain ke dokter anak.\n\nUbun-ubun anakmu nutup umur berapa?\n\nLingkar kepalanya juga diukur tiap ke posyandu dan dicatat di grafik buku KIA.\n\nSumber: MedlinePlus (NIH), American Family Physician (2003), AAP HealthyChildren.org, Kemenkes (Buku KIA)\n\n#ubunubun #tumbuhkembang #bayi #parentingindonesia #PatokanUmur",
- "slides": [
-  {
-   "type": "cover_v3",
-   "ground": "malam",
-   "big": "1",
-   "big_unit": "tahun",
-   "lines": [
-    "ubun-ubun",
-    "belum nutup?"
-   ],
-   "accent": null,
-   "art": "hero-p01-ubun",
-   "series_no": "#PatokanUmur 01",
-   "chip": "UBUN-UBUN · 0-24 BULAN",
-   "sub": "Masih normal. Ini patokannya →",
-   "sub_top": 680
-  },
-  {
-   "type": "ruler",
-   "title": "Ubun-ubun ada dua, nutupnya beda jauh.",
-   "accent": "beda jauh.",
-   "from": 0,
-   "to": 24,
-   "unit": "bulan",
-   "ticks": [
-    0,
-    2,
-    7,
-    12,
-    19,
-    24
-   ],
-   "bands": [
+  "design": "v3",
+  "series": "patokan",
+  "series_no": "#PatokanUmur 01",
+  "job": "save",
+  "usia": "0-24 BULAN",
+  "disclaimer": true,
+  "replaces": "w8-bantal-peyang (Tue 15 Dec 12:00), swap approved by Merwyn 14 Dec",
+  "tiktok_title": "Ubun-ubun nutup umur berapa? Rentang normal dan kapan ke dokter",
+  "first_comment": "Ubun-ubun anakmu nutup umur berapa? 👇",
+  "caption": "Ubun-ubun nutup umur berapa? Ada dua. Yang kecil di belakang biasanya udah nutup di umur 1-2 bulan. Yang besar di atas kepala nutupnya pelan, rentangnya 7 sampai 19 bulan (MedlinePlus). Di umur 1 tahun, baru sekitar 4 dari 10 anak yang ubun-ubunnya udah nutup. Di umur 2 tahun, 96 dari 100 udah nutup (AAFP).\n\nKelihatan berdenyut pelan itu normal. Dipegang pelan atau keramas juga aman.\n\nLangsung periksa kalau ubun-ubunnya menonjol padahal bayi lagi tenang dan tegak, apalagi kalau demam atau ngantuk banget. Cekung dalam juga perlu dicek, bisa tanda kurang cairan. Umur 2 tahun belum nutup? Tanyain ke dokter anak.\n\nUbun-ubun anakmu nutup umur berapa?\n\nLingkar kepalanya juga diukur tiap ke posyandu dan dicatat di grafik buku KIA.\n\nSumber: MedlinePlus (NIH), American Family Physician (2003), AAP HealthyChildren.org, Kemenkes (Buku KIA)\n\n#ubunubun #tumbuhkembang #bayi #parentingindonesia #PatokanUmur",
+  "slides": [
     {
-     "from": 0,
-     "to": 2,
-     "label": "Ubun-ubun kecil (belakang)",
-     "sub": "nutup 1-2 bulan",
-     "tone": "sky"
+      "type": "cover_v3",
+      "ground": "malam",
+      "big": "1",
+      "big_unit": "tahun",
+      "lines": [
+        "ubun-ubun",
+        "belum nutup?"
+      ],
+      "accent": null,
+      "art": "hero-p01-ubun",
+      "series_no": "#PatokanUmur 01",
+      "chip": "UBUN-UBUN · 0-24 BULAN",
+      "sub": "Masih normal. Ini patokannya →",
+      "sub_top": 680,
+      "art_path": "design/svg/ai/p01-ubun-cover.png"
     },
     {
-     "from": 7,
-     "to": 19,
-     "label": "Ubun-ubun besar (atas)",
-     "sub": "nutup 7-19 bulan",
-     "tone": "sage"
-    }
-   ],
-   "pins": [
-    {
-     "at": 12,
-     "label": "6 dari 10",
-     "sub": "belum nutup di 1 tahun"
+      "type": "ruler",
+      "title": "Ubun-ubun ada dua, nutupnya beda jauh.",
+      "accent": "beda jauh.",
+      "from": 0,
+      "to": 24,
+      "unit": "bulan",
+      "ticks": [
+        0,
+        2,
+        7,
+        12,
+        19,
+        24
+      ],
+      "bands": [
+        {
+          "from": 0,
+          "to": 2,
+          "label": "Ubun-ubun kecil (belakang)",
+          "sub": "nutup 1-2 bulan",
+          "tone": "sky"
+        },
+        {
+          "from": 7,
+          "to": 19,
+          "label": "Ubun-ubun besar (atas)",
+          "sub": "nutup 7-19 bulan",
+          "tone": "sage"
+        }
+      ],
+      "pins": [
+        {
+          "at": 12,
+          "label": "6 dari 10",
+          "sub": "belum nutup di 1 tahun"
+        },
+        {
+          "at": 24,
+          "label": "96 dari 100",
+          "sub": "udah nutup di 2 tahun"
+        }
+      ],
+      "source": "Sumber: MedlinePlus (NIH), American Family Physician 2003"
     },
     {
-     "at": 24,
-     "label": "96 dari 100",
-     "sub": "udah nutup di 2 tahun"
+      "type": "split",
+      "title": "Yang normal, dan kapan harus dicek",
+      "left": {
+        "label": "Normal",
+        "items": [
+          "Kelihatan berdenyut pelan",
+          "Teraba kencang, sedikit cekung",
+          "Dipegang pelan dan keramas aman"
+        ]
+      },
+      "right": {
+        "label": "Periksa",
+        "items": [
+          "Menonjol padahal bayi tenang dan tegak, apalagi demam atau ngantuk banget: langsung ke IGD",
+          "Cekung dalam: bisa tanda kurang cairan",
+          "Umur 2 tahun belum nutup: tanya dokter anak"
+        ]
+      },
+      "note": "Minta lingkar kepalanya diukur tiap ke posyandu, catat di grafik buku KIA."
+    },
+    {
+      "type": "close_v3",
+      "next": "Lingkar kepala normal per usia berapa?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: MedlinePlus (NIH) Fontanelles, bulging and sunken. American Family Physician (2003), The Abnormal Fontanel. AAP HealthyChildren.org. Kemenkes, Buku KIA (grafik lingkar kepala).",
+      "disclaimer": true,
+      "when": "#PATOKANUMUR 02 · SENIN MALAM"
     }
-   ],
-   "source": "Sumber: MedlinePlus (NIH), American Family Physician 2003"
-  },
-  {
-   "type": "split",
-   "title": "Yang normal, dan kapan harus dicek",
-   "left": {
-    "label": "Normal",
-    "items": [
-     "Kelihatan berdenyut pelan",
-     "Teraba kencang, sedikit cekung",
-     "Dipegang pelan dan keramas aman"
-    ]
-   },
-   "right": {
-    "label": "Periksa",
-    "items": [
-     "Menonjol padahal bayi tenang dan tegak, apalagi demam atau ngantuk banget: langsung ke IGD",
-     "Cekung dalam: bisa tanda kurang cairan",
-     "Umur 2 tahun belum nutup: tanya dokter anak"
-    ]
-   },
-   "note": "Minta lingkar kepalanya diukur tiap ke posyandu, catat di grafik buku KIA."
-  },
-  {
-   "type": "close_v3",
-   "next": "Lingkar kepala normal per usia berapa?",
-   "pill": "SIMPAN BUAT CEK NANTI",
-   "source": "Sumber: MedlinePlus (NIH) Fontanelles, bulging and sunken. American Family Physician (2003), The Abnormal Fontanel. AAP HealthyChildren.org. Kemenkes, Buku KIA (grafik lingkar kepala).",
-   "disclaimer": true,
-   "when": "#PATOKANUMUR 02 · SENIN MALAM"
-  }
- ],
- "sources": [
-  "MedlinePlus (NIH), Fontanelles - bulging, https://medlineplus.gov/ency/article/003310.htm: posterior fontanelle usually closes by 1 to 2 months. anterior usually closes between 7 and 19 months. normal feels firm and very slightly curved inward. a bulge when crying, lying down or vomiting should go back when calm and head-up. a truly bulging fontanelle needs immediate emergency care, especially with fever or excess drowsiness.",
-  "MedlinePlus (NIH), Fontanelles - sunken, https://medlineplus.gov/ency/article/003309.htm: a noticeably sunken fontanelle is usually a sign of dehydration or malnutrition. can be a medical emergency, have a provider check right away.",
-  "Kiesler & Richer, The Abnormal Fontanel, American Family Physician 2003, 67(12):2547, https://www.aafp.org/afp/2003/0615/p2547: median anterior closure 13.8 months. closed in 1% at 3 months, 38% at 12 months, 96% at 24 months. posterior usually closed by 2 months. slight pulsation is normal. delayed closure linked to hypothyroidism, rickets and others. head circumference monitoring essential.",
-  "AAP HealthyChildren.org, Your Baby's Head, https://www.healthychildren.org/English/ages-stages/baby/pages/Your-Babys-Head.aspx: soft spots are well protected from typical day-to-day handling.",
-  "Kemenkes, Buku KIA: grafik lingkar kepala anak 0-5 tahun (filled by health workers), and posyandu kader measure head circumference and record it in Buku KIA (Puskesmas Trawas, Kab. Mojokerto, materi keterampilan kader posyandu 2025)."
- ]
+  ],
+  "sources": [
+    "MedlinePlus (NIH), Fontanelles - bulging, https://medlineplus.gov/ency/article/003310.htm: posterior fontanelle usually closes by 1 to 2 months. anterior usually closes between 7 and 19 months. normal feels firm and very slightly curved inward. a bulge when crying, lying down or vomiting should go back when calm and head-up. a truly bulging fontanelle needs immediate emergency care, especially with fever or excess drowsiness.",
+    "MedlinePlus (NIH), Fontanelles - sunken, https://medlineplus.gov/ency/article/003309.htm: a noticeably sunken fontanelle is usually a sign of dehydration or malnutrition. can be a medical emergency, have a provider check right away.",
+    "Kiesler & Richer, The Abnormal Fontanel, American Family Physician 2003, 67(12):2547, https://www.aafp.org/afp/2003/0615/p2547: median anterior closure 13.8 months. closed in 1% at 3 months, 38% at 12 months, 96% at 24 months. posterior usually closed by 2 months. slight pulsation is normal. delayed closure linked to hypothyroidism, rickets and others. head circumference monitoring essential.",
+    "AAP HealthyChildren.org, Your Baby's Head, https://www.healthychildren.org/English/ages-stages/baby/pages/Your-Babys-Head.aspx: soft spots are well protected from typical day-to-day handling.",
+    "Kemenkes, Buku KIA: grafik lingkar kepala anak 0-5 tahun (filled by health workers), and posyandu kader measure head circumference and record it in Buku KIA (Puskesmas Trawas, Kab. Mojokerto, materi keterampilan kader posyandu 2025)."
+  ]
 }

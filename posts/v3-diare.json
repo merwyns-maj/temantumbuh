@@ -1,97 +1,98 @@
 {
- "design": "v3",
- "series": "v3",
- "job": "save",
- "disclaimer": true,
- "slot": "2026-12-16T19:00:00+07:00",
- "tebar_post": "19bac605-558c-4195-9396-23305a0ac166",
- "tiktok_title": "Anak diare? Oralit dulu, zinc 10-14 hari. Contekan WHO plus kapan harus ke dokter",
- "first_comment": "Anakmu biasanya mau minum oralit nggak? 👇",
- "caption": "(caption kept as approved in Tebar)",
- "slides": [
-  {
-   "type": "cover_v3",
-   "qfirst": true,
-   "ground": "krem",
-   "chip": "ANAK DIARE · 0-5 TAHUN",
-   "lines": [
-    "Anak diare:",
-    "di rumah dulu,",
-    "atau ke dokter?"
-   ],
-   "accent": 2,
-   "sub": "Ini patokan WHO →",
-   "art": "hero-v3-oralit",
-   "art_top": 800
-  },
-  {
-   "type": "cards",
-   "title": "Tiga patokannya:",
-   "cols": 1,
-   "top": 300,
-   "cards": [
+  "design": "v3",
+  "series": "v3",
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2026-12-16T19:00:00+07:00",
+  "tebar_post": "19bac605-558c-4195-9396-23305a0ac166",
+  "tiktok_title": "Anak diare? Oralit dulu, zinc 10-14 hari. Contekan WHO plus kapan harus ke dokter",
+  "first_comment": "Anakmu biasanya mau minum oralit nggak? 👇",
+  "caption": "(caption kept as approved in Tebar)",
+  "slides": [
     {
-     "icon": "🏠",
-     "head": "Di rumah",
-     "line": "oralit sedikit tapi sering, zinc 10-14 hari, ASI dan makan terus",
-     "tone": "sage"
+      "type": "cover_v3",
+      "qfirst": true,
+      "ground": "krem",
+      "chip": "ANAK DIARE · 0-5 TAHUN",
+      "lines": [
+        "Anak diare:",
+        "di rumah dulu,",
+        "atau ke dokter?"
+      ],
+      "accent": 2,
+      "sub": "Ini patokan WHO →",
+      "art": "hero-v3-oralit",
+      "art_top": 800,
+      "art_path": "design/svg/ai/v3-diare-cover.png"
     },
     {
-     "icon": "👀",
-     "head": "Pantau cairannya",
-     "line": "rewel atau lemas, mata cekung, haus banget, kulit perut baliknya pelan",
-     "tone": "sun"
+      "type": "cards",
+      "title": "Tiga patokannya:",
+      "cols": 1,
+      "top": 300,
+      "cards": [
+        {
+          "icon": "🏠",
+          "head": "Di rumah",
+          "line": "oralit sedikit tapi sering, zinc 10-14 hari, ASI dan makan terus",
+          "tone": "sage"
+        },
+        {
+          "icon": "👀",
+          "head": "Pantau cairannya",
+          "line": "rewel atau lemas, mata cekung, haus banget, kulit perut baliknya pelan",
+          "tone": "sun"
+        },
+        {
+          "icon": "🏥",
+          "head": "Ke dokter",
+          "line": "lemas susah dibangunin, nggak bisa minum, ada darah, udah 14 hari",
+          "tone": "terra"
+        }
+      ],
+      "note": "Bayi di bawah 6 bulan: konsultasi lebih cepat.",
+      "source": "Sumber: WHO (2024), WHO dan UNICEF"
     },
     {
-     "icon": "🏥",
-     "head": "Ke dokter",
-     "line": "lemas susah dibangunin, nggak bisa minum, ada darah, udah 14 hari",
-     "tone": "terra"
+      "type": "cards",
+      "title": "Yang dikasih di rumah:",
+      "cards": [
+        {
+          "icon": "🥤",
+          "head": "Oralit",
+          "line": "sedikit-sedikit tapi sering, tiap habis BAB cair",
+          "tone": "sun"
+        },
+        {
+          "icon": "💊",
+          "head": "Zinc",
+          "line": "10-14 hari, dosis ikut resep atau aturan pakai",
+          "tone": "sun"
+        },
+        {
+          "icon": "🤱",
+          "head": "ASI",
+          "line": "terus, malah lebih sering",
+          "tone": "sage"
+        },
+        {
+          "icon": "🍚",
+          "head": "Makan",
+          "line": "jangan distop, porsi kecil tapi sering",
+          "tone": "sage"
+        }
+      ],
+      "note": "Obat antidiare jangan dikasih tanpa resep dokter.",
+      "source": "Sumber: WHO (2024), WHO dan UNICEF"
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK, KAMIS 12.00",
+      "next": "Lotion nyamuk buat bayi? Cek umurnya dulu.",
+      "pill": "SIMPAN BUAT JAGA-JAGA",
+      "source": "Sumber: WHO (2024), WHO dan UNICEF",
+      "disclaimer": true
     }
-   ],
-   "note": "Bayi di bawah 6 bulan: konsultasi lebih cepat.",
-   "source": "Sumber: WHO (2024), WHO dan UNICEF"
-  },
-  {
-   "type": "cards",
-   "title": "Yang dikasih di rumah:",
-   "cards": [
-    {
-     "icon": "🥤",
-     "head": "Oralit",
-     "line": "sedikit-sedikit tapi sering, tiap habis BAB cair",
-     "tone": "sun"
-    },
-    {
-     "icon": "💊",
-     "head": "Zinc",
-     "line": "10-14 hari, dosis ikut resep atau aturan pakai",
-     "tone": "sun"
-    },
-    {
-     "icon": "🤱",
-     "head": "ASI",
-     "line": "terus, malah lebih sering",
-     "tone": "sage"
-    },
-    {
-     "icon": "🍚",
-     "head": "Makan",
-     "line": "jangan distop, porsi kecil tapi sering",
-     "tone": "sage"
-    }
-   ],
-   "note": "Obat antidiare jangan dikasih tanpa resep dokter.",
-   "source": "Sumber: WHO (2024), WHO dan UNICEF"
-  },
-  {
-   "type": "close_v3",
-   "when": "BESOK, KAMIS 12.00",
-   "next": "Lotion nyamuk buat bayi? Cek umurnya dulu.",
-   "pill": "SIMPAN BUAT JAGA-JAGA",
-   "source": "Sumber: WHO (2024), WHO dan UNICEF",
-   "disclaimer": true
-  }
- ],
- "sources": []
+  ],
+  "sources": []
 }

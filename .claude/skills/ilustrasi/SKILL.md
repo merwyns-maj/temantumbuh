@@ -14,6 +14,10 @@ From 14 Dec 2026 the art comes from an image model, not from `people.py` shapes.
 | A new scene where the exact pose doesn't matter (covers, moods, objects) | `recraft-v4.1-pro-vector` | Prompt only. Output is a real SVG. |
 | A pose or layout that must be exact (first aid, sleep position, carrier, car seat, how-to) | `gemini-3-pro-image` | Wire two references: the style anchor, then a pose reference drawn in code (`tools/mkart_*.py`) that is known to be correct. Put the pose reference last so its aspect ratio wins. |
 
+**Credits.** Images and voice share one ElevenLabs credit pool (creator tier, 131k a month, resets around the 27th). gemini-3-pro-image is about 1,218 credits a picture and recraft about 1,060, halved while the MCP launch discount lasts. Budget: one picture per post (about 600 to 900 credits), not runs of 4, and leave at least 40k credits for voice each month.
+
+**Without ElevenLabs.** Figma MCP `generate_vector_illustration` (real vectors) or `generate_image`, which spend Figma AI credits on Merwyn's starter team plan instead; feed the same style anchor PNG as a reference and run the same safety check. Free fallback: hand-drawn SVG in `tools/mkart_*.py` (lower polish, zero credits). Local models on the mini PC are not an option (no GPU).
+
 Tools: ElevenLabs MCP `creative_generate_image`. References: `creative_add_flow_asset_node` (a past generation, e.g. the style anchor) and `creative_attach_reference_file` (a public https file; push pose references to `design/refs/` in the public repo and use the raw.githubusercontent.com link). One flow per post, one run of 4 per post; never re-run to retry (each run charges credits). Pick, then download the SVG or PNG from `full_res_url` (signed, about 2 h) into `design/svg/ai/<slug>-<name>.svg|png`, and set `"art"` in the spec.
 
 ## Prompt template
