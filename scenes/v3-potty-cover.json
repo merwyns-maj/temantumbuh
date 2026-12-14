@@ -1,3 +1,21 @@
-{"size":[1376,724],"ground":"#F8F1E4",
- "items":[{"s":"batita-pispot-buku","x":470,"y":30,"h":680},
-          {"s":"badge-centang","x":960,"y":70,"h":190}]}
+{
+ "size": [
+  1376,
+  724
+ ],
+ "ground": "#F8F1E4",
+ "items": [
+  {
+   "s": "batita-pispot-buku",
+   "x": 430,
+   "y": 30,
+   "h": 680
+  },
+  {
+   "s": "badge-centang",
+   "x": 800,
+   "y": 110,
+   "h": 230
+  }
+ ]
+}

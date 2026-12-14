@@ -44,9 +44,9 @@ CSS = f"""
 @font-face{{font-family:Nunito;font-weight:800;src:url({(ROOT/'fonts/nunito-latin-800-normal.woff').as_uri()})}}
 *{{box-sizing:border-box;margin:0}} body{{margin:0}}
 .s{{width:1080px;height:1440px;position:relative;overflow:hidden;font-family:Nunito}}
-.brand{{position:absolute;left:72px;bottom:130px;font:800 28px Nunito;display:flex;gap:10px;align-items:center;opacity:.85}}
-.brand img{{height:40px}}
-.no{{position:absolute;right:72px;bottom:130px;font:800 26px Nunito;opacity:.75}}
+.brand{{position:absolute;left:72px;bottom:58px;font:800 30px Nunito;display:flex;gap:12px;align-items:center}}
+.brand img{{height:58px}}
+.no{{position:absolute;right:72px;bottom:72px;font:800 26px Nunito;opacity:.75}}
 .pg{{position:absolute;right:72px;top:96px;font:800 26px Nunito;color:{tok('ink-muted')}}}
 h2{{font:600 72px/1.1 Fredoka;color:{tok('ink')}}} h2 em{{font-style:normal;color:{tok('terra-deep')}}}
 .note{{background:{tok('sage-tint')};color:{tok('sage-ink')};border-radius:32px;padding:28px 36px;font:700 36px/1.35 Nunito}}
@@ -56,7 +56,8 @@ h2{{font:600 72px/1.1 Fredoka;color:{tok('ink')}}} h2 em{{font-style:normal;colo
 
 def brand(dark=False):
     logo = ROOT / ('design/svg/tt-primary-dark.svg' if dark else 'design/svg/tt-primary.svg')
-    return f'<div class="brand"><img src="{logo.as_uri()}"></div>'
+    ink = '#FBF4EA' if dark else tok('ink')
+    return f'<div class="brand" style="color:{ink}"><img src="{logo.as_uri()}"><span>TemanTumbuh</span></div>'
 
 
 def cover(sl):
@@ -226,6 +227,7 @@ def main(spec_path, out_dir=None):
             f.write_text(f'<!doctype html><meta charset="utf-8"><style>{CSS}</style>{body}')
             pg.goto(f.as_uri()); pg.wait_for_timeout(300)
             path = out / f'slide-{i}.png'; pg.screenshot(path=str(path)); f.unlink(); paths.append(path)
+            Image.open(path).convert('RGB').save(path.with_suffix('.jpg'), quality=92)  # upload copy, always fresh
         b.close()
     ims = [Image.open(x).resize((360, 480)) for x in paths]
     sheet = Image.new('RGB', (len(ims) * 380 + 20, 520), '#e9e3da')
