@@ -1,0 +1,5 @@
+{"size":[1376,768],"ground":"#FBF6EA","floor":{"y":690,"color":"#F1E4CB"},
+ "items":[{"s":"ortu-pangku-sendok","x":80,"y":30,"h":720},
+          {"s":"gelas-air","x":820,"y":420,"h":270},
+          {"s":"sachet","x":1010,"y":560,"h":150},
+          {"s":"badge-centang","x":1080,"y":90,"h":220}]}

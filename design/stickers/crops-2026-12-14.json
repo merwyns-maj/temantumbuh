@@ -1,0 +1,181 @@
+{
+ "baby-duduk-dielus": [
+  "p01-ubun-cover",
+  [
+   520,
+   0,
+   1376,
+   715
+  ],
+  [
+   "baby",
+   "duduk",
+   "tangan ortu",
+   "kepala",
+   "ubun-ubun"
+  ],
+  "fill26",
+  [
+   [
+    380,
+    500,
+    856,
+    715
+   ]
+  ]
+ ],
+ "batita-nangis-duduk": [
+  "v3-pisah-cover",
+  [
+   170,
+   300,
+   490,
+   720
+  ],
+  [
+   "batita",
+   "nangis",
+   "duduk",
+   "tangan ke atas"
+  ]
+ ],
+ "baby-walker-tangga": [
+  "v3-walker-cover",
+  [
+   0,
+   60,
+   640,
+   640
+  ],
+  [
+   "baby walker",
+   "tangga",
+   "bahaya"
+  ],
+  "fill14",
+  [
+   [
+    455,
+    15,
+    640,
+    300
+   ]
+  ]
+ ],
+ "badge-silang": [
+  "v3-walker-cover",
+  [
+   476,
+   90,
+   720,
+   332
+  ],
+  [
+   "badge",
+   "salah",
+   "X"
+  ]
+ ],
+ "badge-centang": [
+  "v3-walker-cover",
+  [
+   1038,
+   88,
+   1286,
+   334
+  ],
+  [
+   "badge",
+   "benar",
+   "centang"
+  ]
+ ],
+ "baby-merangkak-matras": [
+  "v3-walker-cover",
+  [
+   655,
+   265,
+   1340,
+   735
+  ],
+  [
+   "baby",
+   "merangkak",
+   "matras",
+   "lantai"
+  ]
+ ],
+ "ortu-pangku-sendok": [
+  "v3-diare-cover",
+  [
+   560,
+   0,
+   1250,
+   768
+  ],
+  [
+   "ortu",
+   "pangku",
+   "batita",
+   "sakit",
+   "sendok",
+   "selimut",
+   "kursi"
+  ],
+  "fill14"
+ ],
+ "gelas-air": [
+  "v3-diare-cover",
+  [
+   405,
+   390,
+   540,
+   550
+  ],
+  [
+   "gelas",
+   "air minum"
+  ]
+ ],
+ "sachet": [
+  "v3-diare-cover",
+  [
+   245,
+   470,
+   445,
+   605
+  ],
+  [
+   "sachet",
+   "oralit",
+   "bungkus"
+  ]
+ ],
+ "box-bayi-kelambu": [
+  "v3-nyamuk-cover",
+  [
+   290,
+   0,
+   1075,
+   745
+  ],
+  [
+   "box bayi",
+   "kelambu",
+   "bayi tidur telentang",
+   "tidur aman"
+  ]
+ ],
+ "nyamuk": [
+  "v3-nyamuk-cover",
+  [
+   255,
+   140,
+   352,
+   245
+  ],
+  [
+   "nyamuk"
+  ]
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "baby-duduk-dielus": {
+  "svg": "design/stickers/baby-duduk-dielus.svg",
+  "w": 856,
+  "h": 715,
+  "from": "p01-ubun-cover",
+  "box": [
+   520,
+   0,
+   1376,
+   715
+  ],
+  "tags": [
+   "baby",
+   "duduk",
+   "tangan ortu",
+   "kepala",
+   "ubun-ubun"
+  ]
+ },
+ "batita-nangis-duduk": {
+  "svg": "design/stickers/batita-nangis-duduk.svg",
+  "w": 500,
+  "h": 656,
+  "from": "v3-pisah-cover",
+  "box": [
+   170,
+   300,
+   490,
+   720
+  ],
+  "tags": [
+   "batita",
+   "nangis",
+   "duduk",
+   "tangan ke atas"
+  ]
+ },
+ "baby-walker-tangga": {
+  "svg": "design/stickers/baby-walker-tangga.svg",
+  "w": 640,
+  "h": 580,
+  "from": "v3-walker-cover",
+  "box": [
+   0,
+   60,
+   640,
+   640
+  ],
+  "tags": [
+   "baby walker",
+   "tangga",
+   "bahaya"
+  ]
+ },
+ "badge-silang": {
+  "svg": "design/stickers/badge-silang.svg",
+  "w": 504,
+  "h": 500,
+  "from": "v3-walker-cover",
+  "box": [
+   476,
+   90,
+   720,
+   332
+  ],
+  "tags": [
+   "badge",
+   "salah",
+   "X"
+  ]
+ },
+ "badge-centang": {
+  "svg": "design/stickers/badge-centang.svg",
+  "w": 504,
+  "h": 500,
+  "from": "v3-walker-cover",
+  "box": [
+   1038,
+   88,
+   1286,
+   334
+  ],
+  "tags": [
+   "badge",
+   "benar",
+   "centang"
+  ]
+ },
+ "baby-merangkak-matras": {
+  "svg": "design/stickers/baby-merangkak-matras.svg",
+  "w": 729,
+  "h": 500,
+  "from": "v3-walker-cover",
+  "box": [
+   655,
+   265,
+   1340,
+   735
+  ],
+  "tags": [
+   "baby",
+   "merangkak",
+   "matras",
+   "lantai"
+  ]
+ },
+ "ortu-pangku-sendok": {
+  "svg": "design/stickers/ortu-pangku-sendok.svg",
+  "w": 690,
+  "h": 768,
+  "from": "v3-diare-cover",
+  "box": [
+   560,
+   0,
+   1250,
+   768
+  ],
+  "tags": [
+   "ortu",
+   "pangku",
+   "batita",
+   "sakit",
+   "sendok",
+   "selimut",
+   "kursi"
+  ]
+ },
+ "gelas-air": {
+  "svg": "design/stickers/gelas-air.svg",
+  "w": 405,
+  "h": 480,
+  "from": "v3-diare-cover",
+  "box": [
+   405,
+   390,
+   540,
+   550
+  ],
+  "tags": [
+   "gelas",
+   "air minum"
+  ]
+ },
+ "sachet": {
+  "svg": "design/stickers/sachet.svg",
+  "w": 600,
+  "h": 405,
+  "from": "v3-diare-cover",
+  "box": [
+   245,
+   470,
+   445,
+   605
+  ],
+  "tags": [
+   "sachet",
+   "oralit",
+   "bungkus"
+  ]
+ },
+ "box-bayi-kelambu": {
+  "svg": "design/stickers/box-bayi-kelambu.svg",
+  "w": 785,
+  "h": 745,
+  "from": "v3-nyamuk-cover",
+  "box": [
+   290,
+   0,
+   1075,
+   745
+  ],
+  "tags": [
+   "box bayi",
+   "kelambu",
+   "bayi tidur telentang",
+   "tidur aman"
+  ]
+ },
+ "nyamuk": {
+  "svg": "design/stickers/nyamuk.svg",
+  "w": 291,
+  "h": 315,
+  "from": "v3-nyamuk-cover",
+  "box": [
+   255,
+   140,
+   352,
+   245
+  ],
+  "tags": [
+   "nyamuk"
+  ]
+ }
+}
