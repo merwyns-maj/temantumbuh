@@ -1,0 +1,104 @@
+{
+ "series": "mpasi",
+ "job": "save",
+ "usia": "6-24 BULAN",
+ "affiliate": true,
+ "tiktok_title": "Belajar minum pakai gelas mulai umur berapa? Mulai 6 bulan, bareng MPASI",
+ "caption": "Belajar minum pakai gelas bisa mulai sekitar 6 bulan, bareng mulai MPASI (AAP, CDC). Awalnya cuma beberapa teguk pas makan, banyak tumpahnya, dan itu wajar. Kebanyakan anak baru lancar pakai gelas setelah 12 bulan.\n\nGelas apa yang bagus? Gelas terbuka paling bagus buat latihan. Gelas sedotan juga oke. Kalau pakai gelas latihan, pilih yang tanpa katup anti-tumpah, karena katup bikin dia harus nyedot kayak ngempeng, jadi nggak belajar minum (AAP). Targetnya, sebelum 2 tahun udah minum dari gelas biasa.\n\nIsinya? Di bawah 1 tahun: ASI atau sedikit air putih pas MPASI. Belum perlu jus.\n\nGelas di keranjang kuning itu contoh gelas latihan 2 pegangan tanpa katup. Ini link afiliasi, kami dapat komisi kecil kalau kamu beli lewat situ, harganya sama buat kamu. Nggak beli juga nggak apa-apa: gelas plastik kecil yang ada di rumah udah cukup buat latihan.\n\nAnakmu udah coba minum pakai gelas?\n\nSumber: AAP HealthyChildren, CDC\n\n#iklan #mpasi #belajarminum #parentingindonesia #SeriMPASI",
+ "first_comment": "Anakmu udah coba pakai gelas? Tumpahnya banyak nggak? 😄",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "BELAJAR MINUM",
+   "lines": [
+    "PAKAI GELAS",
+    "MULAI",
+    "6 BULAN."
+   ],
+   "accent": 2,
+   "sub": "Bareng mulai MPASI. Tumpah itu bagian belajarnya."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "UMUR BERAPA",
+   "title": "Patokannya:",
+   "rows": [
+    [
+     "6 bulan",
+     "mulai kenalin gelas, beberapa teguk pas makan"
+    ],
+    [
+     "12 bulan",
+     "biasanya mulai lebih lancar"
+    ],
+    [
+     "Sebelum 2 tahun",
+     "udah minum dari gelas biasa"
+    ]
+   ],
+   "note": "Sumber: AAP HealthyChildren, CDC."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "GELAS APA",
+   "title": "Pilihnya begini:",
+   "rows": [
+    [
+     "Gelas terbuka",
+     "paling bagus buat latihan"
+    ],
+    [
+     "Gelas sedotan",
+     "oke juga"
+    ],
+    [
+     "Gelas latihan",
+     "pilih yang tanpa katup"
+    ],
+    [
+     "Ada katup anti-tumpah",
+     "dia nyedot, nggak belajar minum"
+    ]
+   ],
+   "note": "Gelas plastik kecil di rumah juga udah cukup."
+  },
+  {
+   "type": "cheatsheet",
+   "kicker": "ISINYA",
+   "title": "Di bawah 1 tahun:",
+   "rows": [
+    [
+     "ASI",
+     "boleh di gelas"
+    ],
+    [
+     "Air putih",
+     "sedikit, pas MPASI"
+    ],
+    [
+     "Jus",
+     "belum perlu"
+    ]
+   ],
+   "note": "Biarin dia pegang sendiri, kamu bantu dari bawah."
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan buat pas mulai MPASI.",
+   "accent": "Tumpah hari ini, jago bulan depan.",
+   "pill": "SIMPAN BUAT MPASI",
+   "sub2": "Contoh gelas tanpa katup ada di keranjang kuning (link afiliasi).",
+   "source": "Sumber: AAP HealthyChildren, CDC",
+   "disclaimer": true,
+   "mascot": "sayang"
+  }
+ ],
+ "sources": [
+  "AAP HealthyChildren, Discontinuing the Bottle (Shu): offer a cup when the child starts solid foods, usually around 6 months. A cup filled with breast milk can be introduced around 6 months. Sippy cups only while learning. If using a sippy cup, choose one with no valve. https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Discontinuing-the-Bottle.aspx",
+  "CDC, Fingers, Spoons, Forks, and Cups: from around 6 months children begin learning to drink from a cup. After about 12 months they quickly get better at using cups. https://www.cdc.gov/infant-toddler-nutrition/mealtime/fingers-spoons-forks-and-cups.html",
+  "AAP via HealthyChildren (Review-Journal reprint): healthiest for kids to drink from an open cup by about 2 years. AAP: no juice under 12 months (Johns Hopkins All Children's toolkit). House rule: no bottles or teats on slides (PP 28/2024), so the post talks only about cups."
+ ],
+ "product": "TBD by Merwyn from TikTok Shop affiliate: 2-handle training cup WITHOUT a spill-proof valve, BPOM/SNI if listed, cheap option. One product only.",
+ "status": "draft",
+ "slot": "2026-12-25 19:00"
+}
