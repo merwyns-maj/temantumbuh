@@ -1,106 +1,108 @@
 {
- "design": "v3",
- "series": "patokan",
- "job": "save",
- "disclaimer": true,
- "slot": "2026-12-21T19:00:00+07:00",
- "tebar_post": null,
- "tiktok_title": "Lingkar kepala normal per usia: tumbuh 11 cm di tahun pertama",
- "first_comment": "Lingkar kepala anakmu berapa di kontrol terakhir? 👇",
- "caption": "Kepala bayi tumbuh paling cepat di tahun pertama: dari sekitar 34 cm waktu lahir jadi sekitar 45-46 cm di umur 1 tahun. Itu naik sekitar 11 cm. Di tahun kedua, cuma nambah sekitar 2 cm lagi (median WHO, anak perempuan sedikit lebih kecil dari laki-laki).\n\nAngkanya beda-beda tiap anak. Yang dilihat dokter itu garisnya di grafik: naiknya ikut kurva atau nggak. Lingkar kepala diukur tiap ke posyandu atau kontrol, dan dicatat di grafik buku KIA.\n\nTanya dokter anak kalau garisnya keluar dari batas di grafik, atau tiba-tiba naik terlalu cepat atau mendatar.\n\nLingkar kepala anakmu berapa di kontrol terakhir?\n\nSumber: WHO Child Growth Standards (2006), MSD Manual, Kemenkes (Buku KIA), American Family Physician (2003)\n\n#lingkarkepala #tumbuhkembang #bayi #parentingindonesia #PatokanUmur",
- "slides": [
-  {
-   "type": "cover_v3",
-   "ground": "malam",
-   "chip": "LINGKAR KEPALA · 0-24 BULAN",
-   "big": "+11",
-   "big_unit": "cm",
-   "lines": [
-    "Lingkar kepala",
-    "normal berapa?"
-   ],
-   "sub": "di tahun pertama. Ini angkanya →",
-   "sub_top": 680,
-   "art": "hero-v3-lingkar",
-   "series_no": "#PatokanUmur 02",
-   "qfirst": true,
-   "accent": 1,
-   "art_top": 860
-  },
-  {
-   "type": "bars",
-   "title": "Lingkar kepala, angka tengah WHO:",
-   "min": 0,
-   "max": 50,
-   "bars": [
+  "design": "v3",
+  "series": "patokan",
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2026-12-21T19:00:00+07:00",
+  "tebar_post": null,
+  "tiktok_title": "Lingkar kepala normal per usia: tumbuh 11 cm di tahun pertama",
+  "first_comment": "Lingkar kepala anakmu berapa di kontrol terakhir? 👇",
+  "caption": "Kepala bayi tumbuh paling cepat di tahun pertama: dari sekitar 34 cm waktu lahir jadi sekitar 45-46 cm di umur 1 tahun. Itu naik sekitar 11 cm. Di tahun kedua, cuma nambah sekitar 2 cm lagi (median WHO, anak perempuan sedikit lebih kecil dari laki-laki).\n\nAngkanya beda-beda tiap anak. Yang dilihat dokter itu garisnya di grafik: naiknya ikut kurva atau nggak. Lingkar kepala diukur tiap ke posyandu atau kontrol, dan dicatat di grafik buku KIA.\n\nTanya dokter anak kalau garisnya keluar dari batas di grafik, atau tiba-tiba naik terlalu cepat atau mendatar.\n\nLingkar kepala anakmu berapa di kontrol terakhir?\n\nSumber: WHO Child Growth Standards (2006), MSD Manual, Kemenkes (Buku KIA), American Family Physician (2003)\n\n#lingkarkepala #tumbuhkembang #bayi #parentingindonesia #PatokanUmur",
+  "slides": [
     {
-     "age": "lahir",
-     "label": "34",
-     "value": 34.2,
-     "tone": "sky"
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "LINGKAR KEPALA · 0-24 BULAN",
+      "big": "+11",
+      "big_unit": "cm",
+      "lines": [
+        "Lingkar kepala",
+        "normal berapa?"
+      ],
+      "sub": "di tahun pertama. Ini angkanya →",
+      "sub_top": 680,
+      "art": "hero-v3-lingkar",
+      "series_no": "#PatokanUmur 02",
+      "qfirst": true,
+      "accent": 1,
+      "art_top": 740,
+      "art_path": "design/svg/kit/p02-lingkar-cover.png",
+      "art_check": "Kit drawing. Tape around the widest part: across the forehead above the eyebrows and above the ears (WHO, Buku KIA). Not over the top of the head."
     },
     {
-     "age": "3 bln",
-     "label": "40",
-     "value": 40.0,
-     "tone": "sage"
+      "type": "bars",
+      "title": "Lingkar kepala, angka tengah WHO:",
+      "min": 0,
+      "max": 50,
+      "bars": [
+        {
+          "age": "lahir",
+          "label": "34",
+          "value": 34.2,
+          "tone": "sky"
+        },
+        {
+          "age": "3 bln",
+          "label": "40",
+          "value": 40.0,
+          "tone": "sage"
+        },
+        {
+          "age": "6 bln",
+          "label": "43",
+          "value": 42.8,
+          "tone": "sage"
+        },
+        {
+          "age": "1 thn",
+          "label": "45-46",
+          "value": 45.5,
+          "tone": "terra"
+        },
+        {
+          "age": "2 thn",
+          "label": "47-48",
+          "value": 47.7,
+          "tone": "terra"
+        }
+      ],
+      "note": "Dalam cm. Anak perempuan sedikit lebih kecil dari laki-laki.",
+      "source": "Sumber: WHO Child Growth Standards (2006), median"
     },
     {
-     "age": "6 bln",
-     "label": "43",
-     "value": 42.8,
-     "tone": "sage"
+      "type": "split",
+      "title": "Yang dilihat itu garisnya",
+      "left": {
+        "label": "Normal",
+        "items": [
+          "Angkanya beda-beda tiap anak",
+          "Garisnya naik ikut kurva di grafik",
+          "Diukur tiap posyandu atau kontrol"
+        ]
+      },
+      "right": {
+        "label": "Tanya dokter",
+        "items": [
+          "Garisnya keluar dari batas grafik",
+          "Naik terlalu cepat, atau mendatar"
+        ]
+      },
+      "note": "Grafik lingkar kepala ada di buku KIA."
     },
     {
-     "age": "1 thn",
-     "label": "45-46",
-     "value": 45.5,
-     "tone": "terra"
-    },
-    {
-     "age": "2 thn",
-     "label": "47-48",
-     "value": 47.7,
-     "tone": "terra"
+      "type": "close_v3",
+      "when": "UDAH TAYANG DI PROFIL",
+      "next": "Anak umur berapa bisa lihat jelas? Videonya udah ada.",
+      "pill": "SIMPAN BUAT KONTROL",
+      "source": "Sumber: WHO Child Growth Standards (2006), MSD Manual, Kemenkes (Buku KIA), American Family Physician (2003)",
+      "disclaimer": true
     }
-   ],
-   "note": "Dalam cm. Anak perempuan sedikit lebih kecil dari laki-laki.",
-   "source": "Sumber: WHO Child Growth Standards (2006), median"
-  },
-  {
-   "type": "split",
-   "title": "Yang dilihat itu garisnya",
-   "left": {
-    "label": "Normal",
-    "items": [
-     "Angkanya beda-beda tiap anak",
-     "Garisnya naik ikut kurva di grafik",
-     "Diukur tiap posyandu atau kontrol"
-    ]
-   },
-   "right": {
-    "label": "Tanya dokter",
-    "items": [
-     "Garisnya keluar dari batas grafik",
-     "Naik terlalu cepat, atau mendatar"
-    ]
-   },
-   "note": "Grafik lingkar kepala ada di buku KIA."
-  },
-  {
-   "type": "close_v3",
-   "when": "UDAH TAYANG DI PROFIL",
-   "next": "Anak umur berapa bisa lihat jelas? Videonya udah ada.",
-   "pill": "SIMPAN BUAT KONTROL",
-   "source": "Sumber: WHO Child Growth Standards (2006), MSD Manual, Kemenkes (Buku KIA), American Family Physician (2003)",
-   "disclaimer": true
-  }
- ],
- "sources": [
-  "WHO Child Growth Standards head-circumference-for-age medians via MSD Manual LMS table: girls 33.9 / 39.5 / 42.2 / 44.9 / 47.2 cm, boys 34.5 / 40.5 / 43.3 / 46.1 / 48.3 cm at 0 / 3 / 6 / 12 / 24 months.",
-  "MSD Manual: microcephaly more than 2 SD below the mean, macrocephaly more than 2 SD above.",
-  "Kemenkes Buku KIA: grafik lingkar kepala.",
-  "American Family Physician 2003: serial head circumference measurement is essential."
- ],
- "series_no": "#PatokanUmur 02"
+  ],
+  "sources": [
+    "WHO Child Growth Standards head-circumference-for-age medians via MSD Manual LMS table: girls 33.9 / 39.5 / 42.2 / 44.9 / 47.2 cm, boys 34.5 / 40.5 / 43.3 / 46.1 / 48.3 cm at 0 / 3 / 6 / 12 / 24 months.",
+    "MSD Manual: microcephaly more than 2 SD below the mean, macrocephaly more than 2 SD above.",
+    "Kemenkes Buku KIA: grafik lingkar kepala.",
+    "American Family Physician 2003: serial head circumference measurement is essential."
+  ],
+  "series_no": "#PatokanUmur 02"
 }
