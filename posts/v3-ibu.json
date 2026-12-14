@@ -1,98 +1,100 @@
 {
- "design": "v3",
- "series": "v3",
- "job": "send",
- "disclaimer": false,
- "slot": "2026-12-22T19:00:00+07:00",
- "tebar_post": "9a169d46-d65f-4820-a47d-ae1751135e98",
- "tiktok_title": "Hari Ibu: kerja ibu yang nggak kelihatan. Kirim ke suami, biar bukan kamu yang ngomong",
- "first_comment": "Urusan apa yang paling pengin kamu oper? 👇",
- "caption": "(caption kept as approved in Tebar)",
- "slides": [
-  {
-   "type": "cover_v3",
-   "ground": "blush",
-   "chip": "HARI IBU · 22 DESEMBER",
-   "big": "1",
-   "big_unit": "urusan",
-   "lines": [
-    "hadiah Hari Ibu",
-    "paling kerasa"
-   ],
-   "sub": "Kirim ke suami →",
-   "sub_top": 680,
-   "art": "hero-v3-ibu"
-  },
-  {
-   "type": "cards",
-   "title": "Yang ibu inget tiap hari:",
-   "cards": [
+  "design": "v3",
+  "series": "v3",
+  "job": "send",
+  "disclaimer": false,
+  "slot": "2026-12-22T19:00:00+07:00",
+  "tebar_post": "9a169d46-d65f-4820-a47d-ae1751135e98",
+  "tiktok_title": "Hari Ibu: kerja ibu yang nggak kelihatan. Kirim ke suami, biar bukan kamu yang ngomong",
+  "first_comment": "Urusan apa yang paling pengin kamu oper? 👇",
+  "caption": "(caption kept as approved in Tebar)",
+  "slides": [
     {
-     "icon": "🧷",
-     "head": "Stok",
-     "line": "popok, tisu basah, sabun bayi",
-     "tone": "terra"
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "HARI IBU · 22 DESEMBER",
+      "big": "1",
+      "big_unit": "urusan",
+      "lines": [
+        "hadiah Hari Ibu",
+        "paling kerasa"
+      ],
+      "sub": "Kirim ke suami →",
+      "sub_top": 680,
+      "art": "hero-v3-ibu",
+      "art_path": "design/svg/ai/v3-ibu-cover.png",
+      "art_check": "Dad carries baby on hip, mom rests; tone rule ok (dad laughs at himself, mom hero)."
     },
     {
-     "icon": "⏰",
-     "head": "Jadwal",
-     "line": "imunisasi, posyandu, kontrol",
-     "tone": "terra"
+      "type": "cards",
+      "title": "Yang ibu inget tiap hari:",
+      "cards": [
+        {
+          "icon": "🧷",
+          "head": "Stok",
+          "line": "popok, tisu basah, sabun bayi",
+          "tone": "terra"
+        },
+        {
+          "icon": "⏰",
+          "head": "Jadwal",
+          "line": "imunisasi, posyandu, kontrol",
+          "tone": "terra"
+        },
+        {
+          "icon": "👕",
+          "head": "Ukuran",
+          "line": "baju mana yang udah kekecilan",
+          "tone": "terra"
+        },
+        {
+          "icon": "🍲",
+          "head": "Menu",
+          "line": "besok masak apa, seminggu ke depan",
+          "tone": "terra"
+        }
+      ],
+      "note": "Semua ini kerja, walau nggak ada yang lihat."
     },
     {
-     "icon": "👕",
-     "head": "Ukuran",
-     "line": "baju mana yang udah kekecilan",
-     "tone": "terra"
+      "type": "cards",
+      "title": "Hadiahnya: pegang satu, sampai beres.",
+      "cards": [
+        {
+          "icon": "💉",
+          "head": "Imunisasi",
+          "line": "catat dan ingetin",
+          "tone": "sage"
+        },
+        {
+          "icon": "🧷",
+          "head": "Stok popok",
+          "line": "cek dan beli sebelum habis",
+          "tone": "sage"
+        },
+        {
+          "icon": "🛁",
+          "head": "Mandi malam",
+          "line": "tiap hari, jadi urusanmu",
+          "tone": "sage"
+        },
+        {
+          "icon": "🍳",
+          "head": "Menu Sabtu",
+          "line": "kamu yang mikir, kamu yang masak",
+          "tone": "sage"
+        }
+      ],
+      "note": "Bukan bantu. Pegang, tanpa nunggu disuruh."
     },
     {
-     "icon": "🍲",
-     "head": "Menu",
-     "line": "besok masak apa, seminggu ke depan",
-     "tone": "terra"
+      "type": "close_v3",
+      "when": "SELAMAT HARI IBU",
+      "next": "Buat semua ibu: kamu hebat, walau nggak ada yang lihat.",
+      "pill": "KIRIM KE SUAMI",
+      "source": "",
+      "disclaimer": false
     }
-   ],
-   "note": "Semua ini kerja, walau nggak ada yang lihat."
-  },
-  {
-   "type": "cards",
-   "title": "Hadiahnya: pegang satu, sampai beres.",
-   "cards": [
-    {
-     "icon": "💉",
-     "head": "Imunisasi",
-     "line": "catat dan ingetin",
-     "tone": "sage"
-    },
-    {
-     "icon": "🧷",
-     "head": "Stok popok",
-     "line": "cek dan beli sebelum habis",
-     "tone": "sage"
-    },
-    {
-     "icon": "🛁",
-     "head": "Mandi malam",
-     "line": "tiap hari, jadi urusanmu",
-     "tone": "sage"
-    },
-    {
-     "icon": "🍳",
-     "head": "Menu Sabtu",
-     "line": "kamu yang mikir, kamu yang masak",
-     "tone": "sage"
-    }
-   ],
-   "note": "Bukan bantu. Pegang, tanpa nunggu disuruh."
-  },
-  {
-   "type": "close_v3",
-   "when": "SELAMAT HARI IBU",
-   "next": "Buat semua ibu: kamu hebat, walau nggak ada yang lihat.",
-   "pill": "KIRIM KE SUAMI",
-   "source": "",
-   "disclaimer": false
-  }
- ],
- "sources": []
+  ],
+  "sources": []
 }

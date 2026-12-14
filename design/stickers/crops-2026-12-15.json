@@ -1,0 +1,53 @@
+{
+ "batita-pispot-buku": [
+  "v3-potty-cover",
+  [
+   460,
+   90,
+   890,
+   710
+  ],
+  [
+   "batita",
+   "pispot",
+   "toilet training",
+   "buku",
+   "duduk"
+  ],
+  "fill14"
+ ],
+ "ibu-hijab-santai-teh": [
+  "v3-ibu-cover",
+  [
+   60,
+   100,
+   700,
+   768
+  ],
+  [
+   "ibu",
+   "hijab",
+   "istirahat",
+   "teh",
+   "kursi",
+   "Hari Ibu"
+  ],
+  "fill14"
+ ],
+ "ayah-gendong-checklist": [
+  "v3-ibu-cover",
+  [
+   800,
+   60,
+   1320,
+   768
+  ],
+  [
+   "ayah",
+   "gendong bayi di pinggang",
+   "checklist",
+   "popok"
+  ],
+  "fill14"
+ ]
+}

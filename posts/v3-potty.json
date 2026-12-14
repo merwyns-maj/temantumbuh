@@ -1,103 +1,105 @@
 {
- "design": "v3",
- "series": "v3",
- "job": "save",
- "disclaimer": true,
- "slot": "2026-12-18T12:00:00+07:00",
- "tebar_post": "6fae3770-bb6a-463f-9ee4-8ee06ead6190",
- "tiktok_title": "Toilet training mulai umur berapa? Bukan soal umur pas, tapi tanda siapnya",
- "first_comment": "Anakmu udah nunjukin tanda yang mana? 👇",
- "caption": "(caption kept as approved in Tebar)",
- "slides": [
-  {
-   "type": "cover_v3",
-   "ground": "sun",
-   "chip": "TOILET TRAINING · 18-30 BULAN",
-   "big": "18-24",
-   "big_unit": "bulan",
-   "lines": [
-    "Toilet training",
-    "mulai umur berapa?"
-   ],
-   "sub": "Mulai ada tanda siap. Cek →",
-   "sub_top": 680,
-   "art": "hero-v3-potty",
-   "qfirst": true,
-   "accent": 1,
-   "art_top": 860
-  },
-  {
-   "type": "ruler",
-   "title": "Siapnya beda-beda tiap anak.",
-   "accent": "beda-beda",
-   "from": 12,
-   "to": 36,
-   "unit": "bulan",
-   "ticks": [
-    12,
-    18,
-    24,
-    30,
-    36
-   ],
-   "bands": [
+  "design": "v3",
+  "series": "v3",
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2026-12-18T12:00:00+07:00",
+  "tebar_post": "6fae3770-bb6a-463f-9ee4-8ee06ead6190",
+  "tiktok_title": "Toilet training mulai umur berapa? Bukan soal umur pas, tapi tanda siapnya",
+  "first_comment": "Anakmu udah nunjukin tanda yang mana? 👇",
+  "caption": "(caption kept as approved in Tebar)",
+  "slides": [
     {
-     "from": 18,
-     "to": 24,
-     "label": "Kebanyakan mulai nunjukin",
-     "sub": "tanda siap 18-24 bulan",
-     "tone": "sage"
-    }
-   ],
-   "pins": [
-    {
-     "at": 30,
-     "label": "2,5 tahun",
-     "sub": "banyak yang baru siap"
-    }
-   ],
-   "source": "Sumber: AAP HealthyChildren, AAFP (2019)"
-  },
-  {
-   "type": "cards",
-   "title": "Tanda dia udah siap:",
-   "cards": [
-    {
-     "icon": "⏰",
-     "head": "Kering 2 jam",
-     "line": "atau bangun tidur siang masih kering",
-     "tone": "sage"
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "TOILET TRAINING · 18-30 BULAN",
+      "big": "18-24",
+      "big_unit": "bulan",
+      "lines": [
+        "Toilet training",
+        "mulai umur berapa?"
+      ],
+      "sub": "Mulai ada tanda siap. Cek →",
+      "sub_top": 680,
+      "art": "hero-v3-potty",
+      "qfirst": true,
+      "accent": 1,
+      "art_top": 860,
+      "art_path": "design/svg/composed/v3-potty-cover.png",
+      "art_check": "No bottles, no unsafe pose; toddler sits on potty, feet flat."
     },
     {
-     "icon": "😣",
-     "head": "Kelihatan mau pup",
-     "line": "ngeden, diam, jongkok",
-     "tone": "sage"
+      "type": "ruler",
+      "title": "Siapnya beda-beda tiap anak.",
+      "accent": "beda-beda",
+      "from": 12,
+      "to": 36,
+      "unit": "bulan",
+      "ticks": [
+        12,
+        18,
+        24,
+        30,
+        36
+      ],
+      "bands": [
+        {
+          "from": 18,
+          "to": 24,
+          "label": "Kebanyakan mulai nunjukin",
+          "sub": "tanda siap 18-24 bulan",
+          "tone": "sage"
+        }
+      ],
+      "pins": [
+        {
+          "at": 30,
+          "label": "2,5 tahun",
+          "sub": "banyak yang baru siap"
+        }
+      ],
+      "source": "Sumber: AAP HealthyChildren, AAFP (2019)"
     },
     {
-     "icon": "👂",
-     "head": "Ikut perintah",
-     "line": "yang sederhana",
-     "tone": "sun"
+      "type": "cards",
+      "title": "Tanda dia udah siap:",
+      "cards": [
+        {
+          "icon": "⏰",
+          "head": "Kering 2 jam",
+          "line": "atau bangun tidur siang masih kering",
+          "tone": "sage"
+        },
+        {
+          "icon": "😣",
+          "head": "Kelihatan mau pup",
+          "line": "ngeden, diam, jongkok",
+          "tone": "sage"
+        },
+        {
+          "icon": "👂",
+          "head": "Ikut perintah",
+          "line": "yang sederhana",
+          "tone": "sun"
+        },
+        {
+          "icon": "🚶",
+          "head": "Jalan ke kamar mandi",
+          "line": "dan bantu buka celana",
+          "tone": "sun"
+        }
+      ],
+      "note": "Jangan dimarahi kalau ngompol. Kering malam biasanya belakangan, itu normal.",
+      "note_top": 1080
     },
     {
-     "icon": "🚶",
-     "head": "Jalan ke kamar mandi",
-     "line": "dan bantu buka celana",
-     "tone": "sun"
+      "type": "close_v3",
+      "when": "NANTI MALAM, 19.00",
+      "next": "Bayi tersedak? 5 tepuk, 5 tekan.",
+      "pill": "SIMPAN BUAT NANTI",
+      "source": "Sumber: AAP HealthyChildren, AAFP (2019)",
+      "disclaimer": true
     }
-   ],
-   "note": "Jangan dimarahi kalau ngompol. Kering malam biasanya belakangan, itu normal.",
-   "note_top": 1080
-  },
-  {
-   "type": "close_v3",
-   "when": "NANTI MALAM, 19.00",
-   "next": "Bayi tersedak? 5 tepuk, 5 tekan.",
-   "pill": "SIMPAN BUAT NANTI",
-   "source": "Sumber: AAP HealthyChildren, AAFP (2019)",
-   "disclaimer": true
-  }
- ],
- "sources": []
+  ],
+  "sources": []
 }

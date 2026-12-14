@@ -1,70 +1,72 @@
 {
- "design": "v3",
- "series": "v3",
- "job": "save",
- "disclaimer": true,
- "slot": "2026-12-18T19:00:00+07:00",
- "tebar_post": "70f80597-d429-446f-9f5d-cc2ff856e495",
- "tiktok_title": "Bayi tersedak? 5 tepukan punggung, 5 tekanan dada. Cara yang benar di bawah 1 tahun",
- "first_comment": "Udah pernah ikut pelatihan P3K bayi? 👇",
- "caption": "(caption kept as approved in Tebar)",
- "slides": [
-  {
-   "type": "cover_v3",
-   "ground": "blush",
-   "chip": "BAYI TERSEDAK · 0-12 BULAN",
-   "big": "5+5",
-   "big_unit": "",
-   "lines": [
-    "tepuk, tekan."
-   ],
-   "sub": "Kalau dia nggak bisa nangis →",
-   "sub_top": 560,
-   "art": "hero-v3-tersedak"
-  },
-  {
-   "type": "split",
-   "title": "Kenali dulu: tolong atau biarin?",
-   "left": {
-    "label": "Biarin batuk",
-    "items": [
-     "Masih batuk keras",
-     "Masih bisa nangis"
-    ]
-   },
-   "right": {
-    "label": "Tolong",
-    "items": [
-     "Nggak bisa nangis",
-     "Batuknya tanpa suara",
-     "Napas bunyi, bibir membiru"
-    ]
-   },
-   "note": "Suruh orang lain telepon 112 atau 119 sambil kamu menolong."
-  },
-  {
-   "type": "art",
-   "title": "Caranya, di bawah 1 tahun:",
-   "art": "big-v3-tersedak-cmp",
-   "note": "Ulangi sampai bendanya keluar atau dia bisa nangis. Nggak sadar? Mulai RJP. Jangan korek mulutnya kalau bendanya nggak kelihatan.",
-   "source": "Sumber: American Heart Association (2020), Palang Merah Amerika, MedlinePlus",
-   "art_path": "design/svg/ai/v3-tersedak-holds.png",
-   "art_check": "14 Dec 2026, Claude: back blows = baby on stomach along forearm, head turned on the jaw-holding hand, head lower than bottom, blow over upper back. Chest thrusts = baby on back, head cradled and lower than body, two fingers on centre of chest. Source: AHA 2020. Generated: gemini-3-pro-image, ElevenLabs gen altE942ZthTlARj5Hpgo, pose ref design/refs/tersedak-pose-ref.png",
-   "labels": [
-    "1. 5x tepuk punggung",
-    "2. 5x tekan dada"
-   ],
-   "labels_top": 870,
-   "note_top": 980
-  },
-  {
-   "type": "close_v3",
-   "when": "BESOK, SABTU 12.00",
-   "next": "Mudik bawa bayi: car seat hadap belakang.",
-   "pill": "SIMPAN BUAT DARURAT",
-   "source": "Sumber: American Heart Association (2020), Palang Merah Amerika, MedlinePlus",
-   "disclaimer": true
-  }
- ],
- "sources": []
+  "design": "v3",
+  "series": "v3",
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2026-12-18T19:00:00+07:00",
+  "tebar_post": "70f80597-d429-446f-9f5d-cc2ff856e495",
+  "tiktok_title": "Bayi tersedak? 5 tepukan punggung, 5 tekanan dada. Cara yang benar di bawah 1 tahun",
+  "first_comment": "Udah pernah ikut pelatihan P3K bayi? 👇",
+  "caption": "(caption kept as approved in Tebar)",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "BAYI TERSEDAK · 0-12 BULAN",
+      "big": "5+5",
+      "big_unit": "",
+      "lines": [
+        "tepuk, tekan."
+      ],
+      "sub": "Kalau dia nggak bisa nangis →",
+      "sub_top": 560,
+      "art": "hero-v3-tersedak",
+      "art_path": "design/svg/ai/v3-tersedak-holds.png",
+      "art_check": "Same picture as slide 3, passed the 14 Dec check: back blows face-down head lower, chest thrusts two fingers centre chest, head lower."
+    },
+    {
+      "type": "split",
+      "title": "Kenali dulu: tolong atau biarin?",
+      "left": {
+        "label": "Biarin batuk",
+        "items": [
+          "Masih batuk keras",
+          "Masih bisa nangis"
+        ]
+      },
+      "right": {
+        "label": "Tolong",
+        "items": [
+          "Nggak bisa nangis",
+          "Batuknya tanpa suara",
+          "Napas bunyi, bibir membiru"
+        ]
+      },
+      "note": "Suruh orang lain telepon 112 atau 119 sambil kamu menolong."
+    },
+    {
+      "type": "art",
+      "title": "Caranya, di bawah 1 tahun:",
+      "art": "big-v3-tersedak-cmp",
+      "note": "Ulangi sampai bendanya keluar atau dia bisa nangis. Nggak sadar? Mulai RJP. Jangan korek mulutnya kalau bendanya nggak kelihatan.",
+      "source": "Sumber: American Heart Association (2020), Palang Merah Amerika, MedlinePlus",
+      "art_path": "design/svg/ai/v3-tersedak-holds.png",
+      "art_check": "14 Dec 2026, Claude: back blows = baby on stomach along forearm, head turned on the jaw-holding hand, head lower than bottom, blow over upper back. Chest thrusts = baby on back, head cradled and lower than body, two fingers on centre of chest. Source: AHA 2020. Generated: gemini-3-pro-image, ElevenLabs gen altE942ZthTlARj5Hpgo, pose ref design/refs/tersedak-pose-ref.png",
+      "labels": [
+        "1. 5x tepuk punggung",
+        "2. 5x tekan dada"
+      ],
+      "labels_top": 870,
+      "note_top": 980
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK, SABTU 12.00",
+      "next": "Mudik bawa bayi: car seat hadap belakang.",
+      "pill": "SIMPAN BUAT DARURAT",
+      "source": "Sumber: American Heart Association (2020), Palang Merah Amerika, MedlinePlus",
+      "disclaimer": true
+    }
+  ],
+  "sources": []
 }
