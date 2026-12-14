@@ -136,3 +136,44 @@ def rear(cx):
     return b
 svg('big-v3-mudik-cmp', 520, panel(20, False, 'dipangku', lap(220)) + panel(460, True, 'hadap belakang', rear(660)))
 print('cmp ok')
+
+# --- tersedak: how to hold the baby (side view). Back blows: baby face-down along the forearm, head lower than
+# the chest, jaw held by the hand, heel of the other hand between the shoulder blades. Chest thrusts: baby face-up
+# on the other forearm, head lower, two fingers on the centre of the chest just below the nipple line.
+SKIN = '#f3cba5'; ADULT = '#e0b48f'
+def side_baby(x, y, ang, face_down):
+    # x,y = centre of the body; ang = tilt in degrees (positive = head end lower, head on the left)
+    g = f'<g transform="rotate({ang} {x} {y})">'
+    g += f'<ellipse cx="{x}" cy="{y}" rx="70" ry="38" fill="{SUN}"/>'                       # body (onesie)
+    g += f'<path d="M{x+55} {y-10} Q{x+110} {y-5} {x+118} {y+28}" stroke="{SUN}" stroke-width="26" fill="none" stroke-linecap="round"/>'  # leg
+    g += f'<circle cx="{x-100}" cy="{y-4}" r="44" fill="{SKIN}"/>'                             # head
+    if face_down:
+        g += f'<path d="M{x-138} {y-22} Q{x-100} {y-58} {x-62} {y-26}" fill="{INK}"/>'          # hair on top (back of head up)
+        g += f'<path d="M{x-120} {y+22} Q{x-112} {y+30} {x-102} {y+24}" stroke="{TD}" stroke-width="5" fill="none"/>'  # mouth facing down
+    else:
+        g += f'<path d="M{x-140} {y+14} Q{x-100} {y+52} {x-60} {y+20}" fill="{INK}"/>'          # hair underneath (face up)
+        g += f'<path d="M{x-118} {y-22} q8 -6 16 0" stroke="{INK}" stroke-width="5" fill="none"/>'
+        g += f'<path d="M{x-112} {y-4} q8 6 16 0" stroke="{TD}" stroke-width="5" fill="none"/>'
+    return g + '</g>'
+def forearm(x1, y1, x2, y2, w=46):
+    return f'<path d="M{x1} {y1} L{x2} {y2}" stroke="{ADULT}" stroke-width="{w}" stroke-linecap="round"/>'
+
+def back_blows(ox):
+    b = forearm(ox + 330, 250, ox + 90, 330)                  # supporting forearm, sloping down to the left
+    b += f'<circle cx="{ox+80}" cy="338" r="30" fill="{ADULT}"/>'   # hand holding the jaw
+    b += side_baby(ox + 220, 252, -18, True)
+    b += f'<ellipse cx="{ox+185}" cy="145" rx="42" ry="26" fill="{ADULT}"/>'   # striking hand above the upper back
+    b += ''.join(f'<path d="M{ox+160+i*24} 180 l-6 22" stroke="{TD}" stroke-width="6" stroke-linecap="round"/>' for i in range(3))
+    b += f'<path d="M{ox+60} 395 Q{ox+40} 360 {ox+60} 330" stroke="{SD}" stroke-width="5" fill="none" stroke-dasharray="8 8"/>' + text(ox + 200, 420, 'kepala lebih rendah', 26, SD)
+    return b
+def chest_thrusts(ox):
+    b = forearm(ox + 330, 280, ox + 90, 350)
+    b += f'<circle cx="{ox+80}" cy="358" r="30" fill="{ADULT}"/>'
+    b += side_baby(ox + 220, 282, -16, False)
+    b += f'<path d="M{ox+165} 200 L{ox+163} 262 M{ox+185} 200 L{ox+184} 256" stroke="{ADULT}" stroke-width="16" stroke-linecap="round"/>'  # two fingers
+    b += f'<ellipse cx="{ox+175}" cy="190" rx="34" ry="22" fill="{ADULT}"/>'
+    b += text(ox + 175, 150, '2 jari, tengah dada', 26, TD) + text(ox + 200, 420, 'kepala lebih rendah', 26, SD)
+    return b
+svg('big-v3-tersedak-cmp', 520,
+    panel(20, True, '1. 5x tepuk punggung', back_blows(40)) + panel(460, True, '2. 5x tekan dada', chest_thrusts(480)))
+print('tersedak ok')

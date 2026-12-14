@@ -43,26 +43,11 @@
    "note": "Suruh orang lain telepon 112 atau 119 sambil kamu menolong."
   },
   {
-   "type": "steps",
+   "type": "art",
    "title": "Caranya, di bawah 1 tahun:",
-   "steps": [
-    {
-     "head": "5 tepukan punggung",
-     "line": "telungkup di lenganmu, kepala lebih rendah, tepuk di antara tulang belikat"
-    },
-    {
-     "head": "5 tekanan dada",
-     "line": "balik telentang, 2 jari di tengah dada, tekan cepat"
-    },
-    {
-     "head": "Ulangi",
-     "line": "sampai bendanya keluar atau dia bisa nangis"
-    },
-    {
-     "head": "Nggak sadar?",
-     "line": "mulai RJP, jangan korek mulutnya kalau bendanya nggak kelihatan"
-    }
-   ]
+   "art": "big-v3-tersedak-cmp",
+   "note": "Ulangi sampai bendanya keluar atau dia bisa nangis. Nggak sadar? Mulai RJP. Jangan korek mulutnya kalau bendanya nggak kelihatan.",
+   "source": "Sumber: American Heart Association (2020), Palang Merah Amerika, MedlinePlus"
   },
   {
    "type": "close_v3",
