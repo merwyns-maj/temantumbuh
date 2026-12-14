@@ -556,15 +556,22 @@ class Slide:
         band = s.get("band")
         if band:
             bx0, bx1 = X(band[0]), X(band[1])
+            if bx1 - bx0 < 68:  # keep a short band visible as a pill
+                c0 = (bx0 + bx1) / 2; bx0, bx1 = max(x0 - 20, c0 - 34), max(x0 - 20, c0 - 34) + 68
             d.rounded_rectangle([bx0, ly - 34, bx1, ly + 34], radius=34, fill=self.c("blush"))
-            d.text(((bx0 + bx1) / 2, ly - 64), band[2], font=font("body800", 34), fill=self.c("terra-ink"), anchor="ms")
+            lf = font("body800", 34)
+            cx = min(max((bx0 + bx1) / 2, m + d.textlength(band[2], font=lf) / 2), W - m - d.textlength(band[2], font=lf) / 2)
+            d.text((cx, ly - 64), band[2], font=lf, fill=self.c("terra-ink"), anchor="ms")
             pose = s.get("mascot", "kaget")
             im = svg_image(f"tunas/tunas-{pose}.svg", 150, 175)
-            self.img.paste(im, (int((bx0 + bx1) / 2 - 75), int(ly - 64 - 40 - 175)), im)
+            self.img.paste(im, (int(cx - 75), int(ly - 64 - 40 - 175)), im)
         d.line([x0, ly, x1, ly], fill=self.c("ink-muted"), width=6)
         tf = font("body600", 28)
+        mark_x = [X(mk["at"]) for mk in s["marks"]]
         for a in s.get("ticks", []):
             tx = X(a)
+            if any(abs(tx - mx) < 34 and tx != mx for mx in mark_x):
+                continue
             d.line([tx, ly - 12, tx, ly + 12], fill=self.c("ink-muted"), width=4)
             d.text((tx, ly + 44), str(a), font=tf, fill=self.c("ink-muted"), anchor="mm")
         d.text((x1, ly + 84), s.get("unit", "bulan"), font=tf, fill=self.c("ink-muted"), anchor="rm")

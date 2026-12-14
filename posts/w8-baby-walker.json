@@ -58,24 +58,42 @@
    "note": "Lebih cepat dari kamu sempat nengok."
   },
   {
-   "type": "cheatsheet",
-   "kicker": "CEPAT JALAN?",
-   "title": "Bikin cepat jalan?",
-   "rows": [
-    [
-     "Belum terbukti",
-     "tinjauan 2017: datanya campur"
-    ],
-    [
-     "Yang bantu",
-     "main di lantai, tengkurap, merambat"
-    ],
-    [
-     "Jalan sendiri",
-     "normalnya 8 sampai 17,5 bulan"
-    ]
+   "type": "timeline",
+   "kicker": "BIKIN CEPAT JALAN?",
+   "title": "Belum terbukti. Jalan sendiri normalnya:",
+   "start": 0,
+   "end": 24,
+   "ticks": [
+    0,
+    6,
+    12,
+    18,
+    24
    ],
-   "note": "Rentangnya lebar. Telat sedikit belum tentu masalah."
+   "band": [
+    8,
+    17.5,
+    "Normal, rentangnya lebar"
+   ],
+   "mascot": "mikir",
+   "marks": [
+    {
+     "at": 8,
+     "label": "8 bln",
+     "sub": "paling cepat"
+    },
+    {
+     "at": 12,
+     "label": "12 bln",
+     "sub": "banyak yang mulai"
+    },
+    {
+     "at": 17.5,
+     "label": "17,5 bln",
+     "sub": "masih normal"
+    }
+   ],
+   "note": "Yang bantu: lantai, tengkurap, merambat (WHO)."
   },
   {
    "type": "cheatsheet",

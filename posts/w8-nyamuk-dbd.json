@@ -18,28 +18,41 @@
    "sub": "Musim hujan. Ini aturan per usianya."
   },
   {
-   "type": "cheatsheet",
-   "kicker": "PER USIA",
-   "title": "Lotion nyamuk, aturannya:",
-   "rows": [
-    [
-     "Di bawah 2 bulan",
-     "jangan pakai lotion, pakai kelambu"
-    ],
-    [
-     "2 bulan ke atas",
-     "DEET paling tinggi 30%"
-    ],
-    [
-     "Lemon eucalyptus",
-     "jangan di bawah 3 tahun"
-    ],
-    [
-     "Picaridin",
-     "pilihan lain, ikut label"
-    ]
+   "type": "timeline",
+   "kicker": "CEK UMURNYA",
+   "title": "Lotion nyamuk, boleh mulai umur berapa:",
+   "start": 0,
+   "end": 36,
+   "ticks": [
+    0,
+    12,
+    24,
+    36
    ],
-   "note": "Kelambu di stroller dan boks bayi aman buat semua umur."
+   "band": [
+    0,
+    2,
+    "Kelambu aja"
+   ],
+   "mascot": "kaget",
+   "marks": [
+    {
+     "at": 1,
+     "label": "< 2 bln",
+     "sub": "jangan lotion, pakai kelambu"
+    },
+    {
+     "at": 2,
+     "label": "2 bln+",
+     "sub": "DEET paling tinggi 30%"
+    },
+    {
+     "at": 36,
+     "label": "3 thn+",
+     "sub": "lemon eucalyptus boleh"
+    }
+   ],
+   "note": "Picaridin juga pilihan, ikut aturan di label."
   },
   {
    "type": "cheatsheet",
