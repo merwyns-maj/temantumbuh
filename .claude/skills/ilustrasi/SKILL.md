@@ -18,6 +18,8 @@ From 14 Dec 2026 the art comes from an image model, not from `people.py` shapes.
 
 **Without ElevenLabs.** Figma MCP `generate_vector_illustration` (real vectors) or `generate_image`, which spend Figma AI credits on Merwyn's starter team plan instead; feed the same style anchor PNG as a reference and run the same safety check. Free fallback: hand-drawn SVG in `tools/mkart_*.py` (lower polish, zero credits). Local models on the mini PC are not an option (no GPU).
 
+**Vector copies and the sticker library.** `tools/vectorize.py <png> [clean|detail]` (vtracer, MIT, free, under 2 s) turns a picked picture into a real SVG we can recolour and animate in Remotion. `clean` can drop faint marks (it lost the soft-spot marker on p01), so re-run the safety check on the SVG. Plan: every picked picture also goes into `design/stickers/` as separate parts (baby poses, parent hands, props) so later scenes are composed from parts at zero credit and only new poses are generated.
+
 Tools: ElevenLabs MCP `creative_generate_image`. References: `creative_add_flow_asset_node` (a past generation, e.g. the style anchor) and `creative_attach_reference_file` (a public https file; push pose references to `design/refs/` in the public repo and use the raw.githubusercontent.com link). One flow per post, one run of 4 per post; never re-run to retry (each run charges credits). Pick, then download the SVG or PNG from `full_res_url` (signed, about 2 h) into `design/svg/ai/<slug>-<name>.svg|png`, and set `"art"` in the spec.
 
 ## Prompt template
