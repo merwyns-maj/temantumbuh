@@ -165,6 +165,7 @@ J = S.get('jingle') or {}
 for t in J.get('takes', []):
     from elevenlabs.types import MusicPrompt
     kw = dict(composition_plan=MusicPrompt(**t['plan']), seed=t.get('seed'))
+    if t.get('instrumental'): kw['force_instrumental'] = True
     make(f"{OUT}/jingle/{t['name']}.mp3", {'plan': t['plan'], 'seed': t.get('seed')}, lambda kw=kw: el.music.compose(**kw))
 
 # the cast shouts the show's name for the jingle's ending (voices from the episode's cast)
@@ -179,6 +180,21 @@ if SH:
         kw = dict(voice_id=vid, text=text, model_id=TTS, output_format='mp3_44100_128')
         if TTS == 'eleven_v3': kw['language_code'] = 'id'
         make(f"{OUT}/jingle/shout-{who}.mp3", kw, lambda kw=kw: el.text_to_speech.convert(**kw))
+
+# calls: short lines the cast says or shouts at set moments of the jingle (each voice separately, layered in the mix)
+CL = J.get('calls') or []
+if CL:
+    vp = os.path.join(os.path.dirname(FILM), J.get('voices_from', S.get('voices_from', 'tunas-e01')), 'audio', 'voices.json')
+    cv2 = json.load(open(vp)) if os.path.exists(vp) else {}
+    for c in CL:
+        for who in c['who']:
+            vid = cv2.get(who, {}).get('voice_id')
+            if not vid: warn(f"call {c['name']}: no voice for {who}"); continue
+            text = (f"[{c['tag']}] " if c.get('tag') and TTS == 'eleven_v3' else '') + c['text']
+            kw = dict(voice_id=vid, text=text, model_id=TTS, output_format='mp3_44100_128')
+            if TTS == 'eleven_v3': kw['language_code'] = 'id'
+            if c.get('seed') is not None: kw['seed'] = c['seed']
+            make(f"{OUT}/jingle/call-{c['name']}-{who}.mp3", kw, lambda kw=kw: el.text_to_speech.convert(**kw))
 
 # transcripts: what speech-to-text hears in each take (if it can't make out a word, a toddler won't either)
 for name in J.get('transcribe', []):

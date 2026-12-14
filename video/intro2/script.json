@@ -1,0 +1,391 @@
+{
+ "film": "intro2",
+ "note": "Intro v4: a 'tum tum TUMBUH' play-along game, cast roll call, ends reading the episode title. Music bed is instrumental; the stops, drum hits and voices are placed in the mix.",
+ "voices_from": "tunas-e01",
+ "lines": [],
+ "cast": {},
+ "music": {
+  "style": "",
+  "cues": {}
+ },
+ "sfx": {
+  "defs": {
+   "tum": {
+    "prompt": "a single deep warm wooden tom drum hit, round and soft, kid-friendly, dry",
+    "seconds": 1.0
+   },
+   "pop": {
+    "prompt": "a cheerful paper pop-up sound, a quick paper flick and a soft pop",
+    "seconds": 0.6
+   },
+   "boing": {
+    "prompt": "a playful short cartoon spring boing jump, happy",
+    "seconds": 0.8
+   },
+   "confetti": {
+    "prompt": "a small party popper with paper confetti, cheerful and short",
+    "seconds": 1.2
+   },
+   "flip": {
+    "prompt": "a single book page turning, crisp paper, close",
+    "seconds": 0.8
+   }
+  },
+  "from_events": {},
+  "extra": []
+ },
+ "jingle": {
+  "takes": [
+   {
+    "name": "bed-1",
+    "seed": 701,
+    "plan": {
+     "positive_global_styles": [
+      "cheerful preschool TV theme instrumental",
+      "120 BPM, steady and bouncy",
+      "D major",
+      "bright acoustic ukulele strums",
+      "xylophone and glockenspiel melody, a simple 2-note motif repeated",
+      "warm upright bass",
+      "light kids' drum kit and handclaps",
+      "playful, warm, joyful",
+      "clean professional mix"
+     ],
+     "negative_global_styles": [
+      "vocals",
+      "singing",
+      "voice",
+      "choir",
+      "humming",
+      "lyrics",
+      "dark",
+      "sad",
+      "scary",
+      "EDM",
+      "dubstep",
+      "distorted guitar",
+      "heavy drums",
+      "lo-fi",
+      "fade out at the start"
+     ],
+     "sections": [
+      {
+       "section_name": "Buka buku",
+       "positive_local_styles": [
+        "a sparkly glockenspiel run like a book opening",
+        "ukulele enters with a bright strum",
+        "building anticipation"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 4000,
+       "lines": []
+      },
+      {
+       "section_name": "Main",
+       "positive_local_styles": [
+        "the main bouncy groove",
+        "ukulele off-beat chops",
+        "handclaps on 2 and 4",
+        "xylophone plays the 2-note motif"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 5000,
+       "lines": []
+      },
+      {
+       "section_name": "Naik",
+       "positive_local_styles": [
+        "the groove gets bigger and brighter",
+        "glockenspiel doubles the melody",
+        "extra claps"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 3000,
+       "lines": []
+      },
+      {
+       "section_name": "Puncak",
+       "positive_local_styles": [
+        "joyful peak with a cymbal splash on the first beat",
+        "full band, celebration"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 3000,
+       "lines": []
+      },
+      {
+       "section_name": "Tenang",
+       "positive_local_styles": [
+        "sudden calm",
+        "soft music box and gentle ukulele",
+        "settles on a warm held major chord that rings out"
+       ],
+       "negative_local_styles": [
+        "drums"
+       ],
+       "duration_ms": 3000,
+       "lines": []
+      }
+     ]
+    }
+   },
+   {
+    "name": "bed-2",
+    "seed": 702,
+    "plan": {
+     "positive_global_styles": [
+      "cheerful preschool TV theme instrumental",
+      "120 BPM, steady and bouncy",
+      "D major",
+      "bright acoustic ukulele strums",
+      "xylophone and glockenspiel melody, a simple 2-note motif repeated",
+      "warm upright bass",
+      "light kids' drum kit and handclaps",
+      "playful, warm, joyful",
+      "clean professional mix"
+     ],
+     "negative_global_styles": [
+      "vocals",
+      "singing",
+      "voice",
+      "choir",
+      "humming",
+      "lyrics",
+      "dark",
+      "sad",
+      "scary",
+      "EDM",
+      "dubstep",
+      "distorted guitar",
+      "heavy drums",
+      "lo-fi",
+      "fade out at the start"
+     ],
+     "sections": [
+      {
+       "section_name": "Buka buku",
+       "positive_local_styles": [
+        "a sparkly glockenspiel run like a book opening",
+        "ukulele enters with a bright strum",
+        "building anticipation"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 4000,
+       "lines": []
+      },
+      {
+       "section_name": "Main",
+       "positive_local_styles": [
+        "the main bouncy groove",
+        "ukulele off-beat chops",
+        "handclaps on 2 and 4",
+        "xylophone plays the 2-note motif"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 5000,
+       "lines": []
+      },
+      {
+       "section_name": "Naik",
+       "positive_local_styles": [
+        "the groove gets bigger and brighter",
+        "glockenspiel doubles the melody",
+        "extra claps"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 3000,
+       "lines": []
+      },
+      {
+       "section_name": "Puncak",
+       "positive_local_styles": [
+        "joyful peak with a cymbal splash on the first beat",
+        "full band, celebration"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 3000,
+       "lines": []
+      },
+      {
+       "section_name": "Tenang",
+       "positive_local_styles": [
+        "sudden calm",
+        "soft music box and gentle ukulele",
+        "settles on a warm held major chord that rings out"
+       ],
+       "negative_local_styles": [
+        "drums"
+       ],
+       "duration_ms": 3000,
+       "lines": []
+      }
+     ]
+    }
+   },
+   {
+    "name": "bed-3",
+    "seed": 703,
+    "plan": {
+     "positive_global_styles": [
+      "cheerful preschool TV theme instrumental",
+      "120 BPM, steady and bouncy",
+      "D major",
+      "bright acoustic ukulele strums",
+      "xylophone and glockenspiel melody, a simple 2-note motif repeated",
+      "warm upright bass",
+      "light kids' drum kit and handclaps",
+      "playful, warm, joyful",
+      "clean professional mix"
+     ],
+     "negative_global_styles": [
+      "vocals",
+      "singing",
+      "voice",
+      "choir",
+      "humming",
+      "lyrics",
+      "dark",
+      "sad",
+      "scary",
+      "EDM",
+      "dubstep",
+      "distorted guitar",
+      "heavy drums",
+      "lo-fi",
+      "fade out at the start"
+     ],
+     "sections": [
+      {
+       "section_name": "Buka buku",
+       "positive_local_styles": [
+        "a sparkly glockenspiel run like a book opening",
+        "ukulele enters with a bright strum",
+        "building anticipation"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 4000,
+       "lines": []
+      },
+      {
+       "section_name": "Main",
+       "positive_local_styles": [
+        "the main bouncy groove",
+        "ukulele off-beat chops",
+        "handclaps on 2 and 4",
+        "xylophone plays the 2-note motif"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 5000,
+       "lines": []
+      },
+      {
+       "section_name": "Naik",
+       "positive_local_styles": [
+        "the groove gets bigger and brighter",
+        "glockenspiel doubles the melody",
+        "extra claps"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 3000,
+       "lines": []
+      },
+      {
+       "section_name": "Puncak",
+       "positive_local_styles": [
+        "joyful peak with a cymbal splash on the first beat",
+        "full band, celebration"
+       ],
+       "negative_local_styles": [],
+       "duration_ms": 3000,
+       "lines": []
+      },
+      {
+       "section_name": "Tenang",
+       "positive_local_styles": [
+        "sudden calm",
+        "soft music box and gentle ukulele",
+        "settles on a warm held major chord that rings out"
+       ],
+       "negative_local_styles": [
+        "drums"
+       ],
+       "duration_ms": 3000,
+       "lines": []
+      }
+     ]
+    }
+   }
+  ],
+  "calls": [
+   {
+    "name": "tum",
+    "text": "Tum...",
+    "who": [
+     "mama",
+     "papa",
+     "narator"
+    ],
+    "tag": "whispering playfully"
+   },
+   {
+    "name": "tumbuh",
+    "text": "Tumbuh!",
+    "who": [
+     "mama",
+     "papa",
+     "narator"
+    ],
+    "tag": "shouting excitedly"
+   },
+   {
+    "name": "tunas",
+    "text": "Tunas!",
+    "who": [
+     "mama",
+     "papa",
+     "narator"
+    ],
+    "tag": "calling out cheerfully"
+   },
+   {
+    "name": "mama",
+    "text": "Mama!",
+    "who": [
+     "papa",
+     "narator"
+    ],
+    "tag": "calling out cheerfully"
+   },
+   {
+    "name": "papa",
+    "text": "Papa!",
+    "who": [
+     "mama",
+     "narator"
+    ],
+    "tag": "calling out cheerfully"
+   },
+   {
+    "name": "teman",
+    "text": "TemanTumbuh!",
+    "who": [
+     "mama",
+     "papa",
+     "narator"
+    ],
+    "tag": "shouting happily"
+   },
+   {
+    "name": "judul",
+    "text": "Tunas... Mau... Imunisasi.",
+    "who": [
+     "narator"
+    ],
+    "tag": "reading a book title aloud, slowly and warmly"
+   }
+  ],
+  "transcribe": [
+   "call-judul-narator"
+  ]
+ }
+}
