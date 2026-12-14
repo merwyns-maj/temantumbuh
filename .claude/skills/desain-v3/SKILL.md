@@ -1,0 +1,59 @@
+---
+name: desain-v3
+description: Design rules for TemanTumbuh carousels from Dec 2026 (v3): covers that stop the scroll, a visual answer on slide 2 instead of a text table, and a last slide that gives a reason to follow. Use when specifying, rendering or reviewing any carousel.
+---
+
+# Desain v3
+
+Read with `design/tokens.json` (colours stay) and the prototype in `design/v3/` (`compare-18bln.png`, `proto.html`).
+
+## Why v3
+
+`design/v3/grid-14dec.png` shows the last 12 covers on the profile grid: same cream ground, same logo row, same chips, same layout. In the feed TikTok also avoids showing similar items back to back, and a viewer who has seen our look once scrolls past it. Swipe-through is the other leak: the Gelar dokter post lost about 70% of viewers between slide 1 and 2, and our body slides are mostly text tables, which Merwyn rightly calls "AI slop".
+
+## Cover (slide 1)
+
+- **The number or age is the biggest thing on the slide.** One number, very big (e.g. "18 bulan"), then the question in 2 lines max.
+- **No logo row, no series pill, no kicker chips on the cover.** Brand goes in one small line in the bottom-left; the series number (#PatokanUmur 07) in the bottom-right.
+- **Rotate the ground colour by series** so the grid alternates: Malam (night) for tumbuh kembang, sun/yellow for MPASI, blush for ASI and the mother, krem only for safety. Never 3 krem covers in a row.
+- **The illustration shows the answer or the moment**, large (at least 35% of the slide), and Tunas or the child reacts to the question.
+- **No "geser" and no page dots.** TikTok shows its own dots.
+- Keep everything inside the safe area: check with `python tools/feed_preview.py phone`.
+
+## Slide 2: the visual answer
+
+The answer is drawn, not listed. Pick one device:
+
+| Device | Use for | Example |
+|---|---|---|
+| Age ruler | ranges and milestones by age | kata per usia, duduk/merangkak/jalan |
+| Scale or gauge | amounts | ASIP ml, porsi MPASI, jam tidur |
+| Stage strip | a sequence | urutan gigi, tekstur MPASI |
+| Normal vs cek dokter split | red flags | kapan ke dokter |
+| Decoder card | labels and codes | gelar dokter, kode KIA |
+
+Tables are allowed only as the screenshot slide at the end of a depth post, never as slide 2.
+
+## Length
+
+4 slides: cover, visual answer, the "kapan cek" or the one thing to do, closing card. Completion falls as slides are added (7 slides: about 5% reach the end on the Gelar post).
+
+## Closing card (last slide)
+
+Not the same mascot card every time. It does three things:
+1. The follow reason: "Besok #PatokanUmur 08: [next question]".
+2. A comment prompt that asks the child's age ("Anakmu sekarang umur berapa?"). The Duduk post's question got 137 comments.
+3. Source and disclaimer (house rule, unchanged).
+
+## Review step
+
+Before sending to Merwyn, run:
+```
+python tools/feed_preview.py grid out/grid-<slug>.png out/<slug>/slide-1.png <last 11 covers...>
+python tools/feed_preview.py phone out/phone-<slug>.png out/<slug>/slide-1.png
+```
+and put both images on the review sheet. If the new cover looks like its neighbours on the grid, redo it.
+
+## Render work still to do
+
+`tools/render.py` draws v2. v3 needs: a `cover_v3` slide type (big number, colour ground, no header row) and the five visual-answer types above. Until then, v3 slides can be built from `design/v3/proto.html` (HTML at 1080x1440, screenshotted with Playwright), using the same fonts and tokens.

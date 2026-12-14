@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Fredoka;src:url(../../fonts/fredoka-latin-600-normal.woff)}
+@font-face{font-family:Nunito;font-weight:700;src:url(../../fonts/nunito-latin-700-normal.woff)}
+@font-face{font-family:Nunito;font-weight:800;src:url(../../fonts/nunito-latin-800-normal.woff)}
+*{box-sizing:border-box;margin:0}
+body{background:#ddd;display:flex;gap:30px;padding:30px;width:max-content}
+.s{width:1080px;height:1440px;position:relative;overflow:hidden;font-family:Nunito}
+.logo{position:absolute;left:72px;bottom:120px;font:800 30px Nunito;opacity:.85}
+.hand{position:absolute;right:72px;bottom:120px;font:700 26px Nunito;opacity:.7}
+/* A: colour block cover */
+.a{background:#2c3452;color:#fbf4ea}
+.a .q{position:absolute;left:72px;top:120px;font:600 64px Fredoka;color:#f3c45f;letter-spacing:1px}
+.a .big{position:absolute;left:60px;top:190px;font:600 330px/1 Fredoka;color:#fbf4ea;letter-spacing:-6px}
+.a .big small{font-size:110px;letter-spacing:0;color:#f3c45f}
+.a .sub{position:absolute;left:72px;top:540px;font:600 92px/1.05 Fredoka;width:900px}
+.a .art{position:absolute;left:90px;right:90px;top:790px;height:470px;background:#fbf4ea;border-radius:48px;display:flex;align-items:center;justify-content:center}
+.a .art img{width:86%}
+.a .pill{position:absolute;right:110px;top:760px;background:#e07856;color:#fff;font:800 34px Nunito;padding:14px 28px;border-radius:40px;transform:rotate(4deg)}
+/* B: age ruler slide */
+.b{background:#fbf4ea;color:#4a3f35}
+.b h2{position:absolute;left:72px;top:110px;font:600 74px/1.08 Fredoka;width:940px}
+.b h2 em{font-style:normal;color:#c46040}
+.ruler{position:absolute;left:72px;right:72px;top:860px;height:26px;background:#e9dccb;border-radius:13px}
+.band{position:absolute;top:0;height:26px;background:#7fa98f;border-radius:13px}
+.tick{position:absolute;top:-18px;width:6px;height:62px;background:#4a3f35;border-radius:3px}
+.age{position:absolute;top:910px;font:600 54px Fredoka;transform:translateX(-50%);white-space:nowrap}
+.age small{display:block;font:700 26px Nunito;color:#7a6c5f;text-align:center}
+.bub{position:absolute;transform:translateX(-50%);background:#fff;border:4px solid #4a3f35;border-radius:36px;padding:18px 26px;font:800 40px Nunito;text-align:center;white-space:nowrap}
+.bub:after{content:"";position:absolute;left:50%;bottom:-26px;margin-left:-14px;border:14px solid transparent;border-top:14px solid #4a3f35}
+.bub b{display:block;font:600 64px Fredoka;color:#c46040}
+.note{position:absolute;left:72px;right:72px;top:1080px;background:#e3eee6;border-radius:32px;padding:30px 36px;font:700 36px/1.35 Nunito;color:#3f6b52}
+.src{position:absolute;left:72px;top:1215px;font:700 24px Nunito;color:#7a6c5f}
+.pg{position:absolute;right:72px;top:120px;font:800 28px Nunito;color:#7a6c5f}
+</style></head><body>
+<!-- current cover is rendered by render.py; these are v3 proposals -->
+<div class="s a" id="A">
+  <div class="q">Anakmu udah bisa berapa kata?</div>
+  <div class="big">18<small> bulan</small></div>
+  <div class="sub">berapa kata <span style="color:#f3c45f">normalnya?</span></div>
+  <div class="art"><img src="../svg/food/hero-w3e-ocehan.svg"></div>
+  <div class="pill">patokan CDC</div>
+  <div class="logo">Tt TemanTumbuh</div><div class="hand">#PatokanUmur 07</div>
+</div>
+<div class="s b" id="B">
+  <div class="pg">2/4</div>
+  <h2>Kata yang dicoba, selain "mama" dan "papa":<br><em>naiknya pelan-pelan.</em></h2>
+  <div class="bub" style="left:calc(72px + 936px*.214);top:560px"><b>1-2</b>kata</div>
+  <div class="bub" style="left:calc(72px + 936px*.43);top:470px"><b>3+</b>kata</div>
+  <div class="bub" style="left:calc(72px + 936px*.857);top:380px"><b>2 kata</b>digabung<br><span style="font-size:30px;color:#7a6c5f">"mau mamam"</span></div>
+  <div class="ruler"><div class="band" style="left:0;right:0;opacity:.35"></div>
+    <div class="tick" style="left:calc(936px*.214 - 3px)"></div><div class="tick" style="left:calc(936px*.43 - 3px)"></div><div class="tick" style="left:calc(936px*.857 - 3px)"></div></div>
+  <div class="age" style="left:calc(72px + 936px*.214)">15<small>bulan</small></div>
+  <div class="age" style="left:calc(72px + 936px*.43)">18<small>bulan</small></div>
+  <div class="age" style="left:calc(72px + 936px*.857)">24<small>bulan</small></div>
+  <div class="note">Ini yang udah bisa 75 dari 100 anak. Telat sedikit belum tentu masalah.</div>
+  <div class="src">Sumber: CDC Learn the Signs. Act Early (2022)</div>
+  <div class="logo" style="color:#4a3f35;left:auto;right:72px">Tt TemanTumbuh</div>
+</div>
+</body></html>
