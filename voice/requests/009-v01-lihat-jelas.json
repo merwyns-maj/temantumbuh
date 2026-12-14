@@ -1,0 +1,12 @@
+[
+ {"type": "tts",
+  "text": "[excited] Bayi baru lahir cuma bisa lihat jelas sejauh ini... 20 sampai 25 senti! [warmly] Pas banget jarak wajahmu waktu nyusuin. [curious] Dua bulan pertama, matanya kadang kelihatan juling. [reassuring] Itu biasanya normal. Umur tiga bulan, matanya mulai bisa ngikutin benda. Lima bulan, warna dan jarak makin jelas. [softly] Tapi kalau terus-terusan juling, cek ke dokter, ya.",
+  "voice_id": "wwJyGJhlbQfNmPt9DbbT", "out": "v01-lihat-melati.mp3", "model_id": "eleven_v4", "language_code": "id", "timestamps": true},
+ {"type": "music", "text": "Gentle playful children's instrumental, ukulele, glockenspiel and soft claps, warm and curious, 110 bpm, no vocals, light enough to sit under a voiceover", "seconds": 24, "out": "v01-bed.mp3"},
+ {"type": "sfx", "text": "soft cartoon pop, bubbly and cute", "seconds": 1, "out": "sfx-pop.mp3"},
+ {"type": "sfx", "text": "quick soft whoosh swipe, airy", "seconds": 1, "out": "sfx-whoosh.mp3"},
+ {"type": "sfx", "text": "camera lens focusing, soft magical shimmer as a blurry picture becomes sharp", "seconds": 2, "out": "sfx-focus.mp3"},
+ {"type": "sfx", "text": "tiny sparkle chime, twinkle", "seconds": 1, "out": "sfx-sparkle.mp3"},
+ {"type": "sfx", "text": "cartoon boing wobble, playful, short", "seconds": 1, "out": "sfx-boing.mp3"},
+ {"type": "sfx", "text": "soft tape measure pulled out, zip sound", "seconds": 1, "out": "sfx-tape.mp3"}
+]
