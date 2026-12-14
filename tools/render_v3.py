@@ -1,0 +1,162 @@
+"""Render a design-v3 post spec to 1080x1440 PNGs (desain-v3 skill).
+
+Usage: python tools/render_v3.py posts/<slug>.json [out_dir]
+
+Colours come from design/tokens.json (light theme), fonts from fonts/. Each slide is
+built as HTML from the spec and screenshotted with Playwright, so nothing is hand-drawn.
+
+Spec: "design": "v3", "slides": [...] with these types:
+  cover_v3  {ground, question, big, big_unit, lines[], accent (index into lines), art, pill?, series_no}
+  ruler     {title, accent, from, to, unit, bands:[{from,to,label,sub,tone}], pins:[{at,label,sub}], note, source}
+  split     {title, left:{label,items[]}, right:{label,items[]}, note?}
+  close_v3  {next, question, source, pill, disclaimer: true}
+Grounds: malam | sun | blush | krem.  Tones: sage | terra | sun | sky.
+Text never goes in the bottom 120 px; the brand line sits just above it.
+"""
+import html, json, os, sys
+from pathlib import Path
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+TOK = {t['name']: t['value']['light'] for t in json.load(open(ROOT / 'design/tokens.json'))['color']['tokens']}
+
+
+def tok(name):
+    v = TOK[name]
+    while v.startswith('{'):
+        v = TOK[v.strip('{}')]
+    return v
+
+
+GROUNDS = {  # ground, main ink, accent ink, card
+    'malam': (tok('night'), tok('surface-100'), tok('sun'), tok('surface-100')),
+    'sun': ('#f7d37a', tok('ink'), tok('terra-ink'), tok('surface-card')),
+    'blush': (tok('blush'), tok('ink'), tok('terra-ink'), tok('surface-card')),
+    'krem': (tok('surface-100'), tok('ink'), tok('terra-deep'), tok('surface-card')),
+}
+TONES = {'sage': (tok('sage'), tok('sage-ink')), 'terra': (tok('terra'), tok('terra-ink')),
+         'sun': (tok('sun'), tok('seri-mpasi-ink')), 'sky': ('#9cc3e6', '#2f5677')}
+E = html.escape
+
+CSS = f"""
+@font-face{{font-family:Fredoka;src:url({(ROOT/'fonts/fredoka-latin-600-normal.woff').as_uri()})}}
+@font-face{{font-family:Nunito;font-weight:700;src:url({(ROOT/'fonts/nunito-latin-700-normal.woff').as_uri()})}}
+@font-face{{font-family:Nunito;font-weight:800;src:url({(ROOT/'fonts/nunito-latin-800-normal.woff').as_uri()})}}
+*{{box-sizing:border-box;margin:0}} body{{margin:0}}
+.s{{width:1080px;height:1440px;position:relative;overflow:hidden;font-family:Nunito}}
+.brand{{position:absolute;left:72px;bottom:130px;font:800 28px Nunito;display:flex;gap:10px;align-items:center;opacity:.85}}
+.brand img{{height:40px}}
+.no{{position:absolute;right:72px;bottom:130px;font:800 26px Nunito;opacity:.75}}
+.pg{{position:absolute;right:72px;top:96px;font:800 26px Nunito;color:{tok('ink-muted')}}}
+h2{{font:600 72px/1.1 Fredoka;color:{tok('ink')}}} h2 em{{font-style:normal;color:{tok('terra-deep')}}}
+.note{{background:{tok('sage-tint')};color:{tok('sage-ink')};border-radius:32px;padding:28px 36px;font:700 36px/1.35 Nunito}}
+.src{{font:700 24px/1.35 Nunito;color:{tok('ink-muted')}}}
+"""
+
+
+def brand(dark=False):
+    logo = ROOT / ('design/svg/tt-primary-dark.svg' if dark else 'design/svg/tt-primary.svg')
+    return f'<div class="brand"><img src="{logo.as_uri()}"></div>'
+
+
+def cover(sl):
+    g, ink, acc, card = GROUNDS[sl.get('ground', 'malam')]
+    lines = ''.join(f'<div style="color:{acc if i == sl.get("accent") else ink}">{E(l)}</div>' for i, l in enumerate(sl['lines']))
+    art = (ROOT / 'design/svg/food' / f"{sl['art']}.svg").as_uri()
+    chip = f'<div style="position:absolute;left:72px;top:96px;border:3px solid {acc};color:{acc};font:800 28px Nunito;padding:8px 22px;border-radius:30px;letter-spacing:1px">{E(sl["chip"])}</div>' if sl.get('chip') else ''
+    q = f'<div style="position:absolute;left:72px;right:72px;top:110px;font:600 58px/1.15 Fredoka;color:{acc}">{E(sl["question"])}</div>' if sl.get('question') else ''
+    sub = f'<div style="position:absolute;left:72px;right:72px;top:{sl.get("sub_top", 700)}px;font:600 56px Fredoka;color:{acc}">{E(sl["sub"])}</div>' if sl.get('sub') else ''
+    pill = f'<div style="position:absolute;right:200px;top:800px;background:{tok("terra-deep")};color:#fff;font:800 32px Nunito;padding:14px 28px;border-radius:40px;transform:rotate(3deg)">{E(sl["pill"])}</div>' if sl.get('pill') else ''
+    return f"""<div class="s" style="background:{g};color:{ink}">
+{chip}{q}<div style="position:absolute;right:72px;top:104px;font:800 28px Nunito;opacity:.8">{E(sl.get('series_no',''))}</div>
+<div style="position:absolute;left:60px;top:{sl.get('big_top', 170)}px;font:600 260px/1 Fredoka;letter-spacing:-6px">{E(sl['big'])}<span style="font-size:110px;letter-spacing:0;color:{acc}"> {E(sl.get('big_unit',''))}</span></div>
+<div style="position:absolute;left:72px;top:{sl.get('lines_top', 440)}px;font:600 104px/1.02 Fredoka">{lines}</div>{sub}
+<div style="position:absolute;left:72px;right:190px;top:820px;height:450px;background:{card};border-radius:48px;display:flex;align-items:center;justify-content:center;overflow:hidden"><img src="{art}" style="max-width:96%;max-height:92%"></div>
+{pill}{brand(dark=sl.get('ground','malam') == 'malam')}</div>"""
+
+
+def ruler(sl, n, total):
+    W, L = 936, 72
+    span = sl['to'] - sl['from']
+    x = lambda v: (v - sl['from']) / span * W
+    bands = ''
+    for i, b in enumerate(sl['bands']):
+        fill, ink = TONES[b.get('tone', 'sage')]
+        y = 330 + i * 190
+        bands += (f'<div style="position:absolute;left:{L + x(b["from"])}px;width:{max(x(b["to"]) - x(b["from"]), 70)}px;top:{y + 120}px;height:56px;background:{fill};border-radius:22px"></div>'
+                  f'<div style="position:absolute;left:{min(L + x(b["from"]), 1080 - 72 - 560)}px;top:{y}px;width:560px;font:800 36px/1.2 Nunito;color:{ink}">{E(b["label"])}'
+                  f'<div style="font:600 46px Fredoka;color:{tok("ink")}">{E(b["sub"])}</div></div>')
+    axis_y = 330 + len(sl['bands']) * 190 + 30
+    ticks = ''.join(f'<div style="position:absolute;left:{L + x(v) - 3}px;top:{axis_y - 14}px;width:6px;height:40px;background:{tok("ink")};border-radius:3px"></div>'
+                    f'<div style="position:absolute;left:{L + x(v)}px;top:{axis_y + 34}px;transform:translateX(-50%);font:600 40px Fredoka;color:{tok("ink")}">{v}</div>'
+                    for v in sl.get('ticks', []))
+    pins = ''.join(f'<div style="position:absolute;left:{L + x(p["at"]) - 2}px;top:{axis_y + 76}px;width:4px;height:{36 + k * 130}px;background:{tok("terra-deep")}"></div>'
+                   f'<div style="position:absolute;left:{L + x(p["at"])}px;top:{axis_y + 110 + k * 130}px;transform:translateX(-{50 if 0.15 < x(p["at"])/W < 0.7 else (8 if x(p["at"])/W <= 0.15 else 100)}%);background:{tok("surface-card")};border:4px solid {tok("ink")};border-radius:28px;padding:14px 22px;font:800 30px/1.25 Nunito;text-align:center;white-space:nowrap">'
+                   f'<span style="font:600 44px Fredoka;color:{tok("terra-deep")}">{E(p["label"])}</span><br>{E(p["sub"])}</div>' for k, p in enumerate(sl.get('pins', [])))
+    title = E(sl['title']).replace(E(sl.get('accent', '\0')), f'<em>{E(sl.get("accent", ""))}</em>')
+    return f"""<div class="s" style="background:{tok('surface-100')}">
+<div class="pg">{n}/{total}</div>
+<h2 style="position:absolute;left:72px;right:140px;top:110px">{title}</h2>
+<div style="position:absolute;left:{L}px;width:{W}px;top:{axis_y}px;height:12px;background:{tok('line')};border-radius:6px"></div>
+<div style="position:absolute;left:72px;top:{axis_y + 84}px;font:700 26px Nunito;color:{tok('ink-muted')}">{E(sl['unit'])}</div>
+{bands}{ticks}{pins}
+<div class="src" style="position:absolute;left:72px;right:72px;top:1190px">{E(sl.get('source',''))}</div>
+{brand()}</div>"""
+
+
+def split(sl, n, total):
+    def col(side, bg, ink, icon):
+        items = ''.join(f'<li style="margin:0 0 22px 0">{E(i)}</li>' for i in side['items'])
+        return (f'<div style="flex:1;background:{bg};border-radius:36px;padding:34px 30px">'
+                f'<div style="font:600 46px Fredoka;color:{ink};margin-bottom:22px">{icon} {E(side["label"])}</div>'
+                f'<ul style="padding-left:30px;font:700 34px/1.3 Nunito;color:{tok("ink")}">{items}</ul></div>')
+    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:1130px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    return f"""<div class="s" style="background:{tok('surface-100')}">
+<div class="pg">{n}/{total}</div>
+<h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
+<div style="position:absolute;left:72px;right:72px;top:300px;display:flex;gap:28px">
+{col(sl['left'], tok('sage-tint'), tok('sage-ink'), '✓')}{col(sl['right'], tok('blush'), tok('terra-ink'), '!')}</div>
+{note}{brand()}</div>"""
+
+
+def close(sl, n, total):
+    disc = 'Konten edukasi umum. Untuk kondisi khusus, konsultasikan dengan dokter anak.' if sl.get('disclaimer') else ''
+    mascot = (ROOT / 'design/svg/tt-avatar.svg').as_uri()
+    return f"""<div class="s" style="background:{tok('night')};color:{tok('surface-100')}">
+<div class="pg" style="color:{tok('dot-inactive')}">{n}/{total}</div>
+<img src="{mascot}" style="position:absolute;left:72px;top:120px;height:130px">
+<div style="position:absolute;left:72px;right:72px;top:300px;font:800 30px Nunito;color:{tok('sun')};letter-spacing:2px">{E(sl.get('when', 'SERI BERIKUTNYA'))}</div>
+<div style="position:absolute;left:72px;right:72px;top:355px;font:600 84px/1.1 Fredoka">{E(sl['next'])}</div>
+<div style="position:absolute;left:72px;top:620px;background:{tok("terra-deep")};color:#fff;font:800 40px Nunito;padding:24px 44px;border-radius:50px">{E(sl['pill'])}</div>
+<div style="position:absolute;left:72px;right:72px;top:1010px;font:700 26px/1.4 Nunito;color:{tok('dot-inactive')}">{E(sl['source'])}<br>{disc}</div>
+{brand(dark=True)}</div>"""
+
+
+def main(spec_path, out_dir=None):
+    spec = json.load(open(spec_path))
+    slug = Path(spec_path).stem
+    out = Path(out_dir or ROOT / 'out' / slug).resolve(); out.mkdir(parents=True, exist_ok=True)
+    slides = spec['slides']; total = len(slides); pages = []
+    for i, sl in enumerate(slides, 1):
+        t = sl['type']
+        body = cover(sl) if t == 'cover_v3' else ruler(sl, i, total) if t == 'ruler' else split(sl, i, total) if t == 'split' else close(sl, i, total)
+        pages.append(body)
+    from playwright.sync_api import sync_playwright
+    paths = []
+    with sync_playwright() as p:
+        b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1440})
+        for i, body in enumerate(pages, 1):
+            f = out / f'_slide-{i}.html'
+            f.write_text(f'<!doctype html><meta charset="utf-8"><style>{CSS}</style>{body}')
+            pg.goto(f.as_uri()); pg.wait_for_timeout(300)
+            path = out / f'slide-{i}.png'; pg.screenshot(path=str(path)); f.unlink(); paths.append(path)
+        b.close()
+    ims = [Image.open(x).resize((360, 480)) for x in paths]
+    sheet = Image.new('RGB', (len(ims) * 380 + 20, 520), '#e9e3da')
+    for i, im in enumerate(ims): sheet.paste(im, (20 + i * 380, 20))
+    sheet.save(out / 'contact-sheet.png')
+    print('\n'.join(str(x) for x in paths))
+
+
+if __name__ == '__main__':
+    main(*sys.argv[1:])

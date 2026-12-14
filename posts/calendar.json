@@ -2,15 +2,11 @@
  "start": "2026-10-26",
  "post_time": "19:00 WIB (test 12:00 sesekali; weekend 09:00)",
  "rhythm": {
-  "Senin": "pintar",
-  "Selasa": "mpasi",
-  "Rabu": "main",
-  "Kamis": "pintar / sekolah (gantian)",
-  "Jumat": "ayah",
-  "Sabtu": "main",
-  "Minggu": "mpasi / ayah"
+  "Senin-Jumat 19:00": "#PatokanUmur / lookup (strongest topic on Tuesday)",
+  "12:00": "re-cut with new angle (6+ weeks) or empty",
+  "Sabtu-Minggu": "comment-reply video, tests"
  },
- "notes": "Revised 2026-10-17 from research/parenting-content-research.md. Each post has one job: save, send or comment.",
+ "notes": "Revised 2026-10-17 from research/parenting-content-research.md. Each post has one job: save, send or comment. Revised 2026-12-14 (pipeline-v3, approved by Merwyn): dad, play and parenting-skill posts stopped on TikTok; Instagram Reels and Threads parked until 5K TikTok followers; yellow basket only on lookup topics, max 1 post in 5.",
  "days": [
   {
    "day": "s01",
@@ -1397,6 +1393,22 @@
    "format": "carousel",
    "tebar_post_id": "9a169d46-d65f-4820-a47d-ae1751135e98",
    "approved": "Merwyn, 13 Dec (chat)"
+  },
+  {
+   "slug": "p01-ubun-ubun",
+   "status": "review",
+   "date": "2026-12-15",
+   "slot": "12:00",
+   "format": "carousel",
+   "design": "v3",
+   "replaces": "w8-bantal-peyang",
+   "tebar_media_ids": [
+    "b462d3e1-28a9-42ed-a2f7-207fa72a8a37",
+    "1ddfe998-da00-4b66-ad12-249c21a6d603",
+    "bf130d91-d8de-448e-8f70-c3b68a293677",
+    "ce6269cd-63f7-4442-8ded-66c687e0a99e"
+   ],
+   "note": "On approval: update Tebar post e4abd4bb (Bantal) with this text and media; Bantal goes back to backlog."
   }
  ],
  "backlog": [
