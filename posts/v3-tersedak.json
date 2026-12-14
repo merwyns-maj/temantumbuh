@@ -47,7 +47,15 @@
    "title": "Caranya, di bawah 1 tahun:",
    "art": "big-v3-tersedak-cmp",
    "note": "Ulangi sampai bendanya keluar atau dia bisa nangis. Nggak sadar? Mulai RJP. Jangan korek mulutnya kalau bendanya nggak kelihatan.",
-   "source": "Sumber: American Heart Association (2020), Palang Merah Amerika, MedlinePlus"
+   "source": "Sumber: American Heart Association (2020), Palang Merah Amerika, MedlinePlus",
+   "art_path": "design/svg/ai/v3-tersedak-holds.png",
+   "art_check": "14 Dec 2026, Claude: back blows = baby on stomach along forearm, head turned on the jaw-holding hand, head lower than bottom, blow over upper back. Chest thrusts = baby on back, head cradled and lower than body, two fingers on centre of chest. Source: AHA 2020. Generated: gemini-3-pro-image, ElevenLabs gen altE942ZthTlARj5Hpgo, pose ref design/refs/tersedak-pose-ref.png",
+   "labels": [
+    "1. 5x tepuk punggung",
+    "2. 5x tekan dada"
+   ],
+   "labels_top": 870,
+   "note_top": 980
   },
   {
    "type": "close_v3",

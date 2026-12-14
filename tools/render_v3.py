@@ -196,13 +196,14 @@ def bars(sl, n, total):
 
 
 def artslide(sl, n, total):
-    art = (ROOT / 'design/svg/food' / f"{sl['art']}.svg").as_uri()
+    art = ((ROOT / sl['art_path']) if sl.get('art_path') else (ROOT / 'design/svg/food' / f"{sl['art']}.svg")).as_uri()
     note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{sl.get("note_top", 940)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
     src = f'<div class="src" style="position:absolute;left:72px;right:72px;top:1215px">{E(sl["source"])}</div>' if sl.get('source') else ''
+    labels = ''.join(f'<div style="position:absolute;left:{60 + k * 480}px;width:480px;top:{sl.get("labels_top", 860)}px;text-align:center;font:600 46px Fredoka;color:{tok("terra-deep")}">{E(t)}</div>' for k, t in enumerate(sl.get('labels', [])))
     return f"""<div class="s" style="background:{tok('surface-100')}">
 <div class="pg">{n}/{total}</div>
 <h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
-<img src="{art}" style="position:absolute;left:60px;width:960px;top:320px">
+<img src="{art}" style="position:absolute;left:60px;width:960px;top:320px">{labels}
 {note}{src}{brand()}</div>"""
 
 
