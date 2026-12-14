@@ -19,66 +19,86 @@
    "sub": "Bareng mulai MPASI. Tumpah itu bagian belajarnya."
   },
   {
-   "type": "cheatsheet",
+   "type": "timeline",
    "kicker": "UMUR BERAPA",
-   "title": "Patokannya:",
-   "rows": [
-    [
-     "6 bulan",
-     "mulai kenalin gelas, beberapa teguk pas makan"
-    ],
-    [
-     "12 bulan",
-     "biasanya mulai lebih lancar"
-    ],
-    [
-     "Sebelum 2 tahun",
-     "udah minum dari gelas biasa"
-    ]
+   "title": "Belajar minum pakai gelas:",
+   "start": 0,
+   "end": 24,
+   "ticks": [
+    0,
+    6,
+    12,
+    18,
+    24
+   ],
+   "band": [
+    6,
+    12,
+    "Masa latihan"
+   ],
+   "mascot": "hore",
+   "marks": [
+    {
+     "at": 6,
+     "label": "6 bln",
+     "sub": "mulai, beberapa teguk"
+    },
+    {
+     "at": 12,
+     "label": "12 bln",
+     "sub": "biasanya lebih lancar"
+    },
+    {
+     "at": 24,
+     "label": "2 thn",
+     "sub": "gelas biasa"
+    }
    ],
    "note": "Sumber: AAP HealthyChildren, CDC."
   },
   {
-   "type": "cheatsheet",
+   "type": "cheat",
    "kicker": "GELAS APA",
    "title": "Pilihnya begini:",
    "rows": [
-    [
-     "Gelas terbuka",
-     "paling bagus buat latihan"
-    ],
-    [
-     "Gelas sedotan",
-     "oke juga"
-    ],
-    [
-     "Gelas latihan",
-     "pilih yang tanpa katup"
-    ],
-    [
-     "Ada katup anti-tumpah",
-     "dia nyedot, nggak belajar minum"
-    ]
+    {
+     "text": "Gelas terbuka",
+     "small": "paling bagus buat latihan",
+     "art": "gelas-terbuka"
+    },
+    {
+     "text": "Gelas sedotan",
+     "small": "oke juga",
+     "art": "gelas-sedotan"
+    },
+    {
+     "text": "Ada katup anti-tumpah",
+     "small": "dia nyedot, nggak belajar minum",
+     "art": "gelas-katup"
+    }
    ],
-   "note": "Gelas plastik kecil di rumah juga udah cukup."
+   "note": "Gelas plastik kecil di rumah juga cukup."
   },
   {
-   "type": "cheatsheet",
+   "type": "cheat",
    "kicker": "ISINYA",
    "title": "Di bawah 1 tahun:",
    "rows": [
-    [
-     "ASI",
-     "boleh di gelas"
-    ],
-    [
-     "Air putih",
-     "sedikit, pas MPASI"
-    ],
-    [
-     "Jus",
-     "belum perlu"
-    ]
+    {
+     "text": "ASI",
+     "small": "boleh di gelas",
+     "art": "gelas-asi"
+    },
+    {
+     "text": "Air putih",
+     "small": "sedikit, pas MPASI",
+     "art": "gelas-air-sedikit"
+    },
+    {
+     "text": "Jus",
+     "small": "belum perlu",
+     "art": "gelas-jus"
+    }
    ],
    "note": "Biarin dia pegang sendiri, kamu bantu dari bawah."
   },

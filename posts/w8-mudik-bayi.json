@@ -18,72 +18,89 @@
    "sub": "Plus 1 hal yang jangan: dipangku."
   },
   {
-   "type": "cheatsheet",
+   "type": "cheat",
    "kicker": "DI MOBIL",
    "title": "Yang paling aman:",
    "rows": [
-    [
-     "Car seat",
-     "menghadap ke belakang"
-    ],
-    [
-     "Di kursi",
-     "belakang, bukan depan"
-    ],
-    [
-     "Dipangku",
-     "jangan, walau pelan-pelan"
-    ],
-    [
-     "Menghadap belakang",
-     "selama mungkin, bisa lewat 2 tahun"
-    ]
+    {
+     "text": "Car seat hadap belakang",
+     "small": "di kursi belakang",
+     "art": "carseat-belakang"
+    },
+    {
+     "text": "Jangan dipangku",
+     "small": "walau pelan-pelan",
+     "art": "jangan-pangku"
+    },
+    {
+     "text": "Hadap belakang lama",
+     "small": "banyak yang muat lewat 2 tahun",
+     "art": "carseat-belakang"
+    }
    ],
    "note": "Sumber: AAP HealthyChildren."
   },
   {
-   "type": "cheatsheet",
+   "type": "timeline",
    "kicker": "BERAPA JAM",
-   "title": "Tiap berhenti:",
-   "rows": [
-    [
-     "Sekitar 2 jam",
-     "patokan yang banyak dipakai"
-    ],
-    [
-     "Keluarin",
-     "dari car seat, gendong tegak"
-    ],
-    [
-     "Susui",
-     "ganti popok, peregangan"
-    ],
-    [
-     "Kepala jatuh ke depan",
-     "langsung berhenti, betulin"
-    ]
+   "title": "Berhenti kira-kira tiap 2 jam:",
+   "start": 0,
+   "end": 8,
+   "ticks": [
+    0,
+    2,
+    4,
+    6,
+    8
    ],
-   "note": "Nggak ada angka resmi, tapi bayi butuh istirahat rutin (Lullaby Trust)."
+   "unit": "jam di jalan",
+   "mascot": "santai",
+   "band": [
+    1.6,
+    2.4,
+    "Stop pertama"
+   ],
+   "marks": [
+    {
+     "at": 2,
+     "label": "Stop",
+     "sub": "keluarin dari car seat"
+    },
+    {
+     "at": 4,
+     "label": "Stop",
+     "sub": "susui, ganti popok"
+    },
+    {
+     "at": 6,
+     "label": "Stop",
+     "sub": "gendong tegak, peregangan"
+    }
+   ],
+   "note": "Bukan angka resmi, tapi bayi butuh istirahat rutin (Lullaby Trust)."
   },
   {
-   "type": "cheatsheet",
+   "type": "cheat",
    "kicker": "SAMPAI TUJUAN",
    "title": "Jangan lupa:",
    "rows": [
-    [
-     "Tidur di car seat",
-     "pindahin ke kasur datar"
-    ],
-    [
-     "Orang dewasa",
-     "duduk di belakang kalau bisa"
-    ],
-    [
-     "Bayi baru lahir",
-     "perjalanan sependek mungkin"
-    ]
+    {
+     "text": "Pindahin ke kasur",
+     "small": "car seat bukan tempat tidur",
+     "art": "carseat-kasur"
+    },
+    {
+     "text": "Dewasa di belakang",
+     "small": "kalau bisa, buat ngecek",
+     "art": "dewasa-belakang"
+    },
+    {
+     "text": "Bayi baru lahir",
+     "small": "perjalanan sependek mungkin",
+     "art": "perjalanan-pendek"
+    }
    ],
-   "note": "Car seat buat di jalan, bukan tempat tidur."
+   "note": "Kepala jatuh ke depan? Langsung berhenti."
   },
   {
    "type": "cta",

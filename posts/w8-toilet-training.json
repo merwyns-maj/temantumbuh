@@ -18,70 +18,97 @@
    "sub": "Ini 5 tandanya, plus umur patokannya."
   },
   {
-   "type": "cheatsheet",
+   "type": "timeline",
    "kicker": "UMUR PATOKAN",
-   "title": "Kebanyakan anak:",
-   "rows": [
-    [
-     "18-24 bulan",
-     "mulai bisa nahan pipis dan pup"
-    ],
-    [
-     "Sampai 2,5 tahun",
-     "banyak yang baru siap, normal"
-    ],
-    [
-     "Malam hari",
-     "keringnya jauh lebih belakangan"
-    ]
+   "title": "Toilet training, kapan biasanya siap:",
+   "start": 0,
+   "end": 36,
+   "ticks": [
+    0,
+    12,
+    18,
+    24,
+    30,
+    36
    ],
-   "note": "Sumber: AAP HealthyChildren, AAFP 2019."
+   "band": [
+    18,
+    30,
+    "Masa paling umum"
+   ],
+   "mascot": "mikir",
+   "marks": [
+    {
+     "at": 18,
+     "label": "18 bln",
+     "sub": "mulai ada tanda bisa nahan"
+    },
+    {
+     "at": 24,
+     "label": "2 thn",
+     "sub": "banyak yang mulai"
+    },
+    {
+     "at": 30,
+     "label": "2,5 thn",
+     "sub": "banyak juga baru siap"
+    }
+   ],
+   "note": "Malam hari keringnya jauh lebih belakangan (AAP, AAFP)."
   },
   {
-   "type": "cheatsheet",
+   "type": "cheat",
    "kicker": "5 TANDA SIAP",
    "title": "Cek anakmu:",
    "rows": [
-    [
-     "1",
-     "kering 2 jam, atau bangun tidur kering"
-    ],
-    [
-     "2",
-     "kelihatan mau pup: ngeden, diam, jongkok"
-    ],
-    [
-     "3",
-     "bisa ikut perintah sederhana"
-    ],
-    [
-     "4",
-     "jalan ke WC, bantu buka celana"
-    ],
-    [
-     "5",
-     "nggak suka popoknya basah"
-    ]
+    {
+     "text": "Kering 2 jam",
+     "small": "atau bangun tidur masih kering",
+     "art": "kering-2jam"
+    },
+    {
+     "text": "Kelihatan mau pup",
+     "small": "ngeden, diam, jongkok",
+     "art": "mau-pup"
+    },
+    {
+     "text": "Ikut perintah simpel",
+     "small": "\"ambil bola, yuk\"",
+     "art": "ikut-perintah"
+    },
+    {
+     "text": "Jalan ke WC sendiri",
+     "small": "bantu buka celana",
+     "art": "jalan-wc"
+    },
+    {
+     "text": "Nggak suka basah",
+     "small": "minta ganti popok",
+     "art": "basah-nggak-suka"
+    }
    ],
    "note": "Ada 3-4 tanda? Bisa mulai pelan-pelan."
   },
   {
-   "type": "cheatsheet",
+   "type": "cheat",
    "kicker": "JANGAN",
    "title": "Yang bikin mundur:",
    "rows": [
-    [
-     "Mulai pas",
-     "pindah rumah atau adik baru lahir"
-    ],
-    [
-     "Dimarahi",
-     "waktu ngompol"
-    ],
-    [
-     "Dipaksa",
-     "duduk lama di pispot"
-    ]
+    {
+     "text": "Mulai pas pindahan",
+     "small": "atau pas adik baru lahir",
+     "art": "pindahan"
+    },
+    {
+     "text": "Dimarahi",
+     "small": "waktu ngompol",
+     "art": "jangan-marah"
+    },
+    {
+     "text": "Dipaksa duduk lama",
+     "small": "di pispot",
+     "art": "jangan-paksa"
+    }
    ],
    "note": "Dimarahi bisa bikin dia nahan pup, lalu sembelit."
   },
