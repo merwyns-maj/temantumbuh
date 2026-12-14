@@ -1,0 +1,64 @@
+{
+ "language_code": "ind",
+ "language_probability": 1.0,
+ "text": "Tunas mau imunisasi.",
+ "words": [
+  {
+   "text": "Tunas",
+   "start": 0.12,
+   "end": 1.22,
+   "type": "word",
+   "speaker_id": null,
+   "logprob": -0.01,
+   "characters": null,
+   "channel_index": null
+  },
+  {
+   "text": " ",
+   "start": 1.22,
+   "end": 1.78,
+   "type": "spacing",
+   "speaker_id": null,
+   "logprob": 0.0,
+   "characters": null,
+   "channel_index": null
+  },
+  {
+   "text": "mau",
+   "start": 1.78,
+   "end": 2.6,
+   "type": "word",
+   "speaker_id": null,
+   "logprob": 0.0,
+   "characters": null,
+   "channel_index": null
+  },
+  {
+   "text": " ",
+   "start": 2.6,
+   "end": 3.22,
+   "type": "spacing",
+   "speaker_id": null,
+   "logprob": -0.01,
+   "characters": null,
+   "channel_index": null
+  },
+  {
+   "text": "imunisasi.",
+   "start": 3.22,
+   "end": 4.28,
+   "type": "word",
+   "speaker_id": null,
+   "logprob": 0.0,
+   "characters": null,
+   "channel_index": null
+  }
+ ],
+ "channel_index": null,
+ "additional_formats": null,
+ "transcription_id": "tjFDqYymcdR4QQJIcQT7",
+ "entities": null,
+ "audio_duration_secs": 4.4,
+ "edited_transcript": null,
+ "speaker_names": null
+}
