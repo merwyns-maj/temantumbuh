@@ -1,0 +1,73 @@
+{
+ "film": "intro3",
+ "note": "Intro v5: slow and gentle, built on Merwyn's 15 s theme jingle (130 BPM, made in the ElevenLabs app).",
+ "voices_from": "tunas-e01",
+ "lines": [],
+ "cast": {},
+ "music": {
+  "style": "",
+  "cues": {}
+ },
+ "sfx": {
+  "defs": {
+   "lamp": {
+    "prompt": "a soft click of a desk lamp switch, quiet room",
+    "seconds": 0.6
+   },
+   "flip": {
+    "prompt": "a single book page turning slowly, soft crisp paper, close",
+    "seconds": 1.2
+   },
+   "pop": {
+    "prompt": "a very soft paper pop-up sound, a gentle paper flick",
+    "seconds": 0.6
+   },
+   "close": {
+    "prompt": "a hardcover book closing gently on a wooden desk, soft",
+    "seconds": 0.9
+   }
+  },
+  "from_events": {},
+  "extra": []
+ },
+ "jingle": {
+  "takes": [],
+  "calls": [
+   {
+    "name": "judul",
+    "text": "Tunas... Mau Imunisasi.",
+    "who": [
+     "narator"
+    ],
+    "tag": "softly and gently, like reading a bedtime story",
+    "seed": 5
+   }
+  ],
+  "transcribe": [
+   "theme",
+   "call-judul-narator"
+  ],
+  "stems": [
+   "theme"
+  ],
+  "convert": [
+   {
+    "src": "theme-vocals",
+    "name": "theme-kakceria",
+    "voice_id": "d15jrIAARvF899pDoC6T",
+    "search": "Kak Ceria"
+   },
+   {
+    "src": "theme-vocals",
+    "name": "theme-lunetta",
+    "voice_id": "uQyqjJGSy9EJK7ZcWe4B",
+    "search": "Lunetta"
+   }
+  ],
+  "transcribe_after": [
+   "theme-vocals",
+   "theme-kakceria",
+   "theme-lunetta"
+  ]
+ }
+}

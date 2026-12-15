@@ -221,6 +221,28 @@ for name in J.get('stems', []):
                     open(out, 'wb').write(z.read(n)); print('stem:', out)
         except zipfile.BadZipFile: os.replace(zp, f'{OUT}/jingle/{name}-stems.mp3')
 
+# convert: re-sing a vocal stem in another voice (Voice Changer keeps the melody and timing, changes who sings)
+for c in J.get('convert', []):
+    src = f"{OUT}/jingle/{c['src']}.mp3"
+    if not os.path.exists(src): warn(f"convert {c['name']}: no {c['src']}.mp3 yet"); continue
+    vid = c['voice_id']
+    try: el.voices.get(vid)
+    except Exception:
+        try:   # a Voice Library voice: add it to this account first
+            sv = [v for v in el.voices.get_shared(search=c.get('search'), page_size=30).voices if v.voice_id == vid]
+            if sv: vid = el.voices.share(public_user_id=sv[0].public_owner_id, voice_id=vid, new_name=c.get('search') or c['name']).voice_id
+            else: warn(f"convert {c['name']}: voice {vid} not found in the Voice Library")
+        except Exception as e: warn(f"convert {c['name']}: could not add voice: {str(e)[:200]}")
+    spec = {'sts': c['name'], 'voice': c['voice_id'], 'src': h(open(src, 'rb').read().hex())}
+    make(f"{OUT}/jingle/{c['name']}.mp3", spec, lambda vid=vid, src=src: el.speech_to_speech.convert(voice_id=vid, audio=open(src, 'rb'), model_id='eleven_multilingual_sts_v2', output_format='mp3_44100_192', remove_background_noise=False))
+for name in J.get('transcribe_after', []):
+    src = f'{OUT}/jingle/{name}.mp3'
+    if not os.path.exists(src): continue
+    def stt(src=src):
+        r = el.speech_to_text.convert(model_id='scribe_v1', file=open(src, 'rb'), language_code='id', timestamps_granularity='word', tag_audio_events=False)
+        return [json.dumps(r.model_dump() if hasattr(r, 'model_dump') else r, ensure_ascii=False, default=str, indent=1).encode()]
+    make(f'{OUT}/jingle/{name}.transcript.json', {'stt': name, 'src': h(open(src, 'rb').read().hex())}, stt)
+
 save()
 print(f'\nmade {len(made)}, unchanged {kept}, missing {len(failed)}')
 with open(os.environ.get('GITHUB_STEP_SUMMARY', os.devnull), 'a') as f:
