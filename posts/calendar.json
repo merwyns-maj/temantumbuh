@@ -1407,17 +1407,19 @@
    "date": "2026-12-19",
    "slot": "12:00",
    "slug": "v3-mudik",
-   "status": "dijadwalkan",
+   "status": "gagal",
    "design": "v3",
-   "tebar_post": "1ea1498b"
+   "tebar_post": "1ea1498b",
+   "note": "TikTok 40002 on 19 Dec 12:00; retry set for 20 Dec 12:00 (empty slot)"
   },
   {
    "date": "2026-12-19",
    "slot": "19:00",
    "slug": "v01-lihat-jelas",
-   "status": "dijadwalkan",
+   "status": "terbit",
    "design": "v3",
-   "tebar_post": "21f246e7"
+   "tebar_post": "21f246e7",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7720984186013732102"
   },
   {
    "date": "2026-12-21",
