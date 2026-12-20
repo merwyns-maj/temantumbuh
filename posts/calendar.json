@@ -1410,7 +1410,7 @@
    "status": "gagal",
    "design": "v3",
    "tebar_post": "1ea1498b",
-   "note": "TikTok 40002 on 19 Dec 12:00; retry set for 20 Dec 12:00 (empty slot)"
+   "note": "TikTok 40002 twice (19 Dec 12:00 and 20 Dec 12:00, same Tebar post). Needs re-upload as a new post; likely a media/param issue."
   },
   {
    "date": "2026-12-19",
