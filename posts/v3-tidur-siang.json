@@ -13,13 +13,13 @@
       "type": "cover_v3",
       "ground": "malam",
       "chip": "TIDUR SIANG · 4-36 BULAN",
-      "big": "18",
-      "big_unit": "bulan",
+      "big": "1",
+      "big_unit": "kali",
       "lines": [
         "Tidur siang",
         "berapa kali?"
       ],
-      "sub": "kebanyakan tinggal 1 kali. Urutannya →",
+      "sub": "mulai 18 bulan, kebanyakan →",
       "sub_top": 680,
       "qfirst": true,
       "accent": 1,
@@ -77,6 +77,7 @@
         ]
       },
       "right": {
+        "kind": "tips",
         "label": "Yang bantu",
         "items": [
           "Jam tidur siang yang sama tiap hari",

@@ -68,13 +68,12 @@
     },
     {
       "type": "split",
-      "title": "Umur berapa pun, lihat juga kondisinya",
+      "title": "Selain suhu, lihat juga kondisinya",
       "left": {
-        "label": "Bisa dipantau",
+        "label": "Bisa dipantau (di atas 3 bulan)",
         "items": [
           "Masih mau minum dan nyusu",
-          "Masih mau main di sela demam",
-          "Ukur pakai termometer, raba dahi nggak akurat"
+          "Masih mau main di sela demam"
         ]
       },
       "right": {
@@ -86,7 +85,7 @@
           "Tetap kelihatan sakit walau demamnya turun"
         ]
       },
-      "note": "Demam itu tanda badannya lagi lawan infeksi."
+      "note": "Ukur pakai termometer, raba dahi nggak akurat."
     },
     {
       "type": "close_v3",

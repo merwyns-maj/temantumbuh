@@ -52,10 +52,10 @@ POSTS['v3-demam-umur'] = dict(
                    {'from': 3, 'to': 24, 'label': '3 bulan sampai 2 tahun', 'sub': 'lewat 24 jam: telepon dokter', 'tone': 'sun'},
                    {'from': 24, 'to': 36, 'label': '2 tahun ke atas', 'sub': 'lewat 3 hari: periksa', 'tone': 'sage'}],
          'source': 'Sumber: AAP HealthyChildren, IDAI'},
-        {'type': 'split', 'title': 'Umur berapa pun, lihat juga kondisinya',
-         'left': {'label': 'Bisa dipantau', 'items': ['Masih mau minum dan nyusu', 'Masih mau main di sela demam', 'Ukur pakai termometer, raba dahi nggak akurat']},
+        {'type': 'split', 'title': 'Selain suhu, lihat juga kondisinya',
+         'left': {'label': 'Bisa dipantau (di atas 3 bulan)', 'items': ['Masih mau minum dan nyusu', 'Masih mau main di sela demam']},
          'right': {'label': 'Langsung ke dokter', 'items': ['Lemas banget atau susah dibangunin', 'Kejang', 'Suhu berulang kali di atas 40°C', 'Tetap kelihatan sakit walau demamnya turun']},
-         'note': 'Demam itu tanda badannya lagi lawan infeksi.'},
+         'note': 'Ukur pakai termometer, raba dahi nggak akurat.'},
         close('BESOK MALAM', 'Bayi boleh naik pesawat umur berapa?', 'SIMPAN BUAT JAGA-JAGA',
               'Sumber: AAP HealthyChildren, Fever and Your Baby dan Fever: When to Call the Pediatrician. IDAI via ANTARA (12 Okt 2026).'),
     ],
@@ -68,7 +68,7 @@ POSTS['v3-demam-umur'] = dict(
 src = 'Sumber: AAP HealthyChildren (Flying with Baby, tips liburan), Mayo Clinic, aturan maskapai'
 POSTS['v3-pesawat'] = dict(
     series=None, job='save', slot='2026-12-24T19:00:00+07:00',
-    tiktok_title='Bayi boleh naik pesawat umur berapa? Paling cepat 7 hari, idealnya 2-3 bulan',
+    tiktok_title='Bayi naik pesawat umur berapa? Idealnya 2-3 bulan, paling cepat 7 hari',
     first_comment='Anakmu pertama kali naik pesawat umur berapa? 👇',
     caption=('Libur akhir tahun mau terbang bawa bayi? Umumnya bayi sehat boleh naik pesawat mulai umur 7 hari (AAP). '
              'Garuda dan Citilink juga nggak nyaranin bayi di bawah 7 hari.\n\n'
@@ -77,11 +77,11 @@ POSTS['v3-pesawat'] = dict(
              'Biar telinganya nggak sakit, susui atau kasih minum pas pesawat naik dan mau turun (Mayo Clinic). Aturan tiap maskapai beda, cek lagi sebelum beli tiket.\n\n'
              'Anakmu pertama kali naik pesawat umur berapa?\n\n' + src + '\n\n#bayinaikpesawat #liburanbawabayi #nataru ' + TAGS),
     slides=[
-        cover('NAIK PESAWAT · 0-6 BULAN', ['Naik pesawat,', 'bayi umur berapa?'], '7', 'hari', 'Itu paling cepat. Idealnya nanti dulu →'),
+        cover('NAIK PESAWAT · 0-6 BULAN', ['Naik pesawat,', 'bayi umur berapa?'], '2-3', 'bulan', 'Idealnya. Paling cepat 7 hari →'),
         {'type': 'ruler', 'title': 'Boleh dari 7 hari, idealnya 2-3 bulan.', 'accent': 'idealnya 2-3 bulan.', 'from': 0, 'to': 6, 'unit': 'bulan',
          'ticks': [0, 2, 3, 6],
          'bands': [{'from': 0, 'to': 0.25, 'label': 'Di bawah 7 hari', 'sub': 'nggak disarankan', 'tone': 'terra'},
-                   {'from': 0.25, 'to': 2, 'label': '7 hari sampai 2 bulan', 'sub': 'boleh, rawan ketularan', 'tone': 'sun'},
+                   {'from': 0.25, 'to': 2, 'label': '7 hari sampai 2 bulan', 'sub': 'bisa, tanya dokter dulu', 'tone': 'sun'},
                    {'from': 2, 'to': 6, 'label': '2-3 bulan ke atas', 'sub': 'saran AAP', 'tone': 'sage'}],
          'source': 'Sumber: AAP HealthyChildren, Garuda dan Citilink'},
         {'type': 'split', 'title': 'Biar terbangnya lebih tenang',
@@ -112,9 +112,9 @@ POSTS['v3-dadah'] = dict(
         cover('SOSIAL · 6-15 BULAN', ['Kapan bisa dadah', 'dan tepuk tangan?'], '12', 'bulan', 'Kebanyakan udah bisa di sini →'),
         {'type': 'ruler', 'title': 'Belajar dulu, bisanya pelan-pelan.', 'accent': 'pelan-pelan.', 'from': 6, 'to': 18, 'unit': 'bulan',
          'ticks': [6, 9, 12, 15, 18],
-         'bands': [{'from': 6, 'to': 12, 'label': 'Lagi belajar niru', 'sub': 'kamu contohin, dia coba', 'tone': 'sky'}],
-         'pins': [{'at': 12, 'label': 'Dadah, main tepuk tangan', 'sub': 'kebanyakan anak udah bisa'},
-                  {'at': 15, 'label': 'Tepuk tangan sendiri', 'sub': 'pas lagi senang'}],
+         'bands': [{'from': 6, 'to': 12, 'label': 'Lagi belajar niru', 'sub': 'kamu contohin, dia coba', 'tone': 'sky'},
+                   {'from': 12, 'to': 15, 'label': 'Dadah, main tepuk tangan', 'sub': 'kebanyakan di 12 bulan', 'tone': 'sage'},
+                   {'from': 15, 'to': 18, 'label': 'Tepuk tangan sendiri', 'sub': 'pas senang, 15 bulan', 'tone': 'sun'}],
          'source': 'Sumber: CDC Milestones, MSD Manual'},
         {'type': 'split', 'title': 'Cara ngajarin, dan kapan cerita ke dokter',
          'left': {'label': 'Ajarin', 'items': ['Dadah tiap kamu pergi, sambil bilang dadah', 'Nyanyi sambil tepuk tangan bareng', 'Puji tiap dia coba, walau belum pas']},
@@ -140,7 +140,7 @@ POSTS['v3-tidur-siang'] = dict(
              'Yang bantu: jadwal tidur siang yang sama tiap hari, jangan terlalu dekat jam tidur malam. Kalau dia berhenti tidur siang, majuin jam tidur malamnya.\n\n'
              'Anakmu sekarang tidur siang berapa kali?\n\n' + src + '\n\n#tidursiang #jadwaltidurbayi #tidurbayi ' + TAGS + ' #PatokanUmur'),
     slides=[
-        cover('TIDUR SIANG · 4-36 BULAN', ['Tidur siang', 'berapa kali?'], '18', 'bulan', 'kebanyakan tinggal 1 kali. Urutannya →', '#PatokanUmur 04'),
+        cover('TIDUR SIANG · 4-36 BULAN', ['Tidur siang', 'berapa kali?'], '1', 'kali', 'mulai 18 bulan, kebanyakan →', '#PatokanUmur 04'),
         {'type': 'ruler', 'title': 'Makin besar, makin jarang.', 'accent': 'makin jarang.', 'from': 4, 'to': 36, 'unit': 'bulan',
          'ticks': [4, 12, 18, 36],
          'bands': [{'from': 4, 'to': 12, 'label': '2-3 kali sehari', 'sub': 'umur 4-12 bulan', 'tone': 'sky'},
@@ -149,7 +149,7 @@ POSTS['v3-tidur-siang'] = dict(
          'source': 'Sumber: KidsHealth, ParentData'},
         {'type': 'split', 'title': 'Biar pindahnya mulus',
          'left': {'label': 'Normal', 'items': ['Jumlahnya beda-beda tiap anak', 'Pindah ke 1 kali bisa kapan aja di 12-18 bulan']},
-         'right': {'label': 'Yang bantu', 'items': ['Jam tidur siang yang sama tiap hari', 'Jangan terlalu dekat jam tidur malam', 'Berhenti tidur siang? Majuin jam tidur malam']},
+         'right': {'kind': 'tips', 'label': 'Yang bantu', 'items': ['Jam tidur siang yang sama tiap hari', 'Jangan terlalu dekat jam tidur malam', 'Berhenti tidur siang? Majuin jam tidur malam']},
          'note': 'Total jam tidur per umur? Itu #PatokanUmur 05.'},
         close('BESOK MALAM', 'Grafik berat badan di buku KIA, cara bacanya?', 'SIMPAN BUAT ATUR JADWAL',
               'Sumber: KidsHealth (Nemours), Naps. ParentData (Emily Oster), data jumlah tidur siang dari sekitar 15 ribu anak.'),
@@ -202,15 +202,15 @@ POSTS['v3-kembang-api'] = dict(
     slides=[
         cover('TAHUN BARU · 0-3 TAHUN', ['Kembang api,', 'aman buat bayi?'], '120', 'dB', 'batas anak. Kembang api lewat →'),
         {'type': 'bars', 'title': 'Seberapa keras, dalam desibel:', 'min': 0, 'max': 180,
-         'bars': [{'age': 'ngobrol', 'label': '60', 'value': 60, 'tone': 'sky'},
-                  {'age': 'batas anak', 'label': '120', 'value': 120, 'tone': 'sage'},
-                  {'age': 'batas dewasa', 'label': '140', 'value': 140, 'tone': 'sun'},
+         'bars': [{'age': 'ngobrol', 'label': '60', 'value': 60, 'tone': 'sage'},
+                  {'age': 'batas anak', 'label': '120', 'value': 120, 'tone': 'sky'},
+                  {'age': 'batas dewasa', 'label': '140', 'value': 140, 'tone': 'sky'},
                   {'age': 'kembang api', 'label': '120-170', 'value': 170, 'tone': 'terra'}],
          'note': 'Batas anak dan dewasa itu untuk suara hentakan.',
          'source': 'Sumber: WHO via Boys Town, Purdue University'},
         {'type': 'split', 'title': 'Biar tetap seru, telinganya aman',
          'left': {'label': 'Yang bantu', 'items': ['Nonton dari jauh: 50-60 meter dari kembang api besar', 'Pakai earmuff bayi', 'Atau dari dalam rumah, jendela ditutup']},
-         'right': {'label': 'Tanda kekerasan', 'items': ['Nangis atau tutup telinga: ajak menjauh', 'Habis itu kayak kurang dengar: cek ke dokter']},
+         'right': {'label': 'Tanda terlalu keras', 'items': ['Nangis atau tutup telinga: ajak menjauh', 'Habis itu kayak kurang dengar: cek ke dokter']},
          'note': 'Makin jauh, makin pelan suaranya.'},
         close('BESOK SIANG', 'Tes tumit bayi baru lahir, buat apa?', 'KIRIM KE GRUP KELUARGA',
               'Sumber: WHO (batas puncak 120 dB anak, 140 dB dewasa) via Boys Town National Research Hospital. Purdue University (kembang api 120-170 dB). CHLA.'),
@@ -219,36 +219,35 @@ POSTS['v3-kembang-api'] = dict(
              'Purdue University: fireworks 120 to 170 dB, conversation about 60 dB; crying or covering ears can be a sign the noise is painful; distance is your friend.',
              'CHLA: decreased hearing after loud noise is a sign of noise-induced hearing loss.'])
 
-# 7. SHK tes tumit, Thu 31 Dec 12:00
+# 7. SHK tes tumit, Thu 31 Dec 12:00 (rewritten after thumbstop-judge 14/25)
 src = 'Sumber: Kemenkes (SHK), Permenkes 78/2014, ANTARA'
 POSTS['v3-tes-tumit'] = dict(
     series=None, job='send', slot='2026-12-31T12:00:00+07:00',
-    tiktok_title='Tes tumit bayi baru lahir (SHK) buat apa? Diambil di umur 48-72 jam',
+    tiktok_title='Tes tumit bayi baru lahir (SHK): ngecek hormon tiroid, diambil di umur 48-72 jam',
     first_comment='Bayimu udah dites SHK belum? 👇',
-    caption=('Tes tumit itu namanya SHK, skrining hipotiroid kongenital. Gunanya ngecek kekurangan hormon tiroid bawaan.\n\n'
-             'Kebanyakan bayi yang kena nggak ada gejala di awal, makanya semua bayi yang lahir di Indonesia wajib dites (Kemenkes, 2022). '
+    caption=('Tes tumit itu namanya SHK, skrining hipotiroid kongenital. Gunanya ngecek kekurangan hormon tiroid bawaan, '
+             'yang sering nggak ada gejala di awal. Makanya semua bayi yang lahir di Indonesia wajib dites (Kemenkes, 2022).\n\n'
              'Diambil 2-3 tetes darah dari tumit di umur 48-72 jam, paling lambat 2 minggu. Kalau ketemu, diobati sebelum umur 1 bulan biar tumbuh kembangnya baik.\n\n'
-             'Hasilnya diperiksa di lab rujukan. Kalau ada yang perlu dicek ulang, faskes akan menghubungi kamu. Nggak dikabari biasanya artinya negatif.\n\n'
+             'Sampelnya diperiksa di lab rujukan, dan bayi yang hasilnya perlu dicek ulang dipanggil duluan. Belum tahu hasilnya? Tanya ke faskes pas kontrol.\n\n'
              'Bayimu udah dites SHK belum? Kirim juga ke teman yang lagi hamil.\n\n' + src + '\n\n#skrininghipotiroid #SHK #bayibarulahir #newborn ' + TAGS),
     slides=[
-        cover('BAYI BARU LAHIR · 0-2 MINGGU', ['Tes tumit bayi,', 'buat apa?'], '48-72', 'jam', 'umur bayi waktu diambil. Gunanya →'),
-        {'type': 'ruler', 'title': 'Dari tumit sampai hasil.', 'accent': 'sampai hasil.', 'from': 0, 'to': 30, 'unit': 'hari',
-         'ticks': [0, 14, 30],
-         'bands': [{'from': 2, 'to': 14, 'label': 'Diambil dari tumit', 'sub': 'umur 2-3 hari, maks 2 minggu', 'tone': 'sky'}],
-         'pins': [{'at': 14, 'label': 'Positif? Dipanggil', 'sub': 'buat cek ulang'},
-                  {'at': 30, 'label': 'Nggak dikabari', 'sub': 'biasanya artinya negatif'}],
-         'source': 'Sumber: Kemenkes, ANTARA'},
-        {'type': 'split', 'title': 'Kenapa semua bayi dites',
-         'left': {'label': 'Gunanya', 'items': ['Ngecek kekurangan hormon tiroid bawaan', 'Kebanyakan nggak ada gejala di awal', 'Ketemu cepat, diobati sebelum 1 bulan']},
-         'right': {'label': 'Yang kamu lakuin', 'items': ['Pastiin bayimu udah dites', 'Dipanggil tes ulang? Datang secepatnya']},
+        cover('BAYI BARU LAHIR · 0-2 MINGGU', ['Tes tumit bayi,', 'udah dites belum?'], '48-72', 'jam', 'umur ambilnya. Ngecek apa →'),
+        {'type': 'split', 'title': 'Ngecek hormon tiroid bawaan',
+         'left': {'label': 'Gunanya', 'items': ['Ngecek kekurangan hormon tiroid bawaan', 'Sering nggak ada gejala di awal', 'Ketemu cepat, diobati sebelum 1 bulan']},
+         'right': {'kind': 'tips', 'label': 'Yang kamu lakuin', 'items': ['Pastiin bayimu udah dites', 'Dipanggil tes ulang? Datang secepatnya', 'Belum tahu hasilnya? Tanya pas kontrol']},
          'note': 'Wajib buat semua bayi lahir di Indonesia sejak 2022.'},
-        close('NANTI MALAM', 'Jalan jinjit, normal sampai umur berapa?', 'KIRIM KE YANG LAGI HAMIL',
-              'Sumber: Kemenkes, relaunching SHK (31 Agu 2022) dan 1,2 juta bayi sudah SHK (21 Jan 2024). Permenkes 78/2014. ANTARA (dr Faisal, RSUP Hasan Sadikin, 18 Sep 2023).'),
+        {'type': 'ruler', 'title': 'Dari lahir sampai diobati.', 'accent': 'sampai diobati.', 'from': 0, 'to': 30, 'unit': 'hari',
+         'ticks': [0, 14, 30],
+         'bands': [{'from': 2, 'to': 14, 'label': 'Diambil dari tumit', 'sub': 'umur 2-3 hari, maks 2 minggu', 'tone': 'sky'},
+                   {'from': 14, 'to': 30, 'label': 'Kalau ketemu', 'sub': 'diobati sebelum 1 bulan', 'tone': 'sage'}],
+         'source': 'Sumber: Kemenkes'},
+        close('NANTI MALAM', 'Jalan jinjit, kapan perlu dicek?', 'KIRIM KE YANG LAGI HAMIL',
+              'Sumber: Kemenkes, relaunching SHK (31 Agu 2022), 1,2 juta bayi sudah SHK (21 Jan 2024), hipotiroid kongenital (8 Okt 2022). Permenkes 78/2014. ANTARA (18 Sep 2023).'),
     ],
     sources=['Kemenkes 31 Aug 2022: all babies born in Indonesia must have SHK; sample from heel at 48 to 72 hours, maximum 2 weeks; most cases have no symptoms.',
              'Kemenkes 21 Jan 2024: 2 to 3 drops of heel blood at 48 to 72 hours.',
              'Kemenkes 8 Oct 2022: if found, treat in the golden period, under 1 month.',
-             'ANTARA 18 Sep 2023, dr Faisal: lab has 7 days to test; positive babies prioritised and recalled for confirmation; not being contacted means negative; negative results told within about a month.'])
+             'ANTARA 18 Sep 2023, dr Faisal: lab has 7 days to test; positive babies prioritised and recalled for confirmation.'])
 
 # 8. Jalan jinjit, Thu 31 Dec 19:00
 src = 'Sumber: Mayo Clinic, AAOS OrthoInfo, Cleveland Clinic'
@@ -263,14 +262,13 @@ POSTS['v3-jinjit'] = dict(
     slides=[
         cover('JALAN · 1-3 TAHUN', ['Jalan jinjit,', 'kapan perlu dicek?'], '2', 'tahun', 'di bawah itu umumnya wajar →'),
         {'type': 'ruler', 'title': 'Baru belajar jalan, sering jinjit.', 'accent': 'sering jinjit.', 'from': 1, 'to': 6, 'unit': 'tahun',
-         'ticks': [1, 2, 3, 5.5],
+         'ticks': [1, 2, 3, 4, 5, 6],
          'bands': [{'from': 1, 'to': 2, 'label': 'Baru belajar jalan', 'sub': 'jinjit umumnya wajar', 'tone': 'sage'},
                    {'from': 2, 'to': 6, 'label': 'Masih jinjit terus', 'sub': 'obrolin sama dokter', 'tone': 'sun'}],
-         'pins': [{'at': 5.5, 'label': '2 dari 100', 'sub': 'masih jinjit di 5,5 tahun'}],
          'source': 'Sumber: AAOS, Mayo Clinic, Cleveland Clinic'},
         {'type': 'split', 'title': 'Wajar, atau perlu dicek?',
          'left': {'label': 'Biasanya wajar', 'items': ['Baru mulai jalan', 'Bisa napak kalau diminta', 'Perkembangan lain sesuai umur']},
-         'right': {'label': 'Ke dokter', 'items': ['Masih jinjit terus setelah 2 tahun', 'Betis atau tumit kaku, susah napak', 'Sering jatuh']},
+         'right': {'label': 'Ke dokter', 'items': ['Masih jinjit terus setelah 2 tahun', 'Betis atau tumit kaku, susah napak', 'Sering jatuh, lebih dari anak seumurnya']},
          'note': 'Kebanyakan karena kebiasaan.'},
         close('BESOK MALAM', '#PatokanUmur 05: anak tidur berapa jam sehari?', 'SIMPAN BUAT CEK NANTI',
               'Sumber: Mayo Clinic, Toe walking in children. AAOS OrthoInfo, Toe Walking. Cleveland Clinic, Toe Walking.'),
@@ -290,7 +288,7 @@ POSTS['v3-jam-tidur'] = dict(
              'Angkanya rentang, tiap anak beda. Yang bantu: jam tidur yang sama tiap hari, dan rutinitas tenang sebelum tidur kayak lampu redup dan cerita.\n\n'
              'Anakmu sehari tidur berapa jam?\n\n' + src + '\n\n#jamtidurbayi #tidurbayi #rutinitastidur ' + TAGS + ' #PatokanUmur'),
     slides=[
-        cover('TIDUR · 0-5 TAHUN', ['Tidur sehari,', 'berapa jam?'], '11-14', 'jam', 'buat 1-2 tahun. Umur lain di sini →', '#PatokanUmur 05'),
+        cover('TIDUR · 0-5 TAHUN', ['Tidur sehari,', 'berapa jam?'], '12-16', 'jam', 'buat 4-12 bulan. Umur lain di sini →', '#PatokanUmur 05'),
         {'type': 'bars', 'title': 'Total tidur per 24 jam, termasuk siang:', 'min': 0, 'max': 18,
          'bars': [{'age': '0-3 bln', 'label': '14-17', 'value': 15.5, 'tone': 'sky'},
                   {'age': '4-12 bln', 'label': '12-16', 'value': 14, 'tone': 'sage'},
@@ -300,9 +298,9 @@ POSTS['v3-jam-tidur'] = dict(
          'source': 'Sumber: AASM (didukung AAP), KidsHealth'},
         {'type': 'split', 'title': 'Resolusi tidur 2027',
          'left': {'label': 'Dihitung', 'items': ['Tidur malam plus tidur siang', 'Rentangnya lebar, tiap anak beda']},
-         'right': {'label': 'Yang bantu', 'items': ['Jam tidur yang sama tiap hari', 'Lampu redup dan cerita sebelum tidur', 'Tidur siang jangan dekat jam tidur malam']},
+         'right': {'kind': 'tips', 'label': 'Yang bantu', 'items': ['Jam tidur yang sama tiap hari', 'Lampu redup dan cerita sebelum tidur', 'Tidur siang jangan dekat jam tidur malam']},
          'note': 'Tidur siang per umur? Lihat #PatokanUmur 04.'},
-        close('MINGGU DEPAN', 'Merangkak sampai umur berapa? Lagi kami siapin.', 'SIMPAN BUAT RESOLUSI',
+        close('#PATOKANUMUR 06', 'Mau patokan umur apa berikutnya? Tulis di komentar.', 'SIMPAN BUAT RESOLUSI',
               'Sumber: American Academy of Sleep Medicine, consensus statement 2016 (didukung AAP). KidsHealth (Nemours), Naps.'),
     ],
     sources=['AASM consensus (J Clin Sleep Med 2016), endorsed by AAP: 4 to 12 months 12 to 16 h per 24 h including naps; 1 to 2 years 11 to 14 h; 3 to 5 years 10 to 13 h.',

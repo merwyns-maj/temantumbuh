@@ -62,28 +62,29 @@ def pesawat():
 
 
 def dadah():
-    b = baby_sitting(688, 830, 1.55, SAGE, SAGE_SH, mood='tawa', arms='up')
+    b = baby_sitting(688, 830, 1.55, SAGE, SAGE_SH, mood='tawa', arms='wave')
     waves = ''
-    for sx in (-1, 1):
-        for k in range(2):
-            x0 = 688 + sx * (225 + k * 38)
-            waves += line([(x0, 180 + k * 10), (x0 + sx * 18, 230 + k * 10), (x0, 280 + k * 10)], 1, 6, MUSTARD_SH)
+    for k in range(2):  # motion marks beside the waving hand only
+        x0 = 688 + 300 + k * 38
+        waves += line([(x0, 170 + k * 10), (x0 + 18, 220 + k * 10), (x0, 270 + k * 10)], 1, 6, MUSTARD_SH)
     return svg_doc(WD, H, b + waves)
 
 
 def tidur_siang():
-    out = ellipse(1170, 170, 85, 85, MUSTARD) + ''.join(
-        line([(1170 + 120 * math.cos(a), 170 + 120 * math.sin(a)), (1170 + 160 * math.cos(a), 170 + 160 * math.sin(a))], 1, 8, MUSTARD_SH)
+    """Seen from above: baby on its back, face up, on a flat mattress with a fitted sheet. Nothing else in the bed."""
+    out = ellipse(1200, 150, 80, 80, MUSTARD) + ''.join(
+        line([(1200 + 112 * math.cos(a), 150 + 112 * math.sin(a)), (1200 + 150 * math.cos(a), 150 + 150 * math.sin(a))], 1, 8, MUSTARD_SH)
         for a in [i * math.pi / 4 for i in range(8)])
-    out += rrect(150, 600, 1080, 130, 40, '#F3E7D6') + rrect(150, 560, 1080, 60, 26, WHITE)        # flat mattress, fitted sheet
-    # baby lying on its back, head left, eyes closed. Nothing else on the mattress.
-    out += tube([(560, 520), (760, 515), (930, 520)], 150, TERRA)
-    for dy in (-38, 38):
-        out += tube([(900, 520 + dy * 0.6), (1010, 520 + dy)], 48, TERRA) + ellipse(1035, 520 + dy, 26, 20, SKIN)
-    out += tube([(640, 470), (700, 430), (760, 455)], 38, TERRA) + hand(770, 458, 10, 1.3)
-    out += baby_head(440, 480, 105, 1.3, mood='tidur')
-    out += f'<text x="0" y="0" fill="none"> </text>'
-    zz = ''.join(line([(x, y), (x + 34, y), (x, y + 34), (x + 34, y + 34)], 1, 6, SAGE_SH) for x, y in [(560, 250), (630, 180)])
+    out += rrect(330, 70, 720, 790, 60, WHITE) + rrect(360, 100, 660, 730, 46, '#EEF3EF', 3)
+    cx = 690
+    for sx in (-1, 1):
+        out += tube([(cx + sx * 70, 600), (cx + sx * 95, 700), (cx + sx * 85, 770)], 66, TERRA)
+        out += ellipse(cx + sx * 85, 790, 30, 24, SKIN)
+        out += tube([(cx + sx * 90, 400), (cx + sx * 150, 470), (cx + sx * 160, 540)], 48, TERRA) + hand(cx + sx * 162, 560, 90, 1.3)
+    body = [(cx, 360), (cx + 110, 390), (cx + 125, 560), (cx, 640), (cx - 125, 560), (cx - 110, 390)]
+    out += blob(body, TERRA) + line([(cx, 400), (cx, 600)], 1, 3, TERRA_SH)
+    out += baby_head(cx, 265, 112, 1.3, mood='tidur')
+    zz = ''.join(line([(x, y), (x + 34, y), (x, y + 34), (x + 34, y + 34)], 1, 6, SAGE_SH) for x, y in [(880, 170), (950, 110)])
     return svg_doc(WD, H, out + zz)
 
 
@@ -103,7 +104,7 @@ def grafik():
         d = 'M' + ' L'.join(f'{x:.0f},{y:.0f}' for x, y in a) + ' L' + ' L'.join(f'{x:.0f},{y:.0f}' for x, y in reversed(b)) + ' Z'
         out += f'<path d="{d}" fill="{col}" opacity="0.55"/>'
     out += '</g>' + line([(x0, yb), (x1, yb)], 1, 5) + line([(x0, yb), (x0, yt)], 1, 5)
-    dots = [(0.05, 2.4), (0.15, 2.6), (0.27, 2.5), (0.4, 2.7), (0.55, 2.6), (0.7, 2.8), (0.85, 2.7)]
+    dots = [(t, 2.5) for t in (0.05, 0.17, 0.3, 0.44, 0.58, 0.72, 0.86)]
     pts = []
     for t, k in dots:
         g = 1 - math.exp(-3.2 * t)
@@ -145,8 +146,10 @@ def jinjit():
     out += ''.join(ellipse(x, 840, 60, 10, '#E9DCC8', outline=False) for x in [640, 740])
     for sx in (-1, 1):                                                       # legs straight down, heels lifted, toes on the floor
         x = cx + sx * 52
-        out += tube([(x, 560), (x + sx * 6, 700), (x + sx * 4, 770)], 62, '#3F4A6B')
-        out += blob([(x - 30, 770), (x + 30, 770), (x + 26, 828), (x - 6, 832), (x - 32, 812)], SKIN)
+        out += tube([(x, 560), (x + sx * 6, 680), (x + sx * 4, 735)], 62, '#3F4A6B')
+        # foot pointing down: heel up near the ankle, only the toes touch the floor
+        out += blob([(x - 34, 735), (x + 30, 735), (x + 22, 800), (x + 6, 830), (x - 12, 830), (x - 26, 795)], SKIN)
+        out += line([(x - 50, 760), (x - 70, 760)], 1, 5, TERRA) + line([(x - 46, 780), (x - 62, 780)], 1, 5, TERRA)
     body = [(cx, 330), (cx + 120, 360), (cx + 140, 560), (cx, 590), (cx - 140, 560), (cx - 120, 360)]
     out += blob(body, MUSTARD) + shade([(cx + 70, 370), (cx + 130, 380), (cx + 135, 550), (cx + 95, 560)], MUSTARD_SH)
     for sx in (-1, 1):                                                       # arms out for balance

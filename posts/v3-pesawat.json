@@ -5,7 +5,7 @@
   "disclaimer": true,
   "slot": "2026-12-24T19:00:00+07:00",
   "tebar_post": null,
-  "tiktok_title": "Bayi boleh naik pesawat umur berapa? Paling cepat 7 hari, idealnya 2-3 bulan",
+  "tiktok_title": "Bayi naik pesawat umur berapa? Idealnya 2-3 bulan, paling cepat 7 hari",
   "first_comment": "Anakmu pertama kali naik pesawat umur berapa? 👇",
   "caption": "Libur akhir tahun mau terbang bawa bayi? Umumnya bayi sehat boleh naik pesawat mulai umur 7 hari (AAP). Garuda dan Citilink juga nggak nyaranin bayi di bawah 7 hari.\n\nTapi idealnya tunggu sampai 2-3 bulan, karena bandara dan pesawat yang ramai bikin bayi kecil lebih gampang ketularan sakit (AAP). Bayi prematur atau punya masalah jantung dan paru, tanya dokter dulu.\n\nBiar telinganya nggak sakit, susui atau kasih minum pas pesawat naik dan mau turun (Mayo Clinic). Aturan tiap maskapai beda, cek lagi sebelum beli tiket.\n\nAnakmu pertama kali naik pesawat umur berapa?\n\nSumber: AAP HealthyChildren (Flying with Baby, tips liburan), Mayo Clinic, aturan maskapai\n\n#bayinaikpesawat #liburanbawabayi #nataru #parentingindonesia",
   "slides": [
@@ -13,13 +13,13 @@
       "type": "cover_v3",
       "ground": "malam",
       "chip": "NAIK PESAWAT · 0-6 BULAN",
-      "big": "7",
-      "big_unit": "hari",
+      "big": "2-3",
+      "big_unit": "bulan",
       "lines": [
         "Naik pesawat,",
         "bayi umur berapa?"
       ],
-      "sub": "Itu paling cepat. Idealnya nanti dulu →",
+      "sub": "Idealnya. Paling cepat 7 hari →",
       "sub_top": 680,
       "qfirst": true,
       "accent": 1,
@@ -52,7 +52,7 @@
           "from": 0.25,
           "to": 2,
           "label": "7 hari sampai 2 bulan",
-          "sub": "boleh, rawan ketularan",
+          "sub": "bisa, tanya dokter dulu",
           "tone": "sun"
         },
         {

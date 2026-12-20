@@ -37,19 +37,19 @@
           "age": "ngobrol",
           "label": "60",
           "value": 60,
-          "tone": "sky"
+          "tone": "sage"
         },
         {
           "age": "batas anak",
           "label": "120",
           "value": 120,
-          "tone": "sage"
+          "tone": "sky"
         },
         {
           "age": "batas dewasa",
           "label": "140",
           "value": 140,
-          "tone": "sun"
+          "tone": "sky"
         },
         {
           "age": "kembang api",
@@ -73,7 +73,7 @@
         ]
       },
       "right": {
-        "label": "Tanda kekerasan",
+        "label": "Tanda terlalu keras",
         "items": [
           "Nangis atau tutup telinga: ajak menjauh",
           "Habis itu kayak kurang dengar: cek ke dokter"

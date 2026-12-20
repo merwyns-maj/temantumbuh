@@ -38,7 +38,9 @@
         1,
         2,
         3,
-        5.5
+        4,
+        5,
+        6
       ],
       "bands": [
         {
@@ -54,13 +56,6 @@
           "label": "Masih jinjit terus",
           "sub": "obrolin sama dokter",
           "tone": "sun"
-        }
-      ],
-      "pins": [
-        {
-          "at": 5.5,
-          "label": "2 dari 100",
-          "sub": "masih jinjit di 5,5 tahun"
         }
       ],
       "source": "Sumber: AAOS, Mayo Clinic, Cleveland Clinic"
@@ -81,7 +76,7 @@
         "items": [
           "Masih jinjit terus setelah 2 tahun",
           "Betis atau tumit kaku, susah napak",
-          "Sering jatuh"
+          "Sering jatuh, lebih dari anak seumurnya"
         ]
       },
       "note": "Kebanyakan karena kebiasaan."

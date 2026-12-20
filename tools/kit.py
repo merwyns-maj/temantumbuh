@@ -134,6 +134,10 @@ def baby_sitting(cx, by, s=1.0, onesie=TERRA, onesie_sh=TERRA_SH, mood='senang',
     elif arms == 'reach':
         A = [[(cx + sx * 55 * s, sh_y), (cx + sx * 95 * s, sh_y + 20 * s), (cx + sx * 140 * s, sh_y - 10 * s)] for sx in (-1, 1)]
         H = [(cx + sx * 150 * s, sh_y - 14 * s, 90 - sx * 90 - 10 * sx) for sx in (-1, 1)]
+    elif arms == 'wave':  # left hand on the lap, right hand up and waving
+        A = [[(cx - 55 * s, sh_y), (cx - 78 * s, sh_y + 60 * s), (cx - 45 * s, by - 50 * s)],
+             [(cx + 55 * s, sh_y), (cx + 110 * s, sh_y - 30 * s), (cx + 128 * s, sh_y - 100 * s)]]
+        H = [(cx - 38 * s, by - 46 * s, 60), (cx + 130 * s, sh_y - 114 * s, -80)]
     else:  # lap
         A = [[(cx + sx * 55 * s, sh_y), (cx + sx * 78 * s, sh_y + 60 * s), (cx + sx * 45 * s, by - 50 * s)] for sx in (-1, 1)]
         H = [(cx + sx * 38 * s, by - 46 * s, 90 + sx * 30) for sx in (-1, 1)]

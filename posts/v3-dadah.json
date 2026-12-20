@@ -48,18 +48,20 @@
           "label": "Lagi belajar niru",
           "sub": "kamu contohin, dia coba",
           "tone": "sky"
-        }
-      ],
-      "pins": [
-        {
-          "at": 12,
-          "label": "Dadah, main tepuk tangan",
-          "sub": "kebanyakan anak udah bisa"
         },
         {
-          "at": 15,
+          "from": 12,
+          "to": 15,
+          "label": "Dadah, main tepuk tangan",
+          "sub": "kebanyakan di 12 bulan",
+          "tone": "sage"
+        },
+        {
+          "from": 15,
+          "to": 18,
           "label": "Tepuk tangan sendiri",
-          "sub": "pas lagi senang"
+          "sub": "pas senang, 15 bulan",
+          "tone": "sun"
         }
       ],
       "source": "Sumber: CDC Milestones, MSD Manual"

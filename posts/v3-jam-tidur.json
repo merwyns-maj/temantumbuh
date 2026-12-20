@@ -13,13 +13,13 @@
       "type": "cover_v3",
       "ground": "malam",
       "chip": "TIDUR · 0-5 TAHUN",
-      "big": "11-14",
+      "big": "12-16",
       "big_unit": "jam",
       "lines": [
         "Tidur sehari,",
         "berapa jam?"
       ],
-      "sub": "buat 1-2 tahun. Umur lain di sini →",
+      "sub": "buat 4-12 bulan. Umur lain di sini →",
       "sub_top": 680,
       "qfirst": true,
       "accent": 1,
@@ -73,6 +73,7 @@
         ]
       },
       "right": {
+        "kind": "tips",
         "label": "Yang bantu",
         "items": [
           "Jam tidur yang sama tiap hari",
@@ -84,8 +85,8 @@
     },
     {
       "type": "close_v3",
-      "when": "MINGGU DEPAN",
-      "next": "Merangkak sampai umur berapa? Lagi kami siapin.",
+      "when": "#PATOKANUMUR 06",
+      "next": "Mau patokan umur apa berikutnya? Tulis di komentar.",
       "pill": "SIMPAN BUAT RESOLUSI",
       "source": "Sumber: American Academy of Sleep Medicine, consensus statement 2016 (didukung AAP). KidsHealth (Nemours), Naps.",
       "disclaimer": true

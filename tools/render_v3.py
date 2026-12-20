@@ -129,7 +129,7 @@ def split(sl, n, total):
 <div class="pg">{n}/{total}</div>
 <h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
 <div style="position:absolute;left:72px;right:72px;top:300px;display:flex;gap:28px">
-{col(sl['left'], tok('sage-tint'), tok('sage-ink'), '✓')}{col(sl['right'], tok('blush'), tok('terra-ink'), '!')}</div>
+{col(sl['left'], tok('sage-tint'), tok('sage-ink'), '✓')}{col(sl['right'], *((TONES['sky'][0], tok('ink'), '→') if sl['right'].get('kind') == 'tips' else (tok('blush'), tok('terra-ink'), '!')))}</div>
 {note}{brand()}</div>"""
 
 
@@ -189,7 +189,7 @@ def bars(sl, n, total):
         cols += (f'<div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:{H + 120}px">'
                  f'<div style="font:600 44px Fredoka;color:{tok("terra-deep")};margin-bottom:10px">{E(b["label"])}</div>'
                  f'<div style="width:100%;height:{h}px;background:{TONES[b.get("tone", "sage")][0]};border-radius:24px 24px 8px 8px"></div>'
-                 f'<div style="font:600 40px Fredoka;color:{tok("ink")};margin-top:14px">{E(b["age"])}</div></div>')
+                 f'<div style="font:600 40px/1.1 Fredoka;color:{tok("ink")};margin-top:14px;height:96px;text-align:center">{E(b["age"])}</div></div>')
     note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:1070px">{E(sl["note"])}</div>' if sl.get('note') else ''
     return f"""<div class="s" style="background:{tok('surface-100')}">
 <div class="pg">{n}/{total}</div>

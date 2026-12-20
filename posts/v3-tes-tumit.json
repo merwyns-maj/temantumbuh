@@ -5,9 +5,9 @@
   "disclaimer": true,
   "slot": "2026-12-31T12:00:00+07:00",
   "tebar_post": null,
-  "tiktok_title": "Tes tumit bayi baru lahir (SHK) buat apa? Diambil di umur 48-72 jam",
+  "tiktok_title": "Tes tumit bayi baru lahir (SHK): ngecek hormon tiroid, diambil di umur 48-72 jam",
   "first_comment": "Bayimu udah dites SHK belum? 👇",
-  "caption": "Tes tumit itu namanya SHK, skrining hipotiroid kongenital. Gunanya ngecek kekurangan hormon tiroid bawaan.\n\nKebanyakan bayi yang kena nggak ada gejala di awal, makanya semua bayi yang lahir di Indonesia wajib dites (Kemenkes, 2022). Diambil 2-3 tetes darah dari tumit di umur 48-72 jam, paling lambat 2 minggu. Kalau ketemu, diobati sebelum umur 1 bulan biar tumbuh kembangnya baik.\n\nHasilnya diperiksa di lab rujukan. Kalau ada yang perlu dicek ulang, faskes akan menghubungi kamu. Nggak dikabari biasanya artinya negatif.\n\nBayimu udah dites SHK belum? Kirim juga ke teman yang lagi hamil.\n\nSumber: Kemenkes (SHK), Permenkes 78/2014, ANTARA\n\n#skrininghipotiroid #SHK #bayibarulahir #newborn #parentingindonesia",
+  "caption": "Tes tumit itu namanya SHK, skrining hipotiroid kongenital. Gunanya ngecek kekurangan hormon tiroid bawaan, yang sering nggak ada gejala di awal. Makanya semua bayi yang lahir di Indonesia wajib dites (Kemenkes, 2022).\n\nDiambil 2-3 tetes darah dari tumit di umur 48-72 jam, paling lambat 2 minggu. Kalau ketemu, diobati sebelum umur 1 bulan biar tumbuh kembangnya baik.\n\nSampelnya diperiksa di lab rujukan, dan bayi yang hasilnya perlu dicek ulang dipanggil duluan. Belum tahu hasilnya? Tanya ke faskes pas kontrol.\n\nBayimu udah dites SHK belum? Kirim juga ke teman yang lagi hamil.\n\nSumber: Kemenkes (SHK), Permenkes 78/2014, ANTARA\n\n#skrininghipotiroid #SHK #bayibarulahir #newborn #parentingindonesia",
   "slides": [
     {
       "type": "cover_v3",
@@ -17,9 +17,9 @@
       "big_unit": "jam",
       "lines": [
         "Tes tumit bayi,",
-        "buat apa?"
+        "udah dites belum?"
       ],
-      "sub": "umur bayi waktu diambil. Gunanya →",
+      "sub": "umur ambilnya. Ngecek apa →",
       "sub_top": 680,
       "qfirst": true,
       "accent": 1,
@@ -28,9 +28,31 @@
       "art_check": "Round plaster on the heel, where the sample is taken (Kemenkes)."
     },
     {
+      "type": "split",
+      "title": "Ngecek hormon tiroid bawaan",
+      "left": {
+        "label": "Gunanya",
+        "items": [
+          "Ngecek kekurangan hormon tiroid bawaan",
+          "Sering nggak ada gejala di awal",
+          "Ketemu cepat, diobati sebelum 1 bulan"
+        ]
+      },
+      "right": {
+        "kind": "tips",
+        "label": "Yang kamu lakuin",
+        "items": [
+          "Pastiin bayimu udah dites",
+          "Dipanggil tes ulang? Datang secepatnya",
+          "Belum tahu hasilnya? Tanya pas kontrol"
+        ]
+      },
+      "note": "Wajib buat semua bayi lahir di Indonesia sejak 2022."
+    },
+    {
       "type": "ruler",
-      "title": "Dari tumit sampai hasil.",
-      "accent": "sampai hasil.",
+      "title": "Dari lahir sampai diobati.",
+      "accent": "sampai diobati.",
       "from": 0,
       "to": 30,
       "unit": "hari",
@@ -46,48 +68,23 @@
           "label": "Diambil dari tumit",
           "sub": "umur 2-3 hari, maks 2 minggu",
           "tone": "sky"
-        }
-      ],
-      "pins": [
-        {
-          "at": 14,
-          "label": "Positif? Dipanggil",
-          "sub": "buat cek ulang"
         },
         {
-          "at": 30,
-          "label": "Nggak dikabari",
-          "sub": "biasanya artinya negatif"
+          "from": 14,
+          "to": 30,
+          "label": "Kalau ketemu",
+          "sub": "diobati sebelum 1 bulan",
+          "tone": "sage"
         }
       ],
-      "source": "Sumber: Kemenkes, ANTARA"
-    },
-    {
-      "type": "split",
-      "title": "Kenapa semua bayi dites",
-      "left": {
-        "label": "Gunanya",
-        "items": [
-          "Ngecek kekurangan hormon tiroid bawaan",
-          "Kebanyakan nggak ada gejala di awal",
-          "Ketemu cepat, diobati sebelum 1 bulan"
-        ]
-      },
-      "right": {
-        "label": "Yang kamu lakuin",
-        "items": [
-          "Pastiin bayimu udah dites",
-          "Dipanggil tes ulang? Datang secepatnya"
-        ]
-      },
-      "note": "Wajib buat semua bayi lahir di Indonesia sejak 2022."
+      "source": "Sumber: Kemenkes"
     },
     {
       "type": "close_v3",
       "when": "NANTI MALAM",
-      "next": "Jalan jinjit, normal sampai umur berapa?",
+      "next": "Jalan jinjit, kapan perlu dicek?",
       "pill": "KIRIM KE YANG LAGI HAMIL",
-      "source": "Sumber: Kemenkes, relaunching SHK (31 Agu 2022) dan 1,2 juta bayi sudah SHK (21 Jan 2024). Permenkes 78/2014. ANTARA (dr Faisal, RSUP Hasan Sadikin, 18 Sep 2023).",
+      "source": "Sumber: Kemenkes, relaunching SHK (31 Agu 2022), 1,2 juta bayi sudah SHK (21 Jan 2024), hipotiroid kongenital (8 Okt 2022). Permenkes 78/2014. ANTARA (18 Sep 2023).",
       "disclaimer": true
     }
   ],
@@ -95,6 +92,6 @@
     "Kemenkes 31 Aug 2022: all babies born in Indonesia must have SHK. sample from heel at 48 to 72 hours, maximum 2 weeks. most cases have no symptoms.",
     "Kemenkes 21 Jan 2024: 2 to 3 drops of heel blood at 48 to 72 hours.",
     "Kemenkes 8 Oct 2022: if found, treat in the golden period, under 1 month.",
-    "ANTARA 18 Sep 2023, dr Faisal: lab has 7 days to test. positive babies prioritised and recalled for confirmation. not being contacted means negative. negative results told within about a month."
+    "ANTARA 18 Sep 2023, dr Faisal: lab has 7 days to test. positive babies prioritised and recalled for confirmation."
   ]
 }
