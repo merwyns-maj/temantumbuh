@@ -1,0 +1,102 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2026-12-27T19:00:00+07:00",
+  "tebar_post": null,
+  "tiktok_title": "Tepuk tangan dan dadah umur berapa? Kebanyakan bisa di 12 bulan",
+  "first_comment": "Anakmu udah bisa dadah belum? Umur berapa? 👇",
+  "caption": "Dadah dan tepuk tangan itu termasuk patokan perkembangan, bukan cuma lucu-lucuan.\n\nDi umur 12 bulan, kebanyakan anak udah bisa dadah dan main tepuk tangan bareng kamu. Di 15 bulan, kebanyakan udah tepuk tangan sendiri pas lagi senang (CDC). Patokan CDC itu yang udah bisa dilakuin sekitar 3 dari 4 anak, jadi kalau anakmu belum, belum tentu telat.\n\nCara ngajarinnya gampang: dadah tiap kamu pergi sambil bilang dadah, nyanyi sambil tepuk tangan. Kalau di 15 bulan belum dua-duanya, ceritain ke dokter pas kontrol.\n\nAnakmu udah bisa dadah belum?\n\nSumber: CDC Milestones, MSD Manual, AAP\n\n#perkembanganbayi #milestonebayi #tumbuhkembang #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "SOSIAL · 6-15 BULAN",
+      "big": "12",
+      "big_unit": "bulan",
+      "lines": [
+        "Kapan bisa dadah",
+        "dan tepuk tangan?"
+      ],
+      "sub": "Kebanyakan udah bisa di sini →",
+      "sub_top": 680,
+      "qfirst": true,
+      "accent": 1,
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-dadah-cover.png",
+      "art_check": "Kit drawing, no safety pose."
+    },
+    {
+      "type": "ruler",
+      "title": "Belajar dulu, bisanya pelan-pelan.",
+      "accent": "pelan-pelan.",
+      "from": 6,
+      "to": 18,
+      "unit": "bulan",
+      "ticks": [
+        6,
+        9,
+        12,
+        15,
+        18
+      ],
+      "bands": [
+        {
+          "from": 6,
+          "to": 12,
+          "label": "Lagi belajar niru",
+          "sub": "kamu contohin, dia coba",
+          "tone": "sky"
+        }
+      ],
+      "pins": [
+        {
+          "at": 12,
+          "label": "Dadah, main tepuk tangan",
+          "sub": "kebanyakan anak udah bisa"
+        },
+        {
+          "at": 15,
+          "label": "Tepuk tangan sendiri",
+          "sub": "pas lagi senang"
+        }
+      ],
+      "source": "Sumber: CDC Milestones, MSD Manual"
+    },
+    {
+      "type": "split",
+      "title": "Cara ngajarin, dan kapan cerita ke dokter",
+      "left": {
+        "label": "Ajarin",
+        "items": [
+          "Dadah tiap kamu pergi, sambil bilang dadah",
+          "Nyanyi sambil tepuk tangan bareng",
+          "Puji tiap dia coba, walau belum pas"
+        ]
+      },
+      "right": {
+        "label": "Obrolin sama dokter",
+        "items": [
+          "15 bulan belum dadah dan belum tepuk tangan",
+          "Ada yang tadinya bisa, sekarang hilang"
+        ]
+      },
+      "note": "Patokan CDC itu yang udah bisa sekitar 3 dari 4 anak."
+    },
+    {
+      "type": "close_v3",
+      "when": "SENIN MALAM",
+      "next": "#PatokanUmur 04: tidur siang berapa kali per umur?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: CDC Learn the Signs, Act Early (milestones 9, 12, 15 bulan). MSD Manual, Developmental Milestones. AAP (skrining perkembangan 9, 18, 30 bulan).",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "CDC milestones: by 12 months waves bye-bye and plays games like pat-a-cake. by 15 months claps when excited. CDC milestones are what most children (about 75%) can do by that age.",
+    "CDC 9-month tips: teach your baby to wave bye-bye.",
+    "MSD Manual table: 12 months claps hands and waves bye-bye.",
+    "CDC: talk with the doctor if a child loses skills they once had. AAP recommends developmental screening at 9, 18 and 30 months."
+  ]
+}

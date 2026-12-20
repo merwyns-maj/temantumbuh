@@ -1,0 +1,106 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2026-12-29T19:00:00+07:00",
+  "tebar_post": null,
+  "tiktok_title": "Grafik berat badan di buku KIA, cara bacanya? Normal itu -2 SD sampai +1 SD",
+  "first_comment": "Kamu biasa ngecek grafik di buku KIA nggak? 👇",
+  "caption": "Tiap timbang di posyandu, berat anakmu ditaruh sebagai titik di grafik buku KIA. Cara bacanya gini.\n\nDi Buku KIA 2024, berat badan normal itu kalau titiknya di antara garis -2 SD dan +1 SD. Di bawah -2 SD berarti berat badan kurang, di bawah -3 SD sangat kurang. Di atas +1 SD berarti risiko berat badan lebih.\n\nSatu titik aja belum cukup. Yang dilihat itu garis dari titik ke titik: naik ikut arah kurva atau nggak. Kalau titiknya keluar dari batas normal, atau garisnya mendatar dan turun, tanya petugas atau dokter.\n\nKamu biasa ngecek grafik di buku KIA nggak?\n\nSumber: Kemenkes, Buku KIA 2024 (Permenkes 2/2020 Standar Antropometri Anak)\n\n#bukukia #kms #beratbadanbayi #posyandu #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "BUKU KIA · 0-5 TAHUN",
+      "big": "-2",
+      "big_unit": "sampai +1 SD",
+      "lines": [
+        "Grafik BB di KIA,",
+        "cara bacanya?"
+      ],
+      "sub": "Titik di sini berarti normal →",
+      "sub_top": 680,
+      "qfirst": true,
+      "accent": 1,
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-grafik-bb-cover.png",
+      "art_check": "Kit drawing, no safety pose."
+    },
+    {
+      "type": "ruler",
+      "title": "Letak titiknya, artinya apa.",
+      "accent": "artinya apa.",
+      "from": -4,
+      "to": 3,
+      "unit": "SD",
+      "ticks": [
+        -3,
+        -2,
+        1
+      ],
+      "bands": [
+        {
+          "from": -4,
+          "to": -3,
+          "label": "Sangat kurang",
+          "sub": "di bawah -3 SD",
+          "tone": "terra"
+        },
+        {
+          "from": -3,
+          "to": -2,
+          "label": "Kurang",
+          "sub": "-3 sampai -2 SD",
+          "tone": "sun"
+        },
+        {
+          "from": -2,
+          "to": 1,
+          "label": "Normal",
+          "sub": "-2 sampai +1 SD",
+          "tone": "sage"
+        },
+        {
+          "from": 1,
+          "to": 3,
+          "label": "Risiko lebih",
+          "sub": "di atas +1 SD",
+          "tone": "sun"
+        }
+      ],
+      "source": "Sumber: Kemenkes, Buku KIA 2024"
+    },
+    {
+      "type": "split",
+      "title": "Yang dilihat itu garisnya",
+      "left": {
+        "label": "Normal",
+        "items": [
+          "Titiknya di antara -2 SD dan +1 SD",
+          "Garisnya naik ikut arah kurva"
+        ]
+      },
+      "right": {
+        "label": "Tanya petugas atau dokter",
+        "items": [
+          "Titik di bawah -2 SD atau di atas +1 SD",
+          "Garisnya mendatar atau turun"
+        ]
+      },
+      "note": "Grafik laki-laki dan perempuan beda, cek halamannya."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "Kembang api tahun baru, aman buat telinga bayi?",
+      "pill": "SIMPAN BUAT KE POSYANDU",
+      "source": "Sumber: Kemenkes, Buku KIA 2024, grafik berat badan menurut umur 0-2 dan 2-5 tahun (Permenkes Nomor 2 Tahun 2020 tentang Standar Antropometri Anak).",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Buku KIA 2024 (kesprimkom.kemkes.go.id): Grafik Berat Badan Menurut Umur: < -3 SD berat badan sangat kurang. -3 SD sampai < -2 SD berat badan kurang. -2 SD sampai +1 SD berat badan normal. > +1 SD risiko berat badan lebih. Separate charts for boys and girls, 0-2 and 2-5 years. based on Permenkes 2/2020.",
+    "Reading the trend (rising or not, a flat or falling line needs checking): KMS guidance summarised by Hellosehat, Alodokter."
+  ]
+}

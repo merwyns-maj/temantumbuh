@@ -1,0 +1,107 @@
+{
+  "design": "v3",
+  "series": "patokan",
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2026-12-23T19:00:00+07:00",
+  "tebar_post": null,
+  "tiktok_title": "Demam berapa derajat harus ke dokter? Patokannya beda per umur",
+  "first_comment": "Anakmu terakhir demam umur berapa? 👇",
+  "caption": "Anak dibilang demam kalau suhunya 38°C atau lebih. Tapi kapan harus ke dokter, patokannya beda per umur.\n\nDi bawah 3 bulan: 38°C atau lebih, langsung ke dokter, walau bayinya masih aktif dan mau nyusu (AAP, IDAI). Di bawah 2 tahun: telepon dokter kalau demamnya lebih dari 24 jam. 2 tahun ke atas: kalau lebih dari 3 hari (AAP).\n\nUmur berapa pun, langsung ke dokter kalau dia lemas banget, susah dibangunin, kejang, atau suhunya berulang kali di atas 40°C. Ukur pakai termometer ya, raba dahi nggak akurat.\n\nAnakmu terakhir demam umur berapa?\n\nSumber: AAP HealthyChildren (Fever and Your Baby, When to Call the Pediatrician), IDAI (Okt 2026)\n\n#demamanak #demambayi #kesehatananak #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "DEMAM · 0-3 TAHUN",
+      "big": "38",
+      "big_unit": "°C",
+      "lines": [
+        "Demam berapa °C",
+        "harus ke dokter?"
+      ],
+      "sub": "Tapi patokannya beda per umur →",
+      "sub_top": 680,
+      "qfirst": true,
+      "accent": 1,
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-demam-umur-cover.png",
+      "series_no": "#PatokanUmur 03",
+      "art_check": "Kit drawing, no safety pose."
+    },
+    {
+      "type": "ruler",
+      "title": "Kapan ke dokter, beda per umur.",
+      "accent": "beda per umur.",
+      "from": 0,
+      "to": 36,
+      "unit": "bulan",
+      "ticks": [
+        0,
+        3,
+        24,
+        36
+      ],
+      "bands": [
+        {
+          "from": 0,
+          "to": 3,
+          "label": "Di bawah 3 bulan",
+          "sub": "38°C ke atas: langsung dokter",
+          "tone": "terra"
+        },
+        {
+          "from": 3,
+          "to": 24,
+          "label": "3 bulan sampai 2 tahun",
+          "sub": "lewat 24 jam: telepon dokter",
+          "tone": "sun"
+        },
+        {
+          "from": 24,
+          "to": 36,
+          "label": "2 tahun ke atas",
+          "sub": "lewat 3 hari: periksa",
+          "tone": "sage"
+        }
+      ],
+      "source": "Sumber: AAP HealthyChildren, IDAI"
+    },
+    {
+      "type": "split",
+      "title": "Umur berapa pun, lihat juga kondisinya",
+      "left": {
+        "label": "Bisa dipantau",
+        "items": [
+          "Masih mau minum dan nyusu",
+          "Masih mau main di sela demam",
+          "Ukur pakai termometer, raba dahi nggak akurat"
+        ]
+      },
+      "right": {
+        "label": "Langsung ke dokter",
+        "items": [
+          "Lemas banget atau susah dibangunin",
+          "Kejang",
+          "Suhu berulang kali di atas 40°C",
+          "Tetap kelihatan sakit walau demamnya turun"
+        ]
+      },
+      "note": "Demam itu tanda badannya lagi lawan infeksi."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "Bayi boleh naik pesawat umur berapa?",
+      "pill": "SIMPAN BUAT JAGA-JAGA",
+      "source": "Sumber: AAP HealthyChildren, Fever and Your Baby dan Fever: When to Call the Pediatrician. IDAI via ANTARA (12 Okt 2026).",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP HealthyChildren Fever and Your Baby: 3 months or younger with rectal temp 38.0 C or higher, call immediately.",
+    "AAP When to Call the Pediatrician: younger than 3 months and 38.0 C. fever more than 24 hours in a child younger than 2. more than 3 days at 2 years or older. above 40 C repeatedly. looks very ill, unusually drowsy. seizure. still acts sick after fever comes down.",
+    "AAP: feeling the forehead is not accurate, use a thermometer. Fever is a sign the body is fighting infection.",
+    "IDAI (dr Piprim Basarah Yanuarso, ANTARA 12 Okt 2026): bayi di bawah 3 bulan 38 C atau lebih segera ke dokter walau masih aktif atau mau menyusu."
+  ],
+  "series_no": "#PatokanUmur 03"
+}

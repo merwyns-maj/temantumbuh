@@ -80,8 +80,11 @@ def face(cx, cy, r, s=1.0, mood='senang', look=(0, 0)):
     out = ''
     for sx in (-1, 1):
         x = cx + sx * ex
-        out += ellipse(x + sx * 0 + lx, ey + ly, r * 0.085, r * 0.11, INK, outline=False)
-        out += ellipse(x + lx + r * 0.03, ey + ly - r * 0.04, r * 0.03, r * 0.03, '#FFFFFF', outline=False)
+        if mood == 'tidur':  # closed eyes: soft downward arcs
+            out += line([(x - r * 0.12, ey), (x, ey + r * 0.07), (x + r * 0.12, ey)], s, 4)
+        else:
+            out += ellipse(x + sx * 0 + lx, ey + ly, r * 0.085, r * 0.11, INK, outline=False)
+            out += ellipse(x + lx + r * 0.03, ey + ly - r * 0.04, r * 0.03, r * 0.03, '#FFFFFF', outline=False)
         out += ellipse(cx + sx * r * 0.58, cy + r * 0.36, r * 0.16, r * 0.1, BLUSH, outline=False)
         out += line([(x - r * 0.1, ey - r * 0.26), (x, ey - r * 0.3), (x + r * 0.1, ey - r * 0.27)], s, 3.5)
     my = cy + r * 0.42
@@ -89,6 +92,8 @@ def face(cx, cy, r, s=1.0, mood='senang', look=(0, 0)):
         out += line([(cx - r * 0.17, my), (cx, my + r * 0.12), (cx + r * 0.17, my)], s, 4.5)
     elif mood == 'tawa':
         out += f'<path d="M{cx - r * 0.2:.1f},{my:.1f} Q{cx:.1f},{my + r * 0.34:.1f} {cx + r * 0.2:.1f},{my:.1f} Z" fill="#B5543A" stroke="{INK}" stroke-width="{4 * s}" stroke-linejoin="round"/>'
+    elif mood == 'tidur':
+        out += line([(cx - r * 0.08, my + r * 0.02), (cx, my + r * 0.06), (cx + r * 0.08, my + r * 0.02)], s, 4)
     else:  # tenang
         out += line([(cx - r * 0.1, my + r * 0.04), (cx + r * 0.1, my + r * 0.04)], s, 4)
     return out

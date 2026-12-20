@@ -92,13 +92,15 @@ def ruler(sl, n, total):
     span = sl['to'] - sl['from']
     x = lambda v: (v - sl['from']) / span * W
     bands = ''
+    row = 190 if len(sl["bands"]) <= 3 else 172   # four bands: tighter rows so ticks and source still fit
     for i, b in enumerate(sl['bands']):
         fill, ink = TONES[b.get('tone', 'sage')]
-        y = 330 + i * 190
-        bands += (f'<div style="position:absolute;left:{L + x(b["from"])}px;width:{max(x(b["to"]) - x(b["from"]), 70)}px;top:{y + 120}px;height:56px;background:{fill};border-radius:22px"></div>'
-                  f'<div style="position:absolute;left:{min(L + x(b["from"]), 1080 - 72 - 560)}px;top:{y}px;width:560px;font:800 36px/1.2 Nunito;color:{ink}">{E(b["label"])}'
+        y = 330 + i * row
+        tx = min(L + x(b["from"]), 1080 - 72 - 560)
+        bands += (f'<div style="position:absolute;left:{L + x(b["from"])}px;width:{max(x(b["to"]) - x(b["from"]), 70)}px;top:{y + row - 70}px;height:56px;background:{fill};border-radius:22px"></div>'
+                  f'<div style="position:absolute;left:{tx}px;top:{y}px;width:{1080 - 72 - tx}px;font:800 36px/1.2 Nunito;color:{ink}">{E(b["label"])}'
                   f'<div style="font:600 46px Fredoka;color:{tok("ink")}">{E(b["sub"])}</div></div>')
-    axis_y = 330 + len(sl['bands']) * 190 + 30
+    axis_y = 330 + len(sl['bands']) * row + 30
     ticks = ''.join(f'<div style="position:absolute;left:{L + x(v) - 3}px;top:{axis_y - 14}px;width:6px;height:40px;background:{tok("ink")};border-radius:3px"></div>'
                     f'<div style="position:absolute;left:{L + x(v)}px;top:{axis_y + 34}px;transform:translateX(-50%);font:600 40px Fredoka;color:{tok("ink")}">{v}</div>'
                     for v in sl.get('ticks', []))

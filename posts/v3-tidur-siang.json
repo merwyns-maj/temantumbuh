@@ -1,0 +1,103 @@
+{
+  "design": "v3",
+  "series": "patokan",
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2026-12-28T19:00:00+07:00",
+  "tebar_post": null,
+  "tiktok_title": "Tidur siang berapa kali per umur? Dari 2-3 kali jadi 1 kali di 18 bulan",
+  "first_comment": "Anakmu sekarang tidur siang berapa kali? 👇",
+  "caption": "Tidur siang itu makin lama makin jarang, dan itu normal.\n\nUmur 4-12 bulan, kebanyakan bayi tidur siang 2-3 kali (KidsHealth). Antara 12 dan 18 bulan, pelan-pelan pindah dari 2 kali ke 1 kali. Di data 15 ribu anak, di umur 13-18 bulan sekitar 4 dari 10 masih 2 kali (ParentData). Di 18 bulan, kebanyakan udah tinggal 1 kali.\n\nYang bantu: jadwal tidur siang yang sama tiap hari, jangan terlalu dekat jam tidur malam. Kalau dia berhenti tidur siang, majuin jam tidur malamnya.\n\nAnakmu sekarang tidur siang berapa kali?\n\nSumber: KidsHealth (Nemours), ParentData (data 15 ribu anak)\n\n#tidursiang #jadwaltidurbayi #tidurbayi #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "TIDUR SIANG · 4-36 BULAN",
+      "big": "18",
+      "big_unit": "bulan",
+      "lines": [
+        "Tidur siang",
+        "berapa kali?"
+      ],
+      "sub": "kebanyakan tinggal 1 kali. Urutannya →",
+      "sub_top": 680,
+      "qfirst": true,
+      "accent": 1,
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-tidur-siang-cover.png",
+      "series_no": "#PatokanUmur 04",
+      "art_check": "Baby on its back on a flat mattress with a fitted sheet, nothing else in the bed (AAP safe sleep)."
+    },
+    {
+      "type": "ruler",
+      "title": "Makin besar, makin jarang.",
+      "accent": "makin jarang.",
+      "from": 4,
+      "to": 36,
+      "unit": "bulan",
+      "ticks": [
+        4,
+        12,
+        18,
+        36
+      ],
+      "bands": [
+        {
+          "from": 4,
+          "to": 12,
+          "label": "2-3 kali sehari",
+          "sub": "umur 4-12 bulan",
+          "tone": "sky"
+        },
+        {
+          "from": 12,
+          "to": 18,
+          "label": "Pindah dari 2 ke 1 kali",
+          "sub": "4 dari 10 masih 2x",
+          "tone": "sun"
+        },
+        {
+          "from": 18,
+          "to": 36,
+          "label": "1 kali sehari",
+          "sub": "dari 18 bulan",
+          "tone": "sage"
+        }
+      ],
+      "source": "Sumber: KidsHealth, ParentData"
+    },
+    {
+      "type": "split",
+      "title": "Biar pindahnya mulus",
+      "left": {
+        "label": "Normal",
+        "items": [
+          "Jumlahnya beda-beda tiap anak",
+          "Pindah ke 1 kali bisa kapan aja di 12-18 bulan"
+        ]
+      },
+      "right": {
+        "label": "Yang bantu",
+        "items": [
+          "Jam tidur siang yang sama tiap hari",
+          "Jangan terlalu dekat jam tidur malam",
+          "Berhenti tidur siang? Majuin jam tidur malam"
+        ]
+      },
+      "note": "Total jam tidur per umur? Itu #PatokanUmur 05."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "Grafik berat badan di buku KIA, cara bacanya?",
+      "pill": "SIMPAN BUAT ATUR JADWAL",
+      "source": "Sumber: KidsHealth (Nemours), Naps. ParentData (Emily Oster), data jumlah tidur siang dari sekitar 15 ribu anak.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "KidsHealth (Nemours) Naps: infants 4 to 12 months, most have 2 to 3 daytime naps. young toddlers may still take two naps, most drop to one by 18 months. keep a consistent nap routine, naptimes not too close to bedtime. if a child gives up naps consider an earlier bedtime.",
+    "ParentData (about 15,000 users): 10 to 12 months nearly all two naps. 13 to 18 months about 40% two naps. 19 to 24 months nearly all one nap."
+  ],
+  "series_no": "#PatokanUmur 04"
+}

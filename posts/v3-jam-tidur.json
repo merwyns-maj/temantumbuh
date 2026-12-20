@@ -1,0 +1,99 @@
+{
+  "design": "v3",
+  "series": "patokan",
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-01T19:00:00+07:00",
+  "tebar_post": null,
+  "tiktok_title": "Anak tidur berapa jam sehari? Patokan per umur, tidur malam plus siang",
+  "first_comment": "Anakmu sehari tidur berapa jam? 👇",
+  "caption": "Habis begadang tahun baru, saatnya balik ke jadwal. Ini patokan total tidur dalam 24 jam, tidur malam ditambah tidur siang.\n\nBayi 0-3 bulan: 14-17 jam (KidsHealth). 4-12 bulan: 12-16 jam. 1-2 tahun: 11-14 jam. 3-5 tahun: 10-13 jam (AASM, didukung AAP).\n\nAngkanya rentang, tiap anak beda. Yang bantu: jam tidur yang sama tiap hari, dan rutinitas tenang sebelum tidur kayak lampu redup dan cerita.\n\nAnakmu sehari tidur berapa jam?\n\nSumber: American Academy of Sleep Medicine (didukung AAP), KidsHealth\n\n#jamtidurbayi #tidurbayi #rutinitastidur #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "TIDUR · 0-5 TAHUN",
+      "big": "11-14",
+      "big_unit": "jam",
+      "lines": [
+        "Tidur sehari,",
+        "berapa jam?"
+      ],
+      "sub": "buat 1-2 tahun. Umur lain di sini →",
+      "sub_top": 680,
+      "qfirst": true,
+      "accent": 1,
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-jam-tidur-cover.png",
+      "series_no": "#PatokanUmur 05",
+      "art_check": "Sticker box-bayi-kelambu: baby on its back, empty crib, net outside (checked 14 Dec)."
+    },
+    {
+      "type": "bars",
+      "title": "Total tidur per 24 jam, termasuk siang:",
+      "min": 0,
+      "max": 18,
+      "bars": [
+        {
+          "age": "0-3 bln",
+          "label": "14-17",
+          "value": 15.5,
+          "tone": "sky"
+        },
+        {
+          "age": "4-12 bln",
+          "label": "12-16",
+          "value": 14,
+          "tone": "sage"
+        },
+        {
+          "age": "1-2 thn",
+          "label": "11-14",
+          "value": 12.5,
+          "tone": "terra"
+        },
+        {
+          "age": "3-5 thn",
+          "label": "10-13",
+          "value": 11.5,
+          "tone": "sun"
+        }
+      ],
+      "note": "Dalam jam. Angkanya rentang, tiap anak beda.",
+      "source": "Sumber: AASM (didukung AAP), KidsHealth"
+    },
+    {
+      "type": "split",
+      "title": "Resolusi tidur 2027",
+      "left": {
+        "label": "Dihitung",
+        "items": [
+          "Tidur malam plus tidur siang",
+          "Rentangnya lebar, tiap anak beda"
+        ]
+      },
+      "right": {
+        "label": "Yang bantu",
+        "items": [
+          "Jam tidur yang sama tiap hari",
+          "Lampu redup dan cerita sebelum tidur",
+          "Tidur siang jangan dekat jam tidur malam"
+        ]
+      },
+      "note": "Tidur siang per umur? Lihat #PatokanUmur 04."
+    },
+    {
+      "type": "close_v3",
+      "when": "MINGGU DEPAN",
+      "next": "Merangkak sampai umur berapa? Lagi kami siapin.",
+      "pill": "SIMPAN BUAT RESOLUSI",
+      "source": "Sumber: American Academy of Sleep Medicine, consensus statement 2016 (didukung AAP). KidsHealth (Nemours), Naps.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AASM consensus (J Clin Sleep Med 2016), endorsed by AAP: 4 to 12 months 12 to 16 h per 24 h including naps. 1 to 2 years 11 to 14 h. 3 to 5 years 10 to 13 h.",
+    "KidsHealth: infants 0 to 3 months 14 to 17 hours. consistent routine, dim lights, quiet story. naptimes not too close to bedtime."
+  ],
+  "series_no": "#PatokanUmur 05"
+}

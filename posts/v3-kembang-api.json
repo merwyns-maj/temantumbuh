@@ -1,0 +1,98 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "send",
+  "disclaimer": true,
+  "slot": "2026-12-30T19:00:00+07:00",
+  "tebar_post": null,
+  "tiktok_title": "Kembang api tahun baru aman buat telinga bayi? Batas anak 120 dB",
+  "first_comment": "Tahun baru nanti di rumah atau keluar? 👇",
+  "caption": "Kembang api itu cantik, tapi suaranya bisa 120 sampai 170 desibel (Purdue). Obrolan biasa cuma sekitar 60.\n\nWHO nyaranin suara hentakan buat anak nggak lewat 120 desibel, dewasa 140 (WHO, via Boys Town). Buat kembang api 170 desibel, anak baru aman di jarak sekitar 50-60 meter.\n\nJadi kalau mau nonton, cari tempat yang jauh, atau pakai earmuff bayi. Bisa juga nonton dari dalam rumah dengan jendela ditutup. Kalau dia nangis atau tutup telinga, ajak menjauh.\n\nTahun baru nanti di rumah atau keluar? Kirim ke yang tahun baruan bareng bayi.\n\nSumber: WHO via Boys Town National Research Hospital, Purdue University\n\n#kembangapi #tahunbaru #telingabayi #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "TAHUN BARU · 0-3 TAHUN",
+      "big": "120",
+      "big_unit": "dB",
+      "lines": [
+        "Kembang api,",
+        "aman buat bayi?"
+      ],
+      "sub": "batas anak. Kembang api lewat →",
+      "sub_top": 680,
+      "qfirst": true,
+      "accent": 1,
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-kembang-api-cover.png",
+      "art_check": "Fireworks far in the sky, baby wears earmuffs."
+    },
+    {
+      "type": "bars",
+      "title": "Seberapa keras, dalam desibel:",
+      "min": 0,
+      "max": 180,
+      "bars": [
+        {
+          "age": "ngobrol",
+          "label": "60",
+          "value": 60,
+          "tone": "sky"
+        },
+        {
+          "age": "batas anak",
+          "label": "120",
+          "value": 120,
+          "tone": "sage"
+        },
+        {
+          "age": "batas dewasa",
+          "label": "140",
+          "value": 140,
+          "tone": "sun"
+        },
+        {
+          "age": "kembang api",
+          "label": "120-170",
+          "value": 170,
+          "tone": "terra"
+        }
+      ],
+      "note": "Batas anak dan dewasa itu untuk suara hentakan.",
+      "source": "Sumber: WHO via Boys Town, Purdue University"
+    },
+    {
+      "type": "split",
+      "title": "Biar tetap seru, telinganya aman",
+      "left": {
+        "label": "Yang bantu",
+        "items": [
+          "Nonton dari jauh: 50-60 meter dari kembang api besar",
+          "Pakai earmuff bayi",
+          "Atau dari dalam rumah, jendela ditutup"
+        ]
+      },
+      "right": {
+        "label": "Tanda kekerasan",
+        "items": [
+          "Nangis atau tutup telinga: ajak menjauh",
+          "Habis itu kayak kurang dengar: cek ke dokter"
+        ]
+      },
+      "note": "Makin jauh, makin pelan suaranya."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK SIANG",
+      "next": "Tes tumit bayi baru lahir, buat apa?",
+      "pill": "KIRIM KE GRUP KELUARGA",
+      "source": "Sumber: WHO (batas puncak 120 dB anak, 140 dB dewasa) via Boys Town National Research Hospital. Purdue University (kembang api 120-170 dB). CHLA.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Boys Town National Research Hospital: WHO recommends adults not exposed to more than 140 dB peak, children 120 dB. a 170 dB firework needs 50 to 60 m for children. hearing protection encouraged.",
+    "Purdue University: fireworks 120 to 170 dB, conversation about 60 dB. crying or covering ears can be a sign the noise is painful. distance is your friend.",
+    "CHLA: decreased hearing after loud noise is a sign of noise-induced hearing loss."
+  ]
+}

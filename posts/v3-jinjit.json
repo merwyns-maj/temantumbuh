@@ -1,0 +1,103 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2026-12-31T19:00:00+07:00",
+  "tebar_post": null,
+  "tiktok_title": "Anak jalan jinjit, normal sampai umur berapa? Umumnya wajar di bawah 2 tahun",
+  "first_comment": "Anakmu pernah jalan jinjit? Umur berapa? 👇",
+  "caption": "Anak yang baru belajar jalan sering jinjit, dan itu umumnya wajar. Kebanyakan berhenti sendiri dan mulai napak tumit dulu setelah umur 2 tahun (AAOS).\n\nDi umur 5,5 tahun, sekitar 2 dari 100 anak yang perkembangannya normal masih jinjit (Cleveland Clinic). Kebanyakan karena kebiasaan, dan selama tumbuh kembangnya sesuai umur, biasanya bukan masalah (Mayo Clinic).\n\nObrolin sama dokter kalau masih jinjit terus setelah 2 tahun. Lebih cepat lagi kalau betis atau tumitnya kaku, susah napak, atau dia sering jatuh.\n\nAnakmu pernah jalan jinjit?\n\nSumber: Mayo Clinic, AAOS OrthoInfo, Cleveland Clinic\n\n#jalanjinjit #anakbelajarjalan #tumbuhkembang #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "JALAN · 1-3 TAHUN",
+      "big": "2",
+      "big_unit": "tahun",
+      "lines": [
+        "Jalan jinjit,",
+        "kapan perlu dicek?"
+      ],
+      "sub": "di bawah itu umumnya wajar →",
+      "sub_top": 680,
+      "qfirst": true,
+      "accent": 1,
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-jinjit-cover.png",
+      "art_check": "Toddler on tiptoe, arms out for balance."
+    },
+    {
+      "type": "ruler",
+      "title": "Baru belajar jalan, sering jinjit.",
+      "accent": "sering jinjit.",
+      "from": 1,
+      "to": 6,
+      "unit": "tahun",
+      "ticks": [
+        1,
+        2,
+        3,
+        5.5
+      ],
+      "bands": [
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Baru belajar jalan",
+          "sub": "jinjit umumnya wajar",
+          "tone": "sage"
+        },
+        {
+          "from": 2,
+          "to": 6,
+          "label": "Masih jinjit terus",
+          "sub": "obrolin sama dokter",
+          "tone": "sun"
+        }
+      ],
+      "pins": [
+        {
+          "at": 5.5,
+          "label": "2 dari 100",
+          "sub": "masih jinjit di 5,5 tahun"
+        }
+      ],
+      "source": "Sumber: AAOS, Mayo Clinic, Cleveland Clinic"
+    },
+    {
+      "type": "split",
+      "title": "Wajar, atau perlu dicek?",
+      "left": {
+        "label": "Biasanya wajar",
+        "items": [
+          "Baru mulai jalan",
+          "Bisa napak kalau diminta",
+          "Perkembangan lain sesuai umur"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter",
+        "items": [
+          "Masih jinjit terus setelah 2 tahun",
+          "Betis atau tumit kaku, susah napak",
+          "Sering jatuh"
+        ]
+      },
+      "note": "Kebanyakan karena kebiasaan."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 05: anak tidur berapa jam sehari?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: Mayo Clinic, Toe walking in children. AAOS OrthoInfo, Toe Walking. Cleveland Clinic, Toe Walking.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAOS OrthoInfo: toe walking common in children learning to walk. after age 2 most outgrow it. most young toe walkers can walk flat-footed when asked.",
+    "Mayo Clinic: still toe walking after 2, talk to the doctor. sooner with tight leg muscles, stiff Achilles tendon or lack of coordination. mostly habit, not a concern if growing and developing as expected.",
+    "Cleveland Clinic: at age 5.5, 2% of typically developing children still toe walk."
+  ]
+}

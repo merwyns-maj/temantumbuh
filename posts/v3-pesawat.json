@@ -1,0 +1,104 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2026-12-24T19:00:00+07:00",
+  "tebar_post": null,
+  "tiktok_title": "Bayi boleh naik pesawat umur berapa? Paling cepat 7 hari, idealnya 2-3 bulan",
+  "first_comment": "Anakmu pertama kali naik pesawat umur berapa? 👇",
+  "caption": "Libur akhir tahun mau terbang bawa bayi? Umumnya bayi sehat boleh naik pesawat mulai umur 7 hari (AAP). Garuda dan Citilink juga nggak nyaranin bayi di bawah 7 hari.\n\nTapi idealnya tunggu sampai 2-3 bulan, karena bandara dan pesawat yang ramai bikin bayi kecil lebih gampang ketularan sakit (AAP). Bayi prematur atau punya masalah jantung dan paru, tanya dokter dulu.\n\nBiar telinganya nggak sakit, susui atau kasih minum pas pesawat naik dan mau turun (Mayo Clinic). Aturan tiap maskapai beda, cek lagi sebelum beli tiket.\n\nAnakmu pertama kali naik pesawat umur berapa?\n\nSumber: AAP HealthyChildren (Flying with Baby, tips liburan), Mayo Clinic, aturan maskapai\n\n#bayinaikpesawat #liburanbawabayi #nataru #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "NAIK PESAWAT · 0-6 BULAN",
+      "big": "7",
+      "big_unit": "hari",
+      "lines": [
+        "Naik pesawat,",
+        "bayi umur berapa?"
+      ],
+      "sub": "Itu paling cepat. Idealnya nanti dulu →",
+      "sub_top": 680,
+      "qfirst": true,
+      "accent": 1,
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-pesawat-cover.png",
+      "art_check": "No baby on a lap (AAP advises against lap travel). Baby only seen through a window."
+    },
+    {
+      "type": "ruler",
+      "title": "Boleh dari 7 hari, idealnya 2-3 bulan.",
+      "accent": "idealnya 2-3 bulan.",
+      "from": 0,
+      "to": 6,
+      "unit": "bulan",
+      "ticks": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "bands": [
+        {
+          "from": 0,
+          "to": 0.25,
+          "label": "Di bawah 7 hari",
+          "sub": "nggak disarankan",
+          "tone": "terra"
+        },
+        {
+          "from": 0.25,
+          "to": 2,
+          "label": "7 hari sampai 2 bulan",
+          "sub": "boleh, rawan ketularan",
+          "tone": "sun"
+        },
+        {
+          "from": 2,
+          "to": 6,
+          "label": "2-3 bulan ke atas",
+          "sub": "saran AAP",
+          "tone": "sage"
+        }
+      ],
+      "source": "Sumber: AAP HealthyChildren, Garuda dan Citilink"
+    },
+    {
+      "type": "split",
+      "title": "Biar terbangnya lebih tenang",
+      "left": {
+        "label": "Pas terbang",
+        "items": [
+          "Susui atau kasih minum pas naik dan mau turun",
+          "Pilih jam terbang pas jam tidurnya",
+          "Kalau bisa, pakai car seat di kursi sendiri"
+        ]
+      },
+      "right": {
+        "label": "Tanya dokter dulu",
+        "items": [
+          "Bayi lahir prematur",
+          "Punya masalah jantung atau paru",
+          "Maskapai minta surat sehat"
+        ]
+      },
+      "note": "Aturan tiap maskapai beda, cek sebelum beli tiket."
+    },
+    {
+      "type": "close_v3",
+      "when": "MINGGU MALAM",
+      "next": "Tepuk tangan dan dadah, umur berapa normalnya?",
+      "pill": "SIMPAN SEBELUM BELI TIKET",
+      "source": "Sumber: AAP HealthyChildren, Flying with Baby dan tips perjalanan liburan. Mayo Clinic, Air travel with infant. Aturan Garuda Indonesia dan Citilink.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP HealthyChildren Flying with Baby: generally safe to fly when newborn is at least 7 days old. ideally wait until 2 to 3 months. crowded airports raise infection risk. lap is not recommended, car seat on own seat.",
+    "AAP holiday travel tips: infants under 2 months especially vulnerable, most pediatricians do not recommend travel before then.",
+    "Mayo Clinic: offer breast, bottle or pacifier during takeoff and start of landing. infants with heart or lung problems need clearance. premature babies check first.",
+    "Garuda Indonesia and Citilink: babies under 7 days not recommended (theAsianparent, Popmama summaries of airline rules)."
+  ]
+}
