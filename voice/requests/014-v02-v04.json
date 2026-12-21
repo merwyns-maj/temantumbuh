@@ -1,0 +1,13 @@
+[
+ {"type": "tts",
+  "text": "[warmly] Selamat Hari Ibu. Kerja ibu yang paling berat itu yang nggak kelihatan. Stok popok. Jadwal imunisasi. Baju yang udah kekecilan. Menu seminggu. [laughs softly] Pak, hadiah yang paling kerasa: ambil satu urusan, pegang sampai beres, tanpa diingetin.",
+  "voice_id": "wwJyGJhlbQfNmPt9DbbT", "out": "v04-ibu-melati.mp3", "model_id": "eleven_v4", "language_code": "id", "timestamps": true},
+ {"type": "tts",
+  "text": "[serious] Mudik bawa bayi naik mobil? Jangan dipangku. [warmly] Kata AAP, bayi duduk di car seat yang menghadap ke belakang, di kursi belakang. Berhenti rutin, banyak panduan pakai patokan dua jam. Keluarin, susui, ganti popok. [softly] Kalau kepalanya jatuh ke depan, berhenti dan betulin.",
+  "voice_id": "wwJyGJhlbQfNmPt9DbbT", "out": "v02-mudik-melati.mp3", "model_id": "eleven_v4", "language_code": "id", "timestamps": true},
+ {"type": "tts",
+  "text": "[curious] Lingkar kepala bayi naik sekitar sebelas senti di tahun pertama. Dari tiga puluh empat waktu lahir, jadi empat puluh lima sampai empat puluh enam di umur satu tahun. Tahun kedua cuma nambah sekitar dua senti. [warmly] Angkanya beda tiap anak. Yang dilihat dokter itu garisnya di grafik buku KIA. Keluar batas atau mendatar? Tanya dokter anak.",
+  "voice_id": "wwJyGJhlbQfNmPt9DbbT", "out": "v03-lingkar-melati.mp3", "model_id": "eleven_v4", "language_code": "id", "timestamps": true},
+ {"type": "music", "text": "Warm tender acoustic instrumental, soft piano and nylon guitar, gentle and heartfelt like a thank-you note to a mother, 85 bpm, no vocals, light enough to sit under a voiceover", "seconds": 24, "out": "v04-bed.mp3"},
+ {"type": "music", "text": "Light cheerful road-trip instrumental for families, soft ukulele, gentle shaker and glockenspiel, calm and safe, 100 bpm, no vocals, light enough to sit under a voiceover", "seconds": 24, "out": "v02-bed.mp3"}
+]
