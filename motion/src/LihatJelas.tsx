@@ -62,7 +62,7 @@ const EGG_SH = 'M55.0,-70.0 C70,-50 93.8,-15.0 95.0,10.0 C96.2,35.0 71.2,67.3 62
 const ONESIE = 'M0.0,80.0 C20.7,80.0 47.3,90.0 62.0,105.0 C76.7,120.0 98.3,158.3 88.0,170.0 C77.7,181.7 29.3,175.0 0.0,175.0 C-29.3,175.0 -77.7,181.7 -88.0,170.0 C-98.3,158.3 -76.7,120.0 -62.0,105.0 C-47.3,90.0 -20.7,80.0 0.0,80.0 Z';
 
 // A baby face whose pupils can be moved: look (-1..1) and cross (0..1 makes them meet in the middle).
-const BabyFace: React.FC<{size: number; look?: number; cross?: number; happy?: number}> = ({size, look = 0, cross = 0, happy = 1}) => {
+export const BabyFace: React.FC<{size: number; look?: number; cross?: number; happy?: number}> = ({size, look = 0, cross = 0, happy = 1}) => {
   const eye = (side: -1 | 1) => {
     const ex = side * 38, ey = 8;
     const px = ex + look * 8 - side * cross * 12;
@@ -95,7 +95,7 @@ const HIJAB_P = 'M0.0,-128.0 C30.7,-128.0 73.3,-104.7 92.0,-80.0 C110.7,-55.3 11
 const FACE_P = 'M0.0,-82.0 C22.0,-82.0 53.3,-66.0 66.0,-50.0 C78.7,-34.0 78.7,-6.7 76.0,14.0 C73.3,34.7 62.7,61.0 50.0,74.0 C37.3,87.0 16.7,92.0 0.0,92.0 C-16.7,92.0 -37.3,87.0 -50.0,74.0 C-62.7,61.0 -73.3,34.7 -76.0,14.0 C-78.7,-6.7 -78.7,-34.0 -66.0,-50.0 C-53.3,-66.0 -22.0,-82.0 0.0,-82.0 Z';
 
 // Mama in a terracotta hijab, eyes softly closed and smiling (matches the ibu-hijab stickers).
-const MamaFace: React.FC<{size: number}> = ({size}) => (
+export const MamaFace: React.FC<{size: number}> = ({size}) => (
   <svg width={size} height={size} viewBox="-130 -140 260 280">
     <path d={HIJAB_P} fill="#D46F4F" stroke={INK} strokeWidth={5} />
     <path d="M60 -96 Q98 -50 100 30 Q90 -40 50 -92 Z" fill="#BD5C3E" />
