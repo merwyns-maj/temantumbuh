@@ -1432,12 +1432,42 @@
   },
   {
    "date": "2026-12-22",
+   "slot": "07:00",
+   "slug": "v04-hari-ibu-video",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "format": "video",
+   "tebar_post": "7f6ce47b",
+   "video": "reels/dec21/"
+  },
+  {
+   "date": "2026-12-22",
    "slot": "19:00",
    "slug": "v3-ibu",
    "status": "dijadwalkan",
    "design": "v3",
    "tebar_post": "9a169d46",
    "note": "Music added (6954075337395292162) so the photo post is not rejected."
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "12:00",
+   "slug": "v02-mudik-video",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "format": "video",
+   "tebar_post": "83e1c71b",
+   "video": "reels/dec21/"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "19:00",
+   "slug": "v03-lingkar-kepala-video",
+   "status": "dijadwalkan",
+   "design": "v3",
+   "format": "video",
+   "tebar_post": "9e248d0c",
+   "video": "reels/dec21/"
   }
  ],
  "backlog": [
