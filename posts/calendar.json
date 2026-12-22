@@ -1407,10 +1407,11 @@
    "date": "2026-12-22",
    "slot": "12:00",
    "slug": "v3-mudik",
-   "status": "dijadwalkan",
+   "status": "terbit",
    "design": "v3",
    "tebar_post": "1ea1498b",
-   "note": "Failed 19 and 20 Dec (TikTok 40002, auto_add_music on). Rescheduled 22 Dec 12:00 with a fixed music id and shorter title."
+   "note": "Failed 19 and 20 Dec (TikTok 40002 with auto_add_music). Published 22 Dec 12:00 with a fixed music id.",
+   "permalink": "https://www.tiktok.com/@temantumbuhid/video/7721990599179652372"
   },
   {
    "date": "2026-12-19",
