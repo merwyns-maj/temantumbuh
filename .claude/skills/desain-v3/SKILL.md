@@ -32,7 +32,19 @@ The answer is drawn, not listed. Pick one device:
 | Normal vs cek dokter split | red flags | kapan ke dokter |
 | Decoder card | labels and codes | gelar dokter, kode KIA |
 
-Tables are allowed only as the screenshot slide at the end of a depth post, never as slide 2.
+Tables are allowed only as the screenshot slide at the end of a depth post, never as slide 2. The one exception is a sheet post (below).
+
+### Sheet post (Test H, see `pola-hit`)
+
+A daily routine for one age is a page parents zoom into and save, so it may be dense.
+- The sheet is slide 1 or slide 2, one page, with the age as the biggest text and one drawing per block.
+- 6 or 7 blocks (parts of the day), at most 2 short lines each. Every line readable on a phone at full size. A plain text table does not count.
+- Reading order is obvious: time, drawing, what happens. No paragraphs.
+- Then one "kapan cek" or safety slide, and the normal closing card with source and disclaimer.
+
+### Give them something to look for
+
+Views on our carousels rise with time on the post (`pola-hit`, section 1). On slide 2, the parent should be able to find their own child: age marks, amounts by age, or a normal vs cek dokter split. If slide 2 can be read in two seconds, add the comparison, not more text.
 
 ## Length
 

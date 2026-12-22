@@ -29,6 +29,7 @@ Read with `get_page_text`, not screenshots.
 
 - **other_pct above about 10%** usually means Promote traffic. Mark the row `promoted` and leave it out of follows-per-1k comparisons.
 - **drop_at_s = 0:01 on a video**: weak opening frame (see `video-pendek`).
+- **avg_watch_s on carousels** is the first number to read. Under 8 s: the cover or slide 2 gave nothing to stay for. 16 s or more: study it, because 5 of our 8 posts over 5K views are there (22 Dec 2026).
 - **High views, low saves**: cold audience; the topic was broad but the answer wasn't worth keeping.
 - **Search queries** are topic ideas in the parents' own words. Copy any query above 2% into `backlog/search-queries.md`.
 - Account Followers tab: watch the "Others" location share (21.9% on 14 Dec). If it keeps rising, ask Merwyn whether Promote ran with an automatic audience.

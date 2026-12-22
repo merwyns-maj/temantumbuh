@@ -9,5 +9,5 @@ You choose topics; you never write slides.
 2. Gather candidates: search queries logged by `baca-studio`, repeat questions in comments (Tebar `list_comments`, or the comment gate log), and the milestone families in pola-hit section 3.
 3. Drop anything covered in the last 6 weeks (check `posts/calendar.json`).
 4. Score each with the pola-hit rubric. Keep 35+ only.
-5. Write `backlog/topics-YYYY-WW.md`: rank, cover question, the number or range it will answer, the source to check, visual device (desain-v3), affiliate fit (yes/no and why), score.
+5. Write `backlog/topics-YYYY-WW.md`: rank, cover question, the number or range it will answer, the source to check, visual device (desain-v3), what the parent will look for or compare on the post (pola-hit section 1), the worry behind the question, affiliate fit (yes/no and why), score.
 Never state a fact as settled; the writer and cek-fakta verify.
