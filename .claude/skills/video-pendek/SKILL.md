@@ -27,7 +27,7 @@ All 5 voiced videos (ASIP ml, alergi, urutan gigi, main di lantai, pasta gigi) l
 From 8 Bicarasikecil videos with 59K to 2.6M views, all 43 to 111 s long:
 - **The first line is a parent's question plus the worry behind it**, in their words: "is swallowing it dangerous?", "is the back strong enough yet?" The answer follows at once.
 - **A count is promised early** ("5 fakta"), so there is a reason to stay.
-- **A real doctor's face** speaks to the camera, with a soft song low underneath. We are faceless, so don't expect the same result, and never write or voice a script as if we were a doctor.
+- **A real doctor's face** is on the covers, talking to the camera. The tracks named on the posts are mostly well-known love songs (titles read, not listened to). We are faceless, so don't expect the same result, and never write or voice a script as if we were a doctor.
 
 Socialinsider's study of 8 million brand videos (Jan to Jun 2026) also found higher median views above 60 s (7,200 or more) than at 15 to 30 s (1,000). It is a correlation on brand accounts.
 
