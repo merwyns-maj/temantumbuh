@@ -11,9 +11,16 @@ Read with `design/tokens.json` (colours stay) and the prototype in `design/v3/` 
 
 `design/v3/grid-14dec.png` shows the last 12 covers on the profile grid: same cream ground, same logo row, same chips, same layout. In the feed TikTok also avoids showing similar items back to back, and a viewer who has seen our look once scrolls past it. Swipe-through is the other leak: the Gelar dokter post lost about 70% of viewers between slide 1 and 2, and our body slides are mostly text tables, which Merwyn rightly calls "AI slop".
 
+## What the new look did (checked 23 Dec 2026)
+
+The first 11 v3 carousels got a median of 242 views and no hit. The 13 carousels before them (1 to 14 Dec) got 567 with two hits, partly while Promote was running. People who saw v3 posts stayed about as long as before (10 s against 9 s) and finished about as often (20% against 22%), so there is no sign that the look keeps people longer. Seven of the 11 were advice topics, so this doesn't prove the look is worse either.
+
+In a blind test, picture scores (stop, universal, swipe) had no useful link with views (rank correlation 0.06), and the v3 covers scored above the old ones. **So design is for being readable and clear. Reach comes from the topic.** Don't spend a second round on a cover's look to chase views: fix what is unclear, then move on.
+
 ## Cover (slide 1)
 
-- **The number or age is the biggest thing on the slide.** One number, very big (e.g. "18 bulan"), then the question in 2 lines max.
+- **One message, readable in a second.** By default the reassuring answer ("Nggak merangkak? Bisa normal.") in 2 to 3 short lines, with the age or number very big when it is the point. See "Cover line" in `pola-hit`.
+- **Never a number that needs explaining.** "+11 cm" and "-2 sampai +1 SD" mean nothing until slide 2. Use the child's age, or the amount a parent already measures.
 - **No logo row, no series pill, no kicker chips on the cover.** Brand goes in one small line in the bottom-left; the series number (#PatokanUmur 07) in the bottom-right.
 - **Rotate the ground colour by series** so the grid alternates: Malam (night) for tumbuh kembang, sun/yellow for MPASI, blush for ASI and the mother, krem only for safety. Never 3 krem covers in a row.
 - **The illustration shows the answer or the moment**, large (at least 35% of the slide), and Tunas or the child reacts to the question.
@@ -34,7 +41,7 @@ The answer is drawn, not listed. Pick one device:
 
 Tables are allowed only as the screenshot slide at the end of a depth post, never as slide 2. The one exception is a sheet post (below).
 
-### Sheet post (Test H, see `pola-hit`)
+### Sheet post (Test J, see `pola-hit`)
 
 A daily routine for one age is a page parents zoom into and save, so it may be dense.
 - The sheet is slide 1 or slide 2, one page, with the age as the biggest text and one drawing per block.
