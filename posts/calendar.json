@@ -1533,7 +1533,7 @@
   {
    "date": "2027-01-02",
    "slot": "19:00",
-   "slug": "v3-tantrum",
+   "slug": "v3-isap-jempol",
    "status": "draft",
    "design": "v3",
    "tebar_post": null
@@ -1613,7 +1613,7 @@
   {
    "date": "2027-01-19",
    "slot": "19:00",
-   "slug": "v3-belum-jalan",
+   "slug": "v3-tantrum",
    "status": "draft",
    "design": "v3",
    "tebar_post": null
@@ -1661,7 +1661,7 @@
   {
    "date": "2027-01-27",
    "slot": "19:00",
-   "slug": "v3-ngeden",
+   "slug": "v3-ingus",
    "status": "draft",
    "design": "v3",
    "tebar_post": null

@@ -114,7 +114,7 @@
     {
       "type": "close_v3",
       "when": "BESOK MALAM",
-      "next": "Bayi ngeden sampai merah. Sembelit bukan?",
+      "next": "Ingus hijau itu tandanya apa?",
       "pill": "SIMPAN BUAT CEK NANTI",
       "source": "Sumber: American Dental Association, Primary Tooth Development. MSD Manual, Tooth Eruption Times. AAP, IDAI, Kemenkes.",
       "disclaimer": true

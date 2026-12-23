@@ -87,6 +87,34 @@ def tantrum():
     return svg_doc(WD, H, out, PINK_BG)
 
 
+def isap_jempol():
+    cx, by, s = 640, 1125, 2.7
+    hy, r = by - 268 * s, 80 * s
+    out = floor(760, '#F1CDBF') + baby_sitting(cx, by, s, CREAM, '#E6D9C6', mood='tenang', arms='lap')
+    out += tube([(cx + 150, hy + 330), (cx + 262, hy + 380), (cx + 152, hy + 236)], 92, CREAM, 2.2)     # one arm up to the mouth
+    out += ellipse(cx, hy + 58, 15, 10, SKIN_SH, 1.4)                                                   # nose, so the thumb reads as in the mouth
+    out += ellipse(cx, hy + 118, 34, 27, '#C96A5B', 1.8)                                                # lips closed around the thumb
+    out += tube([(cx + 66, hy + 160), (cx + 38, hy + 138), (cx + 8, hy + 118)], 36, SKIN, 2.0)          # the thumb
+    out += blob([(cx + 42, hy + 162), (cx + 100, hy + 138), (cx + 164, hy + 166), (cx + 170, hy + 226), (cx + 112, hy + 254), (cx + 48, hy + 226)], SKIN, 2.2)
+    out += line([(cx + 96, hy + 188), (cx + 140, hy + 186)], 1, 7) + line([(cx + 92, hy + 216), (cx + 136, hy + 216)], 1, 7)
+    return svg_doc(WD, H, out, PINK_BG)
+
+
+def ingus():
+    cx, cy, r = 600, 470, 340
+    out = baby_head(cx, cy, r, 2.0, mood='tenang')
+    out += ellipse(cx, cy + 62, 34, 24, SKIN_SH, 1.6)                                                   # nose
+    out += blob([(cx + 8, cy + 78), (cx + 30, cy + 78), (cx + 40, cy + 124), (cx + 20, cy + 142), (cx, cy + 124)], '#A9C66B', 1.4)
+    out += blob([(1010, 560), (1090, 470), (1170, 540), (1260, 500), (1290, 640), (1210, 760), (1080, 770), (1000, 680)], WHITE, 1.6) + line([(1090, 560), (1130, 640), (1110, 720)], 1, 6, '#CFC4B4') + line([(1200, 580), (1190, 680)], 1, 6, '#CFC4B4')
+    return svg_doc(WD, H, out, SUN_BG)
+
+
+def tissue(col, bg):
+    out = blob([(70, 150), (190, 80), (300, 110), (410, 90), (430, 250), (390, 400), (240, 420), (90, 390), (50, 270)], WHITE, 1.6)
+    out += line([(120, 180), (160, 240)], 1, 6, '#DDD3C5') + line([(370, 160), (340, 220)], 1, 6, '#DDD3C5')
+    return panel(out + blob([(160, 250), (220, 205), (300, 225), (330, 285), (270, 335), (185, 320)], col, 1.2) + ellipse(225, 255, 18, 11, WHITE, outline=False), bg)
+
+
 def napas():
     out = cot() + lying(600, 446, 1.35, SAGE, SAGE_SH, 'tidur')
     out += f'<circle cx="715" cy="446" r="128" fill="none" stroke="{TERRA}" stroke-width="12" stroke-dasharray="28 20"/>'   # watch the chest
@@ -365,12 +393,13 @@ def pup_2():
     return panel(''.join(ellipse(x, y, 62, 56, '#8A5A36', 2) + ellipse(x - 18, y - 18, 14, 10, '#B07B50', outline=False) for x, y in ((160, 200), (300, 180), (220, 310), (350, 310))), PINK_BG)
 
 
-COVERS = {'tantrum': tantrum, 'napas': napas, 'gumoh': gumoh, 'ngeces': ngeces, 'logo-obat': logo_obat, 'nafsu-makan': nafsu_makan,
+COVERS = {'isap-jempol': isap_jempol, 'ingus': ingus, 'tantrum': tantrum, 'napas': napas, 'gumoh': gumoh, 'ngeces': ngeces, 'logo-obat': logo_obat, 'nafsu-makan': nafsu_makan,
           'coretan': coretan, 'pipis': pipis, 'bercak-biru': bercak, 'mata-juling': mata, 'belum-jalan': belum_jalan,
           'kode-plastik': kode_plastik, 'kaget': kaget, 'bcg': bcg, 'tinggi': tinggi, 'urutan-gigi': urutan_gigi, 'ngeden': ngeden,
           'omongan-jelas': omongan, 'main-sebelahan': main_sebelahan}
 PANELS = {'v3-coretan-1': coretan_1, 'v3-coretan-2': coretan_2, 'v3-coretan-3': coretan_3, 'v3-bercak-1': bercak_1, 'v3-bercak-2': bercak_2,
-          **{f'v3-bcg-{k + 1}': (lambda k=k: bcg_steps(k)) for k in range(4)}, 'v3-pup-1': pup_1, 'v3-pup-2': pup_2}
+          **{f'v3-bcg-{k + 1}': (lambda k=k: bcg_steps(k)) for k in range(4)}, 'v3-ingus-1': lambda: tissue('#D8ECF2', MINT_BG), 'v3-ingus-2': lambda: tissue('#B5C95A', SUN_BG), 'v3-ingus-3': lambda: tissue('#EDA6A0', PINK_BG),
+          'v3-pup-1': pup_1, 'v3-pup-2': pup_2}
 
 if __name__ == '__main__':
     out_dir = ROOT / 'design/svg/kit'

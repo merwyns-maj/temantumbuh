@@ -3,7 +3,7 @@
   "series": null,
   "job": "comment",
   "disclaimer": true,
-  "slot": "2027-01-02T19:00:00+07:00",
+  "slot": "2027-01-19T19:00:00+07:00",
   "tebar_post": null,
   "topic": {
     "kind": "normal",
@@ -36,7 +36,7 @@
       "art_top": 740,
       "art_path": "design/svg/kit/v3-tantrum-cover.png",
       "art_check": "Toddler sitting and crying, a broken banana beside. No adult scolding.",
-      "series_no": "#PatokanUmur 06"
+      "series_no": "#PatokanUmur 14"
     },
     {
       "type": "bars",
@@ -91,7 +91,7 @@
     {
       "type": "close_v3",
       "when": "BESOK MALAM",
-      "next": "#PatokanUmur 07: napas bayi, secepat apa yang masih wajar?",
+      "next": "Angka di bawah wadah makan anak itu kode apa?",
       "pill": "TULIS UMUR ANAKMU DI KOMENTAR",
       "source": "Sumber: AAP HealthyChildren, Temper Tantrums. StatPearls, Temper Tantrums. MSD Manual dan NHS, Temper Tantrums.",
       "disclaimer": true

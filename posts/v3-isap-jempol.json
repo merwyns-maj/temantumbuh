@@ -1,0 +1,119 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "comment",
+  "disclaimer": true,
+  "slot": "2027-01-02T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 43,
+    "scores": {
+      "universal": 8,
+      "number": 10,
+      "calming": 9,
+      "visual": 9,
+      "window": 7
+    }
+  },
+  "tiktok_title": "Anak isap jempol normal sampai umur berapa? Kebanyakan berhenti sendiri di 2-4 tahun",
+  "first_comment": "Anakmu tim jempol atau tim jari? 👇",
+  "caption": "Baru mau tidur, jempolnya udah masuk mulut. Buat bayi dan batita, itu wajar. Itu cara dia nenangin diri.\n\nKebanyakan anak berhenti sendiri di umur 2 sampai 4 tahun (CHOP, Cleveland Clinic). Kalau lewat umur itu isapannya masih kuat, bentuk mulut atau susunan giginya bisa kena (AAP).\n\nDiemin dulu aja, karena sering berhenti sendiri. Puji pas dia lagi nggak ngisap, kasih mainan biar tangannya sibuk. Nggak usah dimarahin atau diledekin.\n\nTanyain ke dokter gigi anak kalau susunan giginya atau langit-langit mulutnya kelihatan berubah, atau lewat 3 tahun isapannya masih kuat (AAPD).\n\nAnakmu umur berapa, masih isap jempol?\n\nSumber: AAP HealthyChildren, AAPD, CHOP, Cleveland Clinic\n\n#isapjempol #gigianak #balita #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "ISAP JEMPOL · 0-4 TAHUN",
+      "lines": [
+        "Isap jempol terus?",
+        "Umur 2 tahun,",
+        "masih wajar."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 112,
+      "sub": "Biasanya berhenti umur berapa? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-isap-jempol-cover.png",
+      "art_check": "Toddler sucking a thumb, calm face. No pacifier, no bottle.",
+      "series_no": "#PatokanUmur 06"
+    },
+    {
+      "type": "ruler",
+      "title": "Kebanyakan berhenti sendiri.",
+      "accent": "berhenti sendiri.",
+      "from": 0,
+      "to": 6,
+      "unit": "tahun",
+      "ticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "bands": [
+        {
+          "from": 0,
+          "to": 2,
+          "label": "Bayi sampai 2 tahun",
+          "sub": "wajar, cara dia nenangin diri",
+          "tone": "sage"
+        },
+        {
+          "from": 2,
+          "to": 4,
+          "label": "2 sampai 4 tahun",
+          "sub": "kebanyakan berhenti sendiri",
+          "tone": "sun"
+        },
+        {
+          "from": 3,
+          "to": 6,
+          "label": "Lewat 3 tahun masih kuat",
+          "sub": "tanya dokter gigi",
+          "tone": "terra"
+        }
+      ],
+      "note": "Lihat juga seberapa sering, lama, dan kuat isapannya.",
+      "source": "Sumber: AAP HealthyChildren, CHOP, AAPD"
+    },
+    {
+      "type": "split",
+      "title": "Diemin dulu, atau tanya dokter?",
+      "left": {
+        "label": "Di rumah",
+        "items": [
+          "Diemin dulu, sering berhenti sendiri",
+          "Puji pas dia lagi nggak ngisap",
+          "Kasih mainan biar tangannya sibuk"
+        ]
+      },
+      "right": {
+        "label": "Tanya dokter gigi",
+        "items": [
+          "Susunan giginya kelihatan berubah",
+          "Langit-langit mulutnya berubah",
+          "Lewat 3 tahun, isapannya masih kuat"
+        ]
+      },
+      "note": "Nggak usah dimarahin atau diledekin. Dia cuma lagi nenangin diri."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 07: napas bayi, secepat apa yang masih wajar?",
+      "pill": "TULIS UMUR ANAKMU DI KOMENTAR",
+      "source": "Sumber: AAP HealthyChildren, Pacifiers and Thumb Sucking. Children's Hospital of Philadelphia (CHOP), Thumb Sucking. AAPD, Parent FAQ. Cleveland Clinic.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP HealthyChildren, Pacifiers and Thumb Sucking: strong sucking beyond 2 to 4 years of age may affect mouth shape or tooth alignment. ignore the habit at first, praise, keep hands busy. no harsh words, teasing or punishment. talk to pediatrician or pediatric dentist if roof of mouth or teeth line-up changes. https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Pacifiers-and-Thumb-Sucking.aspx",
+    "CHOP, Thumb Sucking (citing AAPD): most children stop on their own between ages 2 and 4. https://www.chop.edu/conditions-diseases/thumb-sucking",
+    "AAPD, Parent FAQ: a dentist may step in when the habit goes on past age 3. https://www.aapd.org/resources/parent/faq/",
+    "Cleveland Clinic, Thumb Sucking: many kids stop on their own between ages 2 and 4. https://health.clevelandclinic.org/thumb-sucking"
+  ]
+}
