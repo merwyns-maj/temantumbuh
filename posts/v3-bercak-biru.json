@@ -4,7 +4,7 @@
   "job": "send",
   "disclaimer": true,
   "slot": "2027-01-15T19:00:00+07:00",
-  "tebar_post": null,
+  "tebar_post": "e0a24bb2-2595-49e2-910f-81f11294b6f4",
   "topic": {
     "kind": "meaning",
     "pola_hit": 42,

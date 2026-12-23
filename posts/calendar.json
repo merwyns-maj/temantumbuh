@@ -1534,185 +1534,208 @@
    "date": "2027-01-02",
    "slot": "19:00",
    "slug": "v3-isap-jempol",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "3bf308af",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-03",
    "slot": "19:00",
    "slug": "v3-napas",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "336c053f",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-06",
    "slot": "19:00",
    "slug": "v3-gumoh",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "daf62181",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-08",
    "slot": "19:00",
    "slug": "v3-ngeces",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "b85fdd1c",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-09",
    "slot": "19:00",
    "slug": "v3-mpasi-piring",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "c7a0c9b6",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-11",
    "slot": "19:00",
    "slug": "v3-logo-obat",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "2b9dbbcb",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-12",
    "slot": "19:00",
    "slug": "v3-nafsu-makan",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "6283fd23",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-13",
    "slot": "19:00",
    "slug": "v3-coretan",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "cc0e4605",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-14",
    "slot": "19:00",
    "slug": "v3-pipis",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "17c5ec1d",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-15",
    "slot": "19:00",
    "slug": "v3-bercak-biru",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "e0a24bb2",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-18",
    "slot": "19:00",
    "slug": "v3-mata-juling",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "f10d56a5",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-19",
    "slot": "19:00",
    "slug": "v3-tantrum",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "da3961fc",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-20",
    "slot": "19:00",
    "slug": "v3-kode-plastik",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "8172a07e",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-21",
    "slot": "19:00",
    "slug": "v3-kaget",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "89d86eed",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-22",
    "slot": "19:00",
    "slug": "v3-bcg",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "0b14d438",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-23",
    "slot": "19:00",
    "slug": "v3-mpasi-jadwal",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "44989d5b",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-25",
    "slot": "19:00",
    "slug": "v3-tinggi",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "98e4f82c",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-26",
    "slot": "19:00",
    "slug": "v3-urutan-gigi",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "ce4bf27d",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-27",
    "slot": "19:00",
    "slug": "v3-ingus",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "4a768b23",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-28",
    "slot": "19:00",
    "slug": "v3-omongan-jelas",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "4c3175bb",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-29",
    "slot": "19:00",
    "slug": "v3-main-sebelahan",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "a9ce0a97",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-01-30",
    "slot": "19:00",
    "slug": "v3-mpasi-asi",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "1705a6a4",
+   "approved": "Merwyn, 24 Dec (project thread)"
   },
   {
    "date": "2027-02-06",
    "slot": "19:00",
    "slug": "v3-gtm",
-   "status": "draft",
+   "status": "terjadwal",
    "design": "v3",
-   "tebar_post": null
+   "tebar_post": "8e1606d0",
+   "approved": "Merwyn, 24 Dec (project thread)"
   }
  ],
  "backlog": [
