@@ -10,6 +10,12 @@ Spec: "design": "v3", "slides": [...] with these types:
   ruler     {title, accent, from, to, unit, bands:[{from,to,label,sub,tone}], pins:[{at,label,sub}], note, source}
   split     {title, left:{label,items[]}, right:{label,items[]}, note?}
   close_v3  {next, question, source, pill, disclaimer: true}
+  game      {level, title, say, trains?, art_path, art_h?, ground?}  play it on the slide; Tunas says the exact line
+  sheet     {title, how, art_path, art_h?}      white page that also works as a screenshot or print
+  chat      {title, bubbles:[{who: kamu|anak, text, tag?}], note?}
+  asks      {title, rows:[{age, how, say, tone, art_path?}], note?, source?}
+  panels    {title, rows:[{art_path, head, verdict, tone, line}], note?, source?}  picture + verdict per row (boleh / hindari)
+  close_v3 also takes answers:{label, art_path} (game answers above the next-post line)
 Grounds: malam | sun | blush | krem.  Tones: sage | terra | sun | sky.
 Text never goes in the bottom 120 px; the brand line sits just above it.
 """
@@ -136,6 +142,20 @@ def split(sl, n, total):
 def close(sl, n, total):
     disc = 'Konten edukasi umum. Untuk kondisi khusus, konsultasikan dengan dokter anak.' if sl.get('disclaimer') else ''
     mascot = (ROOT / 'design/svg/tt-avatar.svg').as_uri()
+    if sl.get('answers') or sl.get('ask'):
+        a = sl.get('answers')
+        top = (f'<div style="position:absolute;left:72px;top:90px;font:600 60px Fredoka">{E(a["label"])}</div>'
+               f'<img src="{(ROOT / a["art_path"]).as_uri()}" style="position:absolute;left:72px;width:936px;top:180px;border-radius:36px">') if a else (
+               f'<img src="{mascot}" style="position:absolute;left:72px;top:90px;height:130px">'
+               f'<div style="position:absolute;left:72px;right:180px;top:250px;font:600 84px/1.1 Fredoka">{E(sl["ask"])}</div>')
+        return f"""<div class="s" style="background:{tok('night')};color:{tok('surface-100')}">
+<div class="pg" style="color:{tok('dot-inactive')}">{n}/{total}</div>{top}
+<div style="position:absolute;left:72px;top:590px;background:{tok('terra-deep')};color:#fff;font:800 44px Nunito;padding:24px 46px;border-radius:50px">{E(sl['pill'])}</div>
+<div style="position:absolute;left:72px;right:180px;top:740px;border-top:4px dashed {tok('dot-inactive')};padding-top:36px">
+<div style="font:800 32px Nunito;color:{tok('sun')};letter-spacing:2px">{E(sl.get('when', 'SERI BERIKUTNYA'))}</div>
+<div style="font:600 66px/1.1 Fredoka;margin-top:14px">{E(sl['next'])}</div></div>
+<div style="position:absolute;left:72px;right:180px;top:1080px;font:700 26px/1.4 Nunito;color:{tok('dot-inactive')}">{E(sl['source'])}<br>{disc}</div>
+{brand(dark=True)}</div>"""
     return f"""<div class="s" style="background:{tok('night')};color:{tok('surface-100')}">
 <div class="pg" style="color:{tok('dot-inactive')}">{n}/{total}</div>
 <img src="{mascot}" style="position:absolute;left:72px;top:120px;height:130px">
@@ -211,6 +231,85 @@ def artslide(sl, n, total):
 {note}{src}{brand()}</div>"""
 
 
+def tunas_say(text, top, mood='halo', label='BILANG GINI'):
+    img = (ROOT / f'design/svg/tunas/tunas-{mood}.svg').as_uri()
+    return (f'<div style="position:absolute;left:72px;right:190px;top:{top}px;display:flex;gap:22px;align-items:center">'
+            f'<img src="{img}" style="height:170px;flex:0 0 auto">'
+            f'<div style="flex:1;background:{tok("surface-card")};border:4px solid {tok("ink")};border-radius:34px;padding:20px 28px">'
+            f'<div style="font:800 26px Nunito;color:{tok("terra-deep")};letter-spacing:1px">{E(label)}</div>'
+            f'<div style="font:600 44px/1.15 Fredoka;color:{tok("ink")}">{E(text)}</div></div></div>')
+
+
+def game(sl, n, total):
+    g = GROUNDS[sl.get('ground', 'krem')][0]
+    trains = f'<div class="src" style="position:absolute;left:72px;right:190px;top:1258px;font-size:28px;color:{tok("ink")}">{E(sl["trains"])}</div>' if sl.get('trains') else ''
+    return f"""<div class="s" style="background:{g}">
+<div class="pg" style="color:{tok('ink')}">{n}/{total}</div>
+<div style="position:absolute;left:72px;top:84px;background:{tok('night')};color:#fff;font:800 32px Nunito;padding:12px 28px;border-radius:34px">{E(sl['level'])}</div>
+<h2 style="position:absolute;left:72px;right:72px;top:166px">{E(sl['title'])}</h2>
+<div style="position:absolute;left:72px;right:190px;top:{sl.get('art_top', 335)}px;height:{sl.get('art_h', 720)}px;background:{tok('surface-card')};border-radius:48px;overflow:hidden"><img src="{(ROOT / sl['art_path']).as_uri()}" style="width:100%;height:100%;object-fit:contain"></div>
+{tunas_say(sl['say'], sl.get('say_top', 1072), sl.get('mood', 'halo'))}{trains}{brand()}</div>"""
+
+
+def worksheet(sl, n, total):
+    return f"""<div class="s" style="background:#fff">
+<div class="pg">{n}/{total}</div>
+<h2 style="position:absolute;left:72px;right:140px;top:84px">{E(sl['title'])}</h2>
+<div style="position:absolute;left:72px;right:140px;top:172px;font:700 34px Nunito;color:{tok('ink-muted')}">{E(sl['how'])}</div>
+<img src="{(ROOT / sl['art_path']).as_uri()}" style="position:absolute;left:72px;top:240px;height:{sl.get('art_h', 1060)}px">
+{brand()}</div>"""
+
+
+def chat(sl, n, total):
+    out = ''
+    for b in sl['bubbles']:
+        me = b['who'] == 'kamu'
+        tag = f'<div style="font:800 28px Nunito;color:{tok("terra-deep")};margin-bottom:6px">{E(b["tag"])}</div>' if b.get('tag') else ''
+        out += (f'<div style="align-self:{"flex-start" if me else "flex-end"};max-width:760px">{tag}'
+                f'<div style="background:{tok("surface-card") if me else tok("sun")};border:4px solid {tok("ink")};border-radius:36px;padding:22px 32px;font:600 46px/1.2 Fredoka;color:{tok("ink")}">{E(b["text"])}</div></div>')
+    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:1130px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    return f"""<div class="s" style="background:{tok('surface-100')}">
+<div class="pg">{n}/{total}</div>
+<h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
+<div style="position:absolute;left:72px;right:190px;top:310px;display:flex;flex-direction:column;gap:26px">{out}</div>
+{note}{brand()}</div>"""
+
+
+def asks(sl, n, total):
+    rows = ''
+    for r in sl['rows']:
+        fill, ink = TONES[r.get('tone', 'sage')]
+        pic = f'<img src="{(ROOT / r["art_path"]).as_uri()}" style="margin-left:auto;align-self:center;width:180px;height:180px;flex:0 0 auto">' if r.get('art_path') else ''
+        rows += (f'<div style="display:flex;min-height:220px;border-radius:36px;overflow:hidden;background:{tok("surface-card")}">'
+                 f'<div style="flex:0 0 150px;background:{fill};display:flex;flex-direction:column;align-items:center;justify-content:center;color:{tok("ink")}">'
+                 f'<div style="font:600 100px/1 Fredoka">{E(r["age"])}</div><div style="font:800 32px Nunito">tahun</div></div>'
+                 f'<div style="padding:26px 8px 26px 28px;align-self:center"><div style="font:800 34px Nunito;color:{ink}">{E(r["how"])}</div>'
+                 f'<div style="font:600 {46 if r.get("art_path") else 56}px/1.15 Fredoka;color:{tok("ink")};margin-top:8px">{E(r["say"])}</div></div>{pic}</div>')
+    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{sl.get("note_top", 1070)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    return f"""<div class="s" style="background:{tok('surface-100')}">
+<div class="pg">{n}/{total}</div>
+<h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
+<div style="position:absolute;left:72px;right:180px;top:310px;display:flex;flex-direction:column;gap:26px">{rows}</div>
+{note}<div class="src" style="position:absolute;left:72px;right:190px;top:1220px">{E(sl.get('source', ''))}</div>{brand()}</div>"""
+
+
+def panels(sl, n, total):
+    rows = ''
+    for r in sl['rows']:
+        bg, ink = {'sage': (tok('sage-tint'), tok('sage-ink')), 'terra': (tok('blush'), tok('terra-ink')), 'sun': ('#fbeac0', tok('seri-mpasi-ink'))}[r.get('tone', 'sage')]
+        rows += (f'<div style="display:flex;height:270px;border-radius:36px;overflow:hidden;background:{bg}">'
+                 f'<img src="{(ROOT / r["art_path"]).as_uri()}" style="width:270px;height:270px;flex:0 0 auto">'
+                 f'<div style="padding:0 28px;align-self:center"><div style="font:800 32px Nunito;color:{tok("ink")}">{E(r["head"])}</div>'
+                 f'<div style="font:600 56px/1.1 Fredoka;color:{ink};margin:2px 0 6px">{E(r["verdict"])}</div>'
+                 f'<div style="font:700 32px/1.25 Nunito;color:{tok("ink")}">{E(r["line"])}</div></div></div>')
+    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{sl.get("note_top", 1130)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    return f"""<div class="s" style="background:{tok('surface-100')}">
+<div class="pg">{n}/{total}</div>
+<h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
+<div style="position:absolute;left:72px;right:72px;top:{sl.get('top', 240)}px;display:flex;flex-direction:column;gap:24px">{rows}</div>
+{note}<div class="src" style="position:absolute;left:72px;right:190px;top:1235px">{E(sl.get('source', ''))}</div>{brand()}</div>"""
+
+
 def main(spec_path, out_dir=None):
     spec = json.load(open(spec_path))
     slug = Path(spec_path).stem
@@ -218,7 +317,7 @@ def main(spec_path, out_dir=None):
     slides = spec['slides']; total = len(slides); pages = []
     for i, sl in enumerate(slides, 1):
         t = sl['type']
-        body = {'cover_v3': lambda: cover(sl), 'ruler': lambda: ruler(sl, i, total), 'split': lambda: split(sl, i, total), 'cards': lambda: cards(sl, i, total), 'steps': lambda: steps(sl, i, total), 'bars': lambda: bars(sl, i, total), 'close_v3': lambda: close(sl, i, total), 'art': lambda: artslide(sl, i, total)}[t]()
+        body = {'cover_v3': lambda: cover(sl), 'ruler': lambda: ruler(sl, i, total), 'split': lambda: split(sl, i, total), 'cards': lambda: cards(sl, i, total), 'steps': lambda: steps(sl, i, total), 'bars': lambda: bars(sl, i, total), 'close_v3': lambda: close(sl, i, total), 'art': lambda: artslide(sl, i, total), 'game': lambda: game(sl, i, total), 'sheet': lambda: worksheet(sl, i, total), 'chat': lambda: chat(sl, i, total), 'asks': lambda: asks(sl, i, total), 'panels': lambda: panels(sl, i, total)}[t]()
         pages.append(body)
     from playwright.sync_api import sync_playwright
     paths = []
