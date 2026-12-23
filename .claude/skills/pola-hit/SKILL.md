@@ -5,7 +5,7 @@ description: Pick and shape TemanTumbuh topics with the hit pattern tested on 87
 
 # Pola hit (topic engine)
 
-Views on this account come from a few hits: 8 posts made 83% of all views to 23 Dec 2026, and the usual post gets 200 to 700. Topic choice can raise the chance of a hit. It does not raise the usual post.
+Views on this account come from a few hits: 8 posts made 83% of all views to 23 Dec 2026, and half of all carousels land between about 270 and 1,100. Topic choice can raise the chance of a hit. It does not raise the usual post.
 
 ## 1. The pattern (from our own hits)
 
@@ -69,7 +69,7 @@ Write a topic only if it passes the gate **and** scores 35 or more. Otherwise pa
 
 - Posts that passed both: 15, with 5 over 5K views (1 in 3). All others: 72, with 2.
 - The pattern was partly learned from these same posts, so expect less than 1 in 3 from new ones. Since the rule was written on 14 Dec, 4 passing posts have had 0 hits. That is too few to judge.
-- The score missed two hits (Gelar dokter and Gigi), and most passing posts still land at 200 to 700. A pass is a ticket, not a forecast. Plan at least 5 passing posts a week.
+- The score missed two hits (Gelar dokter and Gigi), and most passing posts still land under 1,100. A pass is a ticket, not a forecast. Plan at least 5 passing posts a week.
 - **Check:** after the next 16 passing carousels, without Promote: 3 or more over 5K, keep the rule. 0 or 1, drop it and start again. 2, run 8 more.
 
 ### Cover line
