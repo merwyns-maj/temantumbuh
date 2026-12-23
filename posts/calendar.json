@@ -1563,6 +1563,14 @@
    "tebar_post": null
   },
   {
+   "date": "2027-01-09",
+   "slot": "19:00",
+   "slug": "v3-mpasi-piring",
+   "status": "draft",
+   "design": "v3",
+   "tebar_post": null
+  },
+  {
    "date": "2027-01-11",
    "slot": "19:00",
    "slug": "v3-logo-obat",
@@ -1643,6 +1651,14 @@
    "tebar_post": null
   },
   {
+   "date": "2027-01-23",
+   "slot": "19:00",
+   "slug": "v3-mpasi-jadwal",
+   "status": "draft",
+   "design": "v3",
+   "tebar_post": null
+  },
+  {
    "date": "2027-01-25",
    "slot": "19:00",
    "slug": "v3-tinggi",
@@ -1678,6 +1694,14 @@
    "date": "2027-01-29",
    "slot": "19:00",
    "slug": "v3-main-sebelahan",
+   "status": "draft",
+   "design": "v3",
+   "tebar_post": null
+  },
+  {
+   "date": "2027-01-30",
+   "slot": "19:00",
+   "slug": "v3-mpasi-asi",
    "status": "draft",
    "design": "v3",
    "tebar_post": null

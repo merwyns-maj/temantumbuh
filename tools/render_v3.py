@@ -328,6 +328,46 @@ def panels(sl, n, total):
 {note}<div class="src" style="position:absolute;left:72px;right:190px;top:1235px">{E(sl.get('source', ''))}</div>{brand()}</div>"""
 
 
+def dayplan(sl, n, total):
+    """A day by the clock, one column per age. Cells: ASI, makan, camilan or empty."""
+    kinds = {'ASI': (TONES['sky'][0], tok('ink')), 'makan': (tok('terra-deep'), '#fff'), 'camilan': (tok('sun'), tok('ink'))}
+    cell = 'flex:1;height:66px;border-radius:20px;font:800 34px/66px Nunito;text-align:center'
+    rows = ('<div style="display:flex;gap:14px;margin-bottom:12px"><div style="flex:0 0 150px"></div>'
+            + ''.join(f'<div style="flex:1;text-align:center;font:600 40px Fredoka;color:{tok("ink")}">{E(a)}</div>' for a in sl['ages']) + '</div>')
+    for r in sl['rows']:
+        cells = ''
+        for k in r['do']:
+            bg, ink = kinds.get(k, (tok('surface-card'), tok('ink-muted')))
+            cells += f'<div style="{cell};background:{bg};color:{ink}">{E(k)}</div>'
+        rows += (f'<div style="display:flex;gap:14px;margin-bottom:10px"><div style="flex:0 0 150px;font:600 42px/66px Fredoka;color:{tok("ink")}">{E(r["at"])}</div>{cells}</div>')
+    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{sl.get("note_top", 1130)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    return f"""<div class="s" style="background:{tok('surface-100')}">
+<div class="pg">{n}/{total}</div>
+<h2 style="position:absolute;left:72px;right:140px;top:100px">{E(sl['title'])}</h2>
+<div style="position:absolute;left:72px;right:72px;top:205px">{rows}</div>
+{note}<div class="src" style="position:absolute;left:72px;right:190px;top:1240px">{E(sl.get('source', ''))}</div>{brand()}</div>"""
+
+
+def stack(sl, n, total):
+    """Two shares of a whole per age, stacked in one column each."""
+    H = 600
+    (la, ta), (lb, tb) = sl['parts']
+    cols = ''
+    for b in sl['bars']:
+        a = b['share']
+        seg = lambda v, tone, r: (f'<div style="height:{v / 100 * H}px;background:{TONES[tone][0]};border-radius:{r};display:flex;align-items:center;justify-content:center;font:600 64px Fredoka;color:{tok("ink")}">{v}%</div>')
+        cols += (f'<div style="flex:1">{seg(100 - a, tb, "28px 28px 0 0")}{seg(a, ta, "0 0 28px 28px")}'
+                 f'<div style="font:600 42px/1.1 Fredoka;color:{tok("ink")};margin-top:18px;text-align:center">{E(b["age"])}</div></div>')
+    key = ''.join(f'<div style="display:flex;align-items:center;gap:16px;font:800 38px Nunito;color:{tok("ink")}"><div style="width:44px;height:44px;border-radius:14px;background:{TONES[t][0]}"></div>{E(l)}</div>' for l, t in ((lb, tb), (la, ta)))
+    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{sl.get("note_top", 1090)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    return f"""<div class="s" style="background:{tok('surface-100')}">
+<div class="pg">{n}/{total}</div>
+<h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
+<div style="position:absolute;left:72px;top:285px;display:flex;gap:54px">{key}</div>
+<div style="position:absolute;left:72px;right:72px;top:375px;display:flex;gap:26px">{cols}</div>
+{note}<div class="src" style="position:absolute;left:72px;right:190px;top:1240px">{E(sl.get('source', ''))}</div>{brand()}</div>"""
+
+
 def main(spec_path, out_dir=None):
     spec = json.load(open(spec_path))
     slug = Path(spec_path).stem
@@ -335,7 +375,7 @@ def main(spec_path, out_dir=None):
     slides = spec['slides']; total = len(slides); pages = []
     for i, sl in enumerate(slides, 1):
         t = sl['type']
-        body = {'cover_v3': lambda: cover(sl), 'ruler': lambda: ruler(sl, i, total), 'split': lambda: split(sl, i, total), 'cards': lambda: cards(sl, i, total), 'steps': lambda: steps(sl, i, total), 'bars': lambda: bars(sl, i, total), 'close_v3': lambda: close(sl, i, total), 'art': lambda: artslide(sl, i, total), 'game': lambda: game(sl, i, total), 'sheet': lambda: worksheet(sl, i, total), 'chat': lambda: chat(sl, i, total), 'asks': lambda: asks(sl, i, total), 'panels': lambda: panels(sl, i, total)}[t]()
+        body = {'cover_v3': lambda: cover(sl), 'ruler': lambda: ruler(sl, i, total), 'split': lambda: split(sl, i, total), 'cards': lambda: cards(sl, i, total), 'steps': lambda: steps(sl, i, total), 'bars': lambda: bars(sl, i, total), 'close_v3': lambda: close(sl, i, total), 'art': lambda: artslide(sl, i, total), 'game': lambda: game(sl, i, total), 'sheet': lambda: worksheet(sl, i, total), 'chat': lambda: chat(sl, i, total), 'asks': lambda: asks(sl, i, total), 'panels': lambda: panels(sl, i, total), 'dayplan': lambda: dayplan(sl, i, total), 'stack': lambda: stack(sl, i, total)}[t]()
         pages.append(body)
     from playwright.sync_api import sync_playwright
     paths = []

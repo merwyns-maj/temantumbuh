@@ -1,0 +1,94 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-09T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 44,
+    "scores": {
+      "universal": 7,
+      "number": 10,
+      "calming": 9,
+      "visual": 10,
+      "window": 8
+    }
+  },
+  "tiktok_title": "Isi piring MPASI 6-8 bulan: sayurnya emang dikit, lauk hewaninya yang utama",
+  "first_comment": "Lauk andalan di rumahmu apa? 👇",
+  "caption": "Sayur di mangkuk bayimu cuma dikit? Emang segitu porsinya.\n\nContoh takaran Kemenkes buat 6-8 bulan: nasi 3 sendok makan, lauk hewani 1 telur atau ikan 40 gram, sayur 10 gram, santan 30 ml. Ini buat 1 sampai 2 kali makan.\n\nKenapa lauknya yang dibanyakin? Buku KIA bilang, protein hewani diprioritasin di MPASI. Sayur sama buah buat nambahin. Kata IDAI, zat besi dari lauk hewani juga lebih gampang diserap tubuh.\n\nBukan berarti sayurnya dihapus ya. WHO nyaranin sayur dan buah tetap ada tiap hari. Telur dan ikannya dimasak sampai matang. Kalau berat badannya nggak naik atau ada riwayat alergi, obrolin sama dokter anak.\n\nLauk apa yang paling dia suka?\n\nSumber: Kemenkes (Buku Resep Makanan Lokal 2023, Buku KIA 2024), IDAI, WHO\n\n#mpasi #mpasi6bulan #isipiringku #parentingindonesia #SeriMPASI",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "ISI PIRING · 6-23 BULAN",
+      "lines": [
+        "Sayur MPASI-nya",
+        "cuma dikit?",
+        "Emang segitu."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 112,
+      "sub": "Yang banyak apanya? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-mpasi-piring-cover.png",
+      "art_check": "Bowl from above: rice and egg fill it, small heap of carrot. No bottle.",
+      "series_no": "#SeriMPASI"
+    },
+    {
+      "type": "art",
+      "title": "Yang banyak: lauk sama nasi",
+      "art_path": "design/svg/kit/v3-mpasi-isi.png",
+      "note": "Buat 6-8 bulan, 1-2 kali makan. Dilumatin sampai kental.",
+      "note_top": 990,
+      "source": "Sumber: Kemenkes, Buku Resep Makanan Lokal (2023)"
+    },
+    {
+      "type": "panels",
+      "title": "Makin besar, naiknya dikit",
+      "rows": [
+        {
+          "art_path": "design/svg/kit/v3-mpasi-6.png",
+          "head": "6-8 bulan · lumat, kental",
+          "verdict": "Nasi 3 sdm, ikan 40 g",
+          "tone": "sun",
+          "line": "Sayur 10 gram"
+        },
+        {
+          "art_path": "design/svg/kit/v3-mpasi-9.png",
+          "head": "9-11 bulan · dicincang",
+          "verdict": "Nasi 4 sdm, ikan 50 g",
+          "tone": "terra",
+          "line": "Sayur 20 gram"
+        },
+        {
+          "art_path": "design/svg/kit/v3-mpasi-12.png",
+          "head": "12-23 bulan · menu keluarga",
+          "verdict": "Nasi 5 sdm, ikan 60 g",
+          "tone": "sage",
+          "line": "Sayur 20 gram"
+        }
+      ],
+      "note": "Buat 1-2 kali makan. Ikan bisa diganti telur.",
+      "note_top": 1115,
+      "source": "Sumber: Kemenkes, Buku Resep Makanan Lokal (2023)"
+    },
+    {
+      "type": "close_v3",
+      "when": "SABTU, 23 JANUARI",
+      "next": "Jam makan sama jam ASI, ngaturnya gimana?",
+      "pill": "SIMPAN BUAT BELANJA BESOK",
+      "source": "Sumber: Kemenkes, Buku Resep Makanan Lokal (2023), Buku KIA (2024). IDAI, Protein Hewani dalam MP-ASI. WHO, Complementary Feeding (2023).",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Kemenkes, Makanan Lokal Bayi, Balita dan Ibu Hamil: Buku Resep (2023), pages 10, 18, 26: nasi 3/4/5 sdm (30/45/55 g), ikan 40/50/60 g, telur 50/60/60 g, sayur 10/20/20 g, santan 30 ml. 'Porsi 1-2 kali makan'. 'Sayur dan Buah (ditambahkan)'. https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf",
+    "Kemenkes, Buku KIA 2024 p. 59: 'Pemberian protein hewani dalam MPASI diprioritaskan'. https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf",
+    "IDAI, Bukan Sekadar Kenyang: heme iron is easier to absorb. https://www.idai.or.id/artikel/seputar-kesehatan-anak/bukan-sekadar-kenyang-pentingnya-protein-hewani-dalam-mp-asi-untuk-cegah-stunting",
+    "WHO, Complementary feeding guideline 2023: 'Fruits and vegetables should be consumed daily'. https://ncbi.nlm.nih.gov/books/n/who373358/pdf"
+  ]
+}

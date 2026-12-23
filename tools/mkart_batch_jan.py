@@ -393,11 +393,89 @@ def pup_2():
     return panel(''.join(ellipse(x, y, 62, 56, '#8A5A36', 2) + ellipse(x - 18, y - 18, 14, 10, '#B07B50', outline=False) for x, y in ((160, 200), (300, 180), (220, 310), (350, 310))), PINK_BG)
 
 
-COVERS = {'isap-jempol': isap_jempol, 'ingus': ingus, 'tantrum': tantrum, 'napas': napas, 'gumoh': gumoh, 'ngeces': ngeces, 'logo-obat': logo_obat, 'nafsu-makan': nafsu_makan,
+def rice(cx, cy, w, h):
+    return blob([(cx - w / 2, cy + h * .1), (cx - w * .32, cy - h * .42), (cx, cy - h / 2), (cx + w * .34, cy - h * .4), (cx + w / 2, cy + h * .1), (cx + w * .28, cy + h / 2), (cx - w * .3, cy + h * .46)], '#FFF7E6', 1.4)
+
+
+def egg_half(cx, cy, r):
+    return ellipse(cx, cy, r, r * .82, WHITE, 1.4) + ellipse(cx, cy, r * .5, r * .44, MUSTARD, 1)
+
+
+def fish_bits(cx, cy, r):
+    return ''.join(blob([(x - r, y), (x - r * .3, y - r * .6), (x + r, y - r * .3), (x + r * .8, y + r * .5), (x - r * .5, y + r * .6)], '#EBC3A6', 1.2) for x, y in ((cx - r, cy - r * .4), (cx + r * .9, cy - r * .2), (cx, cy + r * .8)))
+
+
+def carrot_bits(cx, cy, r, n=5):
+    spots = [(0, 0), (1.9, .3), (-1.7, .6), (.9, 1.7), (-.8, -1.6), (2.4, -1.4), (-2.4, -1.0)]
+    return ''.join(rrect(cx + a * r - r * .7, cy + b * r - r * .7, r * 1.4, r * 1.4, r * .4, '#EE9A4D') for a, b in spots[:n])
+
+
+def mpasi_piring():
+    """Bowl from above: rice and egg fill it, a small heap of carrot."""
+    out = ellipse(620, 450, 400, 372, WHITE, 2.2) + ellipse(620, 450, 338, 312, '#F3ECE0', 1.2)
+    out += rice(500, 400, 380, 360) + egg_half(745, 330, 112) + egg_half(770, 520, 112)
+    out += carrot_bits(600, 640, 24, 5)
+    out += tube([(1090, 190), (1130, 560)], 34, SAGE_SH, 1.8) + ellipse(1082, 150, 58, 82, SAGE, 1.8, rot=-6)
+    return svg_doc(WD, H, out, SUN_BG)
+
+
+def mpasi_isi():
+    """The same bowl opened up into its four parts with labels."""
+    out = ''
+    for x, y, bg in ((24, 24, SUN_BG), (700, 24, PINK_BG), (24, 460, MINT_BG), (700, 460, '#F3ECE0')):
+        out += rrect(x, y, 652, 409, 44, bg, 0)
+    out += rice(190, 215, 240, 210) + egg_half(860, 160, 84) + fish_bits(870, 320, 44)
+    out += carrot_bits(180, 655, 24, 5)
+    out += blob([(790, 590), (960, 590), (940, 690), (875, 712), (810, 690)], WHITE, 1.6) + ellipse(875, 590, 85, 22, '#FFFDF8', 1.6) + tube([(945, 575), (1000, 500)], 15, SAGE_SH, 1.2)
+    for x, y, a, b, c in ((340, 150, 'Nasi', '3 sdm', '30 gram'), (1010, 150, 'Lauk hewani', '1 telur', 'atau ikan 40 gram'), (340, 590, 'Sayur', '10 gram', 'dikit aja'), (1030, 590, 'Lemak', '30 ml', 'santan')):
+        out += text(x, y, a, 44, anchor='start') + text(x, y + 84, b, 80, TERRA_SH, anchor='start') + text(x, y + 140, c, 40, anchor='start')
+    return svg_doc(WD, H, out, CREAM)
+
+
+def mini_bowl(rice_w, bits, col, veg):
+    out = ellipse(240, 240, 200, 188, WHITE, 1.8) + ellipse(240, 240, 164, 154, '#F3ECE0', 1)
+    out += rice(195, 225, rice_w, rice_w * .92) + fish_bits(320, 205, bits) + carrot_bits(262, 338, 13, veg)
+    return panel(out, col)
+
+
+def mpasi_jadwal():
+    cx, cy, r = 960, 380, 270
+    out = floor(780, '#E9DCC6')
+    out += ellipse(cx, cy, r, r, WHITE, 2.4) + ellipse(cx, cy, r - 34, r - 34, '#FFFDF8', 1)
+    for h in range(12):
+        t = math.radians(h * 30)
+        x, y = cx + math.sin(t) * (r - 72), cy - math.cos(t) * (r - 72)
+        if h in (0, 6, 8):
+            out += ellipse(x, y, 40, 40, TERRA, 1.2) + text(x, y + 16, str(h or 12), 48, WHITE)
+        else:
+            out += ellipse(x, y, 9, 9, INK, outline=False)
+    out += line([(cx, cy), (cx - 98, cy + 57)], 1, 20) + line([(cx, cy), (cx, cy - 150)], 1, 13) + ellipse(cx, cy, 17, 17, INK, outline=False)
+    out += baby_sitting(400, 800, 1.75, SAGE, SAGE_SH, mood='senang', arms='up')
+    out += blob([(340, 505), (400, 520), (460, 505), (478, 585), (400, 628), (322, 585)], WHITE, 1.8)
+    return svg_doc(WD, H, out, SUN_BG)
+
+
+def mpasi_asi():
+    """Mother holding the baby close, a small bowl beside."""
+    out = floor(780, '#F2D48D')
+    out += blob([(330, 893), (350, 560), (450, 470), (600, 470), (720, 560), (760, 893)], SAGE, 2)
+    out += blob([(400, 250), (430, 120), (540, 70), (660, 120), (690, 260), (700, 450), (640, 520), (440, 520), (390, 440)], '#5B4033', 2)
+    out += ellipse(545, 270, 118, 138, SKIN, 2)
+    out += blob([(424, 260), (440, 150), (545, 110), (650, 150), (668, 270), (610, 190), (500, 178)], '#5B4033', 1.6)
+    out += line([(488, 280), (504, 290), (522, 282)], 1, 7) + line([(572, 282), (590, 290), (606, 280)], 1, 7) + line([(520, 338), (546, 352), (574, 338)], 1, 7)
+    out += ellipse(482, 316, 20, 12, BLUSH, outline=False) + ellipse(612, 316, 20, 12, BLUSH, outline=False)
+    out += tube([(560, 700), (720, 750), (800, 700)], 150, TERRA, 2) + baby_head(500, 620, 96, 1.6, mood='senang')
+    out += tube([(712, 590), (760, 740), (560, 800), (440, 760)], 78, SAGE, 2) + ellipse(424, 748, 44, 38, SKIN, 2)
+    out += blob([(960, 670), (1240, 670), (1210, 746), (1140, 764), (1056, 764), (990, 746)], WHITE, 2) + blob([(985, 670), (1090, 636), (1215, 670)], '#F5D9A2', 1.6) + tube([(1180, 658), (1250, 560)], 17, SAGE_SH, 1.4)
+    return svg_doc(WD, H, out, SUN_BG)
+
+
+COVERS = {'mpasi-piring': mpasi_piring, 'mpasi-jadwal': mpasi_jadwal, 'mpasi-asi': mpasi_asi, 'isap-jempol': isap_jempol, 'ingus': ingus, 'tantrum': tantrum, 'napas': napas, 'gumoh': gumoh, 'ngeces': ngeces, 'logo-obat': logo_obat, 'nafsu-makan': nafsu_makan,
           'coretan': coretan, 'pipis': pipis, 'bercak-biru': bercak, 'mata-juling': mata, 'belum-jalan': belum_jalan,
           'kode-plastik': kode_plastik, 'kaget': kaget, 'bcg': bcg, 'tinggi': tinggi, 'urutan-gigi': urutan_gigi, 'ngeden': ngeden,
           'omongan-jelas': omongan, 'main-sebelahan': main_sebelahan}
-PANELS = {'v3-coretan-1': coretan_1, 'v3-coretan-2': coretan_2, 'v3-coretan-3': coretan_3, 'v3-bercak-1': bercak_1, 'v3-bercak-2': bercak_2,
+PANELS = {'v3-mpasi-isi': mpasi_isi, 'v3-mpasi-6': lambda: mini_bowl(150, 26, SUN_BG, 3), 'v3-mpasi-9': lambda: mini_bowl(180, 31, PINK_BG, 5), 'v3-mpasi-12': lambda: mini_bowl(205, 36, MINT_BG, 5),
+          'v3-coretan-1': coretan_1, 'v3-coretan-2': coretan_2, 'v3-coretan-3': coretan_3, 'v3-bercak-1': bercak_1, 'v3-bercak-2': bercak_2,
           **{f'v3-bcg-{k + 1}': (lambda k=k: bcg_steps(k)) for k in range(4)}, 'v3-ingus-1': lambda: tissue('#D8ECF2', MINT_BG), 'v3-ingus-2': lambda: tissue('#B5C95A', SUN_BG), 'v3-ingus-3': lambda: tissue('#EDA6A0', PINK_BG),
           'v3-pup-1': pup_1, 'v3-pup-2': pup_2}
 

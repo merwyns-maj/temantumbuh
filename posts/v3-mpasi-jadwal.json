@@ -1,0 +1,178 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-23T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 42,
+    "scores": {
+      "universal": 8,
+      "number": 10,
+      "calming": 7,
+      "visual": 9,
+      "window": 8
+    }
+  },
+  "tiktok_title": "Jadwal MPASI dan ASI per umur: 6-8, 9-11, 12-23 bulan, jam 6 pagi sampai malam",
+  "first_comment": "Di rumahmu, jam makan paling heboh jam berapa? 👇",
+  "caption": "Makan 3 kali sehari, terus ASI-nya kapan? Contoh dari Kemenkes: makannya jam 8, 12, dan 6 sore. ASI di sela-selanya.\n\nDi contoh ini, camilan jam 10 mulai 9 bulan. Umur 6-8 bulan juga udah boleh, 1 sampai 2 kali (Buku KIA). Lewat setahun, camilannya 2 kali.\n\nJamnya boleh geser ikut jam tidur anakmu. Yang dijaga polanya, biar dia sempat lapar sebelum makan. Umur 6-8 bulan baru 2 kali makan juga masih masuk patokan WHO, 2 sampai 3 kali. Sekali makan cukup 30 menit (IDAI).\n\nMalamnya masih minta nyusu? Tetap kasih. Kalau berat badannya nggak naik atau dia terus-terusan nolak makan, bawa ke dokter anak.\n\nAnakmu umur berapa, makan jam berapa aja?\n\nSumber: Kemenkes (termasuk Buku KIA 2024), WHO, IDAI\n\n#jadwalmpasi #mpasi #mpasi6bulan #parentingindonesia #SeriMPASI",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "krem",
+      "chip": "JADWAL · 6-23 BULAN",
+      "lines": [
+        "Jam makannya",
+        "geser terus?",
+        "Masih wajar."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 112,
+      "sub": "Ini contoh jadwal makan dan ASI →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-mpasi-jadwal-cover.png",
+      "art_check": "Clock with 8, 12 and 6 marked, happy baby with a bib. No bottle.",
+      "series_no": "#SeriMPASI"
+    },
+    {
+      "type": "dayplan",
+      "title": "Contoh jadwal sehari",
+      "ages": [
+        "6-8 bln",
+        "9-11 bln",
+        "12-23 bln"
+      ],
+      "rows": [
+        {
+          "at": "06.00",
+          "do": [
+            "ASI",
+            "ASI",
+            "ASI"
+          ]
+        },
+        {
+          "at": "08.00",
+          "do": [
+            "makan",
+            "makan",
+            "makan"
+          ]
+        },
+        {
+          "at": "10.00",
+          "do": [
+            "ASI",
+            "camilan",
+            "camilan"
+          ]
+        },
+        {
+          "at": "12.00",
+          "do": [
+            "makan",
+            "makan",
+            "makan"
+          ]
+        },
+        {
+          "at": "14.00",
+          "do": [
+            "ASI",
+            "ASI",
+            "ASI"
+          ]
+        },
+        {
+          "at": "16.00",
+          "do": [
+            "ASI",
+            "ASI",
+            "camilan"
+          ]
+        },
+        {
+          "at": "18.00",
+          "do": [
+            "makan",
+            "makan",
+            "makan"
+          ]
+        },
+        {
+          "at": "20.00",
+          "do": [
+            "ASI",
+            "ASI",
+            "ASI"
+          ]
+        },
+        {
+          "at": "22.00",
+          "do": [
+            "ASI",
+            "ASI",
+            ""
+          ]
+        },
+        {
+          "at": "24.00",
+          "do": [
+            "ASI",
+            "ASI",
+            ""
+          ]
+        },
+        {
+          "at": "03.00",
+          "do": [
+            "ASI",
+            "",
+            ""
+          ]
+        }
+      ],
+      "note": "Jamnya boleh geser. ASI tetap ikut maunya.",
+      "source": "Sumber: Kemenkes (RSUP Fatmawati), WHO"
+    },
+    {
+      "type": "split",
+      "title": "Jadwalnya meleset, gimana?",
+      "left": {
+        "label": "Masih wajar",
+        "items": [
+          "6-8 bulan baru makan 2 kali",
+          "Baru habis 2-3 sendok di awal MPASI",
+          "Malam masih minta nyusu"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter anak",
+        "items": [
+          "Berat badannya nggak naik",
+          "Nolak makan terus-terusan",
+          "Sering tersedak tiap makan"
+        ]
+      },
+      "note": "Sekali makan cukup 30 menit, habis nggak habis."
+    },
+    {
+      "type": "close_v3",
+      "when": "SABTU DEPAN",
+      "next": "Udah makan, ASI-nya masih perlu sebanyak apa?",
+      "pill": "SIMPAN JADWALNYA",
+      "source": "Sumber: Kemenkes, Yuk Cermati MPASI Anak. WHO, Infant and Young Child Feeding. IDAI, Sulit Makan pada Bayi dan Anak.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Kemenkes, Yuk Cermati MPASI Anak (keslan.kemkes.go.id/view_artikel/3866), Niken Sulistyaningsih, S.Gz, RSUP Fatmawati, 2024: 6-8 bulan ASI 06, 10, 14, 16, 20, 22, 24, 03, makan 08, 12, 18. 9-11 bulan ASI 06, 14, 16, 20, 22, 24, makan 08, 12, 18, snack 10. 12-23 bulan ASI 06, 14, 20, makan 08, 12, 18, snack 10, 16.",
+    "WHO, Infant and young child feeding: 2-3 meals per day at 6-8 months, 3-4 at 9-23 months, 1-2 snacks as required. breastfeed responsively, as often as the child wants, day and night. https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding",
+    "IDAI, Sulit Makan pada Bayi dan Anak: 'Pemberian makan sebaiknya tidak > 30 menit'. https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak",
+    "Kemenkes, Buku KIA 2024 p. 59: 6-8 bulan 2-3 sdm bertahap hingga 1/2 mangkok."
+  ]
+}

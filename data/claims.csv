@@ -266,3 +266,49 @@ date,slug,claim,verdict,source
 2026-12-23,v3-ingus,"Susah napas, atau bayi di bawah 3 bulan demam 38°C: jangan ditunggu",Overstated,https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/Pages/Children-and-Colds.aspx
 2026-12-23,v3-ingus,"dr. Rina Triasih, Sp.A(K), konsultan respirologi, ANTARA 20 Feb 2024",OK,https://www.idai.or.id/tentang-idai/kolegium-ilmu-kesehatan-anak/daftar-konsultan
 2026-12-23,v3-ingus,"Judul sumber: Antibiotic Prescriptions for Children, Snot Colors",Outdated,https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Antibiotic-Prescriptions-for-Children.aspx
+2026-12-23,v3-mpasi-piring,Sayur MPASI porsinya emang dikit,OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,Lauk hewani yang utama,OK,https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf
+2026-12-23,v3-mpasi-piring,6-8 bulan: nasi 3 sdm (30 gram),OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,6-8 bulan: 1 telur atau ikan 40 gram,OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,6-8 bulan: sayur 10 gram,OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,6-8 bulan: santan 30 ml,OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,Takaran 6-8 bulan buat 1-2 kali makan,OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,"6-8 bulan: lumat, kental",OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,"9-11 bulan: nasi 4 sdm, ikan 50 g, sayur 20 gram, dicincang",OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,"12-23 bulan: nasi 5 sdm, ikan 60 g, sayur 20 gram",OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,12-23 bulan: diiris,Overstated,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,Takaran per umur tanpa keterangan buat berapa kali makan,Overstated,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,"Ikan bisa diganti telur, ayam, atau hati",OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,"Kata dr. Meta di webinar IDAI, sayur dan buah pas MPASI sifatnya pengenalan dulu",No source,https://www.tempo.co/gaya-hidup/dokter-anak-ungkap-alasan-mpasi-tak-boleh-didominasi-buah-dan-sayur-1197124
+2026-12-23,v3-mpasi-piring,Protein hewani diutamain karena sayur punya zat yang ngehambat penyerapan zat besi dan zinc,Overstated,https://www.tempo.co/gaya-hidup/dokter-anak-ungkap-alasan-mpasi-tak-boleh-didominasi-buah-dan-sayur-1197124
+2026-12-23,v3-mpasi-piring,Sayurnya tetap dikenalin,Overstated,https://ncbi.nlm.nih.gov/books/n/who373358/pdf
+2026-12-23,v3-mpasi-piring,Telur dan ikan dimasak sampai matang,OK,https://www.cdc.gov/food-safety/foods/children-under-5.html
+2026-12-23,v3-mpasi-piring,Berat badan nggak naik: obrolin sama dokter anak,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-mpasi-piring,Riwayat alergi: obrolin sama dokter anak,OK,https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/starting-solid-foods.aspx
+2026-12-23,v3-mpasi-piring,Sumber: IDAI lewat Tempo (Jan 2025),No source,https://www.tempo.co/gaya-hidup/dokter-anak-ungkap-alasan-mpasi-tak-boleh-didominasi-buah-dan-sayur-1197124
+2026-12-23,v3-mpasi-jadwal,"Makan 3 kali sehari: jam 8, 12, dan 6 sore",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-jadwal,"6-8 bulan: ASI 06, 10, 14, 16, 20, 22, 24, 03, makan 08, 12, 18",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-jadwal,"9-11 bulan: ASI 06, 14, 16, 20, 22, 24, makan 08, 12, 18, camilan 10",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-jadwal,"12-23 bulan: ASI 06, 14, 20, makan 08, 12, 18, camilan 10 dan 16",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-jadwal,Mulai 9 bulan nambah camilan jam 10,Overstated,https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf
+2026-12-23,v3-mpasi-jadwal,"Lewat setahun, camilannya 2 kali",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-jadwal,"Jamnya boleh geser, ASI ikut maunya",OK,https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding
+2026-12-23,v3-mpasi-jadwal,Jaga polanya biar dia sempat lapar sebelum makan,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-mpasi-jadwal,"6-8 bulan makan 2 kali masih masuk patokan WHO, 2 sampai 3 kali",OK,https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding
+2026-12-23,v3-mpasi-jadwal,Sekali makan cukup 30 menit,OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak
+2026-12-23,v3-mpasi-jadwal,"Malam masih minta nyusu: wajar, tetap kasih",OK,https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding
+2026-12-23,v3-mpasi-jadwal,Baru habis 2-3 sendok di awal MPASI: wajar,OK,https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf
+2026-12-23,v3-mpasi-jadwal,Berat badan nggak naik: ke dokter anak,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-mpasi-jadwal,Nolak makan terus-terusan: ke dokter anak,OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak
+2026-12-23,v3-mpasi-jadwal,Sering tersedak tiap makan: ke dokter anak,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-mpasi-asi,"Udah MPASI, ASI-nya masih yang utama (6-23 bulan)",Overstated,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-asi,"6-8 bulan: ASI 70%, makanan 30%",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-asi,"9-11 bulan: ASI 50%, makanan 50%",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-asi,"12-23 bulan: ASI 30%, makanan 70%",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-asi,"Makanan naik pelan-pelan, nyusunya ikut berkurang: wajar",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-asi,Awal MPASI makannya masih dikit: wajar,OK,https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf
+2026-12-23,v3-mpasi-asi,Lewat 1 tahun masih mau nyusu: wajar,OK,https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding
+2026-12-23,v3-mpasi-asi,WHO nyaranin nyusu lanjut sampai 2 tahun atau lebih,OK,https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding
+2026-12-23,v3-mpasi-asi,Tiba-tiba nggak mau nyusu: ke dokter,OK,https://www.mayoclinic.org/health/breastfeeding-strike/AN02155/
+2026-12-23,v3-mpasi-asi,Pipisnya jadi jarang: ke dokter,OK,https://www.nhs.uk/conditions/dehydration/
+2026-12-23,v3-mpasi-asi,Berat badan nggak naik: ke dokter,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
