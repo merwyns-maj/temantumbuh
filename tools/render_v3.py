@@ -7,7 +7,7 @@ built as HTML from the spec and screenshotted with Playwright, so nothing is han
 
 Spec: "design": "v3", "slides": [...] with these types:
   cover_v3  {ground, question, big, big_unit, lines[], accent (index into lines), art, pill?, series_no}
-  ruler     {title, accent, from, to, unit, bands:[{from,to,label,sub,tone}], pins:[{at,label,sub}], note, source}
+  ruler     {title, accent, from, to, unit, bands:[{from,to,label,sub,tone}], pins:[{at,label,sub}], note, source}  5 bands use a compact row
   split     {title, left:{label,items[]}, right:{label,items[]}, note?}
   close_v3  {next, question, source, pill, disclaimer: true}
   game      {level, title, say, trains?, art_path, art_h?, ground?}  play it on the slide; Tunas says the exact line
@@ -98,11 +98,16 @@ def ruler(sl, n, total):
     span = sl['to'] - sl['from']
     x = lambda v: (v - sl['from']) / span * W
     bands = ''
-    row = 190 if len(sl["bands"]) <= 3 else 172   # four bands: tighter rows so ticks and source still fit
+    five = len(sl["bands"]) >= 5
+    row = 190 if len(sl["bands"]) <= 3 else 126 if five else 172   # more bands: tighter rows so ticks and source still fit
     for i, b in enumerate(sl['bands']):
         fill, ink = TONES[b.get('tone', 'sage')]
         y = 330 + i * row
         tx = min(L + x(b["from"]), 1080 - 72 - 560)
+        if five:  # label and range on one line above a slimmer bar
+            bands += (f'<div style="position:absolute;left:{L + x(b["from"])}px;width:{max(x(b["to"]) - x(b["from"]), 70)}px;top:{y + 56}px;height:42px;background:{fill};border-radius:18px"></div>'
+                      f'<div style="position:absolute;left:{tx}px;top:{y}px;white-space:nowrap;font:800 36px/1.3 Nunito;color:{ink}">{E(b["label"])} <span style="font:600 42px Fredoka;color:{tok("ink")}">{E(b["sub"])}</span></div>')
+            continue
         bands += (f'<div style="position:absolute;left:{L + x(b["from"])}px;width:{max(x(b["to"]) - x(b["from"]), 70)}px;top:{y + row - 70}px;height:56px;background:{fill};border-radius:22px"></div>'
                   f'<div style="position:absolute;left:{tx}px;top:{y}px;width:{1080 - 72 - tx}px;font:800 36px/1.2 Nunito;color:{ink}">{E(b["label"])}'
                   f'<div style="font:600 46px Fredoka;color:{tok("ink")}">{E(b["sub"])}</div></div>')
@@ -113,14 +118,15 @@ def ruler(sl, n, total):
     pins = ''.join(f'<div style="position:absolute;left:{L + x(p["at"]) - 2}px;top:{axis_y + 76}px;width:4px;height:{36 + k * 130}px;background:{tok("terra-deep")}"></div>'
                    f'<div style="position:absolute;left:{L + x(p["at"])}px;top:{axis_y + 110 + k * 130}px;transform:translateX(-{50 if 0.15 < x(p["at"])/W < 0.7 else (8 if x(p["at"])/W <= 0.15 else 100)}%);background:{tok("surface-card")};border:4px solid {tok("ink")};border-radius:28px;padding:14px 22px;font:800 30px/1.25 Nunito;text-align:center;white-space:nowrap">'
                    f'<span style="font:600 44px Fredoka;color:{tok("terra-deep")}">{E(p["label"])}</span><br>{E(p["sub"])}</div>' for k, p in enumerate(sl.get('pins', [])))
+    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{axis_y + 140}px">{E(sl["note"])}</div>' if sl.get('note') and not sl.get('pins') else ''
     title = E(sl['title']).replace(E(sl.get('accent', '\0')), f'<em>{E(sl.get("accent", ""))}</em>')
     return f"""<div class="s" style="background:{tok('surface-100')}">
 <div class="pg">{n}/{total}</div>
 <h2 style="position:absolute;left:72px;right:140px;top:110px">{title}</h2>
 <div style="position:absolute;left:{L}px;width:{W}px;top:{axis_y}px;height:12px;background:{tok('line')};border-radius:6px"></div>
 <div style="position:absolute;left:72px;top:{axis_y + 84}px;font:700 26px Nunito;color:{tok('ink-muted')}">{E(sl['unit'])}</div>
-{bands}{ticks}{pins}
-<div class="src" style="position:absolute;left:72px;right:72px;top:1190px">{E(sl.get('source',''))}</div>
+{bands}{ticks}{pins}{note}
+<div class="src" style="position:absolute;left:72px;right:72px;top:{1252 if note else 1190}px">{E(sl.get('source',''))}</div>
 {brand()}</div>"""
 
 
@@ -171,12 +177,18 @@ def cards(sl, n, total):
     items = ''
     for c in sl['cards']:
         tone_bg, tone_ink = {'sage': (tok('sage-tint'), tok('sage-ink')), 'terra': (tok('blush'), tok('terra-ink')), 'sun': ('#fbeac0', tok('seri-mpasi-ink'))}[c.get('tone', 'sage')]
-        items += (f'<div style="background:{tone_bg};border-radius:32px;padding:30px 30px;display:flex;flex-direction:column;gap:10px">'
-                  f'<div style="font:600 64px Fredoka;color:{tone_ink};line-height:1">{E(c.get("icon",""))} {E(c["head"])}</div>'
+        if c.get('dot'):  # a coloured circle (e.g. the BPOM medicine marks) beside the text
+            items += (f'<div style="background:{tone_bg};border-radius:32px;padding:30px;display:flex;gap:30px;align-items:center">'
+                      f'<div style="flex:0 0 150px;height:150px;border-radius:75px;background:{c["dot"]};border:8px solid #1d1d1d;font:800 100px/134px Nunito;color:#1d1d1d;text-align:center">{E(c.get("dot_text", ""))}</div>'
+                      f'<div><div style="font:600 54px/1.1 Fredoka;color:{tone_ink}">{E(c["head"])}</div><div style="font:700 34px/1.3 Nunito;color:{tok("ink")};margin-top:8px">{E(c["line"])}</div></div></div>')
+            continue
+        pad, hs = (22, 52) if sl.get('compact') else (30, 64)
+        items += (f'<div style="background:{tone_bg};border-radius:32px;padding:{pad}px 30px;display:flex;flex-direction:column;gap:10px">'
+                  f'<div style="font:600 {hs}px Fredoka;color:{tone_ink};line-height:1">{E((c.get("icon", "") + " " + c["head"]).strip())}</div>'
                   f'<div style="font:700 34px/1.3 Nunito;color:{tok("ink")}">{E(c["line"])}</div></div>')
     cols = sl.get('cols', 2)
     note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{sl.get("note_top",1050)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
-    src = f'<div class="src" style="position:absolute;left:72px;right:72px;top:1215px">{E(sl["source"])}</div>' if sl.get('source') else ''
+    src = f'<div class="src" style="position:absolute;left:72px;right:72px;top:1240px">{E(sl["source"])}</div>' if sl.get('source') else ''
     return f"""<div class="s" style="background:{tok('surface-100')}">
 <div class="pg">{n}/{total}</div>
 <h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
@@ -188,6 +200,12 @@ def steps(sl, n, total):
     rows = ''
     for i, st in enumerate(sl['steps'], 1):
         col = [tok('terra-deep'), tok('sage-ink'), tok('night'), tok('terra')][(i - 1) % 4]
+        if st.get('art_path'):  # a small picture per step instead of a number
+            rows += (f'<div style="display:flex;gap:30px;align-items:center;margin-bottom:22px">'
+                     f'<img src="{(ROOT / st["art_path"]).as_uri()}" style="flex:0 0 164px;width:164px;height:164px;border-radius:82px">'
+                     f'<div><div style="font:600 52px/1.1 Fredoka;color:{tok("ink")}">{E(st["head"])}</div>'
+                     f'<div style="font:700 34px/1.3 Nunito;color:{tok("ink-muted")};margin-top:4px">{E(st["line"])}</div></div></div>')
+            continue
         rows += (f'<div style="display:flex;gap:28px;align-items:flex-start;margin-bottom:30px">'
                  f'<div style="flex:0 0 96px;height:96px;border-radius:48px;background:{col};color:#fff;font:600 56px/96px Fredoka;text-align:center">{i}</div>'
                  f'<div><div style="font:600 54px/1.1 Fredoka;color:{tok("ink")}">{E(st["head"])}</div>'
@@ -215,14 +233,14 @@ def bars(sl, n, total):
 <div class="pg">{n}/{total}</div>
 <h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
 <div style="position:absolute;left:72px;right:72px;top:330px;display:flex;gap:22px;align-items:flex-end">{cols}</div>
-{note}<div class="src" style="position:absolute;left:72px;right:72px;top:1215px">{E(sl.get('source',''))}</div>
+{note}<div class="src" style="position:absolute;left:72px;right:72px;top:1240px">{E(sl.get('source',''))}</div>
 {brand()}</div>"""
 
 
 def artslide(sl, n, total):
     art = ((ROOT / sl['art_path']) if sl.get('art_path') else (ROOT / 'design/svg/food' / f"{sl['art']}.svg")).as_uri()
     note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{sl.get("note_top", 940)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
-    src = f'<div class="src" style="position:absolute;left:72px;right:72px;top:1215px">{E(sl["source"])}</div>' if sl.get('source') else ''
+    src = f'<div class="src" style="position:absolute;left:72px;right:72px;top:1240px">{E(sl["source"])}</div>' if sl.get('source') else ''
     labels = ''.join(f'<div style="position:absolute;left:{60 + k * 480}px;width:480px;top:{sl.get("labels_top", 860)}px;text-align:center;font:600 46px Fredoka;color:{tok("terra-deep")}">{E(t)}</div>' for k, t in enumerate(sl.get('labels', [])))
     return f"""<div class="s" style="background:{tok('surface-100')}">
 <div class="pg">{n}/{total}</div>

@@ -1,0 +1,111 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-06T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 44,
+    "scores": {
+      "universal": 9,
+      "number": 10,
+      "calming": 10,
+      "visual": 9,
+      "window": 6
+    }
+  },
+  "tiktok_title": "Bayi sering gumoh, normal sampai umur berapa? Puncaknya 4 bulan",
+  "first_comment": "Bajumu kena gumoh berapa kali hari ini? 👇",
+  "caption": "Baru ganti baju, udah kena gumoh lagi. Di umur 4 bulan, sekitar 2 dari 3 bayi gumoh minimal sekali sehari, dan itu puncaknya. Di 7 bulan tinggal sekitar 14%, dan kebanyakan selesai sebelum ulang tahun pertama (AAFP).\n\nKata dr. Sri Kesuma Astuti dari IDAI, sebagian besar gumoh memang proses normal. Katup lambungnya belum matang, lambungnya kecil, minumnya cair.\n\nYang perlu dicek ke dokter: gumohnya hijau atau ada darah, nyemprot terus-terusan, berat badan susah naik, dia nolak nyusu, atau baru mulai muntah setelah umur 6 bulan. Kalau warnanya hijau, langsung ke IGD.\n\nBayimu sekarang umur berapa, masih sering gumoh?\n\nSumber: IDAI lewat ANTARA (Juni 2026), American Family Physician 2015, AAP HealthyChildren\n\n#gumoh #bayigumoh #newborn #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "GUMOH · 0-12 BULAN",
+      "lines": [
+        "Gumoh terus",
+        "habis nyusu?",
+        "Bisa normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 128,
+      "sub": "Umur berapa mulai berkurang? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-gumoh-cover.png",
+      "art_check": "Smiling baby sitting on a lap cloth with a small milk dribble and a burp cloth. No bottle.",
+      "series_no": "#PatokanUmur 08"
+    },
+    {
+      "type": "bars",
+      "title": "Berapa bayi yang gumoh tiap hari?",
+      "min": 0,
+      "max": 70,
+      "bars": [
+        {
+          "value": 50,
+          "label": "5 dari 10",
+          "age": "0-3 bulan",
+          "tone": "sun"
+        },
+        {
+          "value": 67,
+          "label": "7 dari 10",
+          "age": "4 bulan",
+          "tone": "terra"
+        },
+        {
+          "value": 14,
+          "label": "1 dari 10",
+          "age": "7 bulan",
+          "tone": "sage"
+        },
+        {
+          "value": 5,
+          "label": "<1 dari 10",
+          "age": "10-14 bulan",
+          "tone": "sage"
+        }
+      ],
+      "note": "Paling ramai di 4 bulan, habis itu turun jauh. Cari umur bayimu di sini.",
+      "source": "Sumber: American Family Physician, 2015 (angka dibulatkan)"
+    },
+    {
+      "type": "split",
+      "title": "Gumoh biasa, atau perlu dokter?",
+      "left": {
+        "label": "Gumoh biasa",
+        "items": [
+          "Keluar gitu aja, nggak maksa",
+          "Dia tetap ceria dan mau nyusu",
+          "Berat badannya naik"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter",
+        "items": [
+          "Warnanya hijau atau ada darah",
+          "Nyemprot terus-terusan",
+          "Nolak nyusu, atau berat badan susah naik",
+          "Baru mulai setelah 6 bulan"
+        ]
+      },
+      "note": "Hijau? Jangan ditunggu, langsung ke IGD."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "“Tadi main apa?” dijawab “nggak tahu”? Coba tanya gini.",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: IDAI lewat ANTARA, 23 Juni 2026. American Family Physician 2015;92(8):705. AAP HealthyChildren, GERD/Reflux.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAFP 2015, Diagnosis and Treatment of GER in Infants and Children: at least once daily in one-half of infants up to 3 months, peaks at 4 months with two-thirds, 14% by 7 months, under 5% at 10 to 14 months. most resolves by end of first year. Red flags: bilious vomiting (emergency), forceful, onset after 6 months, GI bleeding, failure to thrive.",
+    "ANTARA 23 Jun 2026, dr. Sri Kesuma Astuti, Sp.A, Subsp.G.H(K), IDAI: sebagian besar gumoh proses normal. katup belum matang, lambung kecil, minuman cair. waspada muntah darah, BB tidak sesuai, menolak menyusu.",
+    "AAP HealthyChildren, GERD/Reflux: peaks between 4 to 5 months. goes away by 9 to 12 months for most full-term babies."
+  ]
+}

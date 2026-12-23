@@ -1,0 +1,107 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-18T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 40,
+    "scores": {
+      "universal": 7,
+      "number": 9,
+      "calming": 10,
+      "visual": 8,
+      "window": 6
+    }
+  },
+  "tiktok_title": "Mata bayi kadang juling, normal sampai umur berapa? Sekitar 4 bulan",
+  "first_comment": "Bayimu umur berapa waktu matanya mulai fokus? 👇",
+  "caption": "Lagi tatap-tatapan, tiba-tiba matanya nyilang satu. Di bayi baru lahir itu umum. Otot matanya belum kompak.\n\nSekitar umur 4 bulan, dua matanya biasanya udah gerak bareng (Cleveland Clinic). Ada juga yang cuma kelihatan juling, karena pangkal hidungnya masih lebar dan ada lipatan kulit di sudut mata.\n\nHubungi dokter kalau matanya sering banget nyilang, posisinya nyilang terus lebih dari beberapa detik, atau masih sering nyilang setelah umur 4 bulan (AAP). Juling bisa ditangani, dan makin cepat ketahuan makin baik.\n\nAnakmu sekarang umur berapa bulan?\n\nSumber: AAP HealthyChildren, Cleveland Clinic\n\n#matabayi #bayijuling #newborn #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "MATA · 0-6 BULAN",
+      "lines": [
+        "Mata bayi kadang",
+        "juling? Di bawah",
+        "4 bulan, wajar."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 112,
+      "sub": "Kapan mulai kompak? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-mata-juling-cover.png",
+      "art_check": "Baby face close-up with one eye turned slightly inward, happy.",
+      "series_no": "#PatokanUmur 13"
+    },
+    {
+      "type": "ruler",
+      "title": "Matanya lagi belajar kompak.",
+      "accent": "belajar kompak.",
+      "from": 0,
+      "to": 12,
+      "unit": "bulan",
+      "ticks": [
+        0,
+        2,
+        4,
+        6,
+        9,
+        12
+      ],
+      "bands": [
+        {
+          "from": 0,
+          "to": 4,
+          "label": "0 sampai 4 bulan",
+          "sub": "kadang nyilang, umum",
+          "tone": "sage"
+        },
+        {
+          "from": 4,
+          "to": 12,
+          "label": "Lewat 4 bulan masih sering nyilang",
+          "sub": "kasih tahu dokter",
+          "tone": "terra"
+        }
+      ],
+      "note": "Sekitar 4 bulan, dua matanya biasanya udah gerak bareng.",
+      "source": "Sumber: AAP HealthyChildren, Cleveland Clinic"
+    },
+    {
+      "type": "split",
+      "title": "Sesekali, atau perlu dicek?",
+      "left": {
+        "label": "Biasanya wajar",
+        "items": [
+          "Bayi masih kecil, nyilangnya sebentar",
+          "Bisa juga cuma kelihatan juling karena hidungnya lebar, biar dokter yang cek"
+        ]
+      },
+      "right": {
+        "label": "Hubungi dokter",
+        "items": [
+          "Sering banget nyilang",
+          "Nyilang terus lebih dari beberapa detik",
+          "Masih sering nyilang setelah 4 bulan"
+        ]
+      },
+      "note": "Juling bisa ditangani. Makin cepat ketahuan, makin baik."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 14: 15 bulan belum jalan, telat nggak?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: AAP HealthyChildren, Warning Signs of Vision Problems in Children. Cleveland Clinic, Why Your Newborn Is Cross-Eyed.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Cleveland Clinic, Newborn cross-eyed: common, usually harmless. around 4 months babies can usually move their eyes together. contact pediatrician if eyes cross frequently, past 6 months, or stay crossed for more than a few seconds. pseudostrabismus: wide nose and skin folds. strabismus treatable, early diagnosis best."
+  ]
+}

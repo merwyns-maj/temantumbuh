@@ -1,0 +1,123 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-14T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "meaning",
+    "pola_hit": 42,
+    "scores": {
+      "universal": 9,
+      "number": 10,
+      "calming": 9,
+      "visual": 9,
+      "window": 5
+    }
+  },
+  "tiktok_title": "Popok basah berapa kali sehari tandanya ASI cukup? Dari hari ke-1",
+  "first_comment": "Bayimu sehari berapa popok basah? 👇",
+  "caption": "ASI nggak kelihatan keluarnya berapa. Tapi popoknya bisa dihitung.\n\nHari ke-1: 1 popok basah. Hari ke-2: 2. Hari ke-3: 3. Hari ke-4: 4. Hari ke-5: 5. Mulai hari ke-6: 6 atau lebih sehari, pipisnya kuning pucat atau bening (HSE Irlandia, AAP). Buku KIA dari Kemenkes juga nyebut 6 sampai 8 kali sehari buat bayi baru lahir.\n\nIni satu tanda, jadi lihat juga yang lain: nyusunya 8 sampai 12 kali sehari dan berat badannya balik ke berat lahir sekitar umur 2 minggu.\n\nHubungi bidan atau dokter kalau popok basahnya kurang dari hitungan tadi, atau pipisnya pekat. Kalau bayinya lemas atau susah dibangunin buat nyusu, langsung bawa ke faskes terdekat.\n\nBayimu umur berapa hari sekarang?\n\nSumber: Kemenkes, AAP HealthyChildren, HSE Irlandia\n\n#asieksklusif #busui #newborn #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "POPOK BASAH · BAYI ASI",
+      "lines": [
+        "6 popok basah",
+        "sehari? Tanda",
+        "ASI-nya cukup."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 120,
+      "sub": "Minggu pertama beda →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-pipis-cover.png",
+      "art_check": "Six cloth or plain diapers in a row with a water drop. No bottle.",
+      "series_no": "#PatokanUmur 12"
+    },
+    {
+      "type": "bars",
+      "title": "Popok basah sehari, minimal segini",
+      "min": 0,
+      "max": 6.3,
+      "bars": [
+        {
+          "value": 1,
+          "label": "1",
+          "age": "hari 1",
+          "tone": "sky"
+        },
+        {
+          "value": 2,
+          "label": "2",
+          "age": "hari 2",
+          "tone": "sky"
+        },
+        {
+          "value": 3,
+          "label": "3",
+          "age": "hari 3",
+          "tone": "sky"
+        },
+        {
+          "value": 4,
+          "label": "4",
+          "age": "hari 4",
+          "tone": "sky"
+        },
+        {
+          "value": 5,
+          "label": "5",
+          "age": "hari 5",
+          "tone": "sky"
+        },
+        {
+          "value": 6,
+          "label": "6+",
+          "age": "hari 6 dst",
+          "tone": "sage"
+        }
+      ],
+      "note": "Gampang diingat: hari ke berapa, segitu popoknya. Mulai hari ke-6, 6 atau lebih.",
+      "source": "Sumber: HSE Irlandia, AAP, Kemenkes. Buat bayi ASI cukup bulan."
+    },
+    {
+      "type": "split",
+      "title": "Popok itu satu tanda. Ini yang lain",
+      "left": {
+        "label": "Tanda cukup",
+        "items": [
+          "Nyusu 8 sampai 12 kali sehari",
+          "Pipisnya kuning pucat atau bening",
+          "Berat balik ke berat lahir sekitar umur 2 minggu"
+        ]
+      },
+      "right": {
+        "label": "Hubungi bidan atau dokter",
+        "items": [
+          "Lewat 5 hari, popok basahnya kurang dari 6",
+          "Pipisnya pekat",
+          "Lemas, susah dibangunin: langsung ke faskes",
+          "Berat turun lebih dari 10%"
+        ]
+      },
+      "note": "Ragu soal ASI itu wajar. Nimbang bareng bidan bantu banget."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "Bercak biru di pantat bayi. Memar bukan?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: Kemenkes, Buku KIA. AAP HealthyChildren, How to Tell if Baby is Getting Enough Milk. HSE, Is your baby getting enough breast milk.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "HSE Ireland: day 1: 1 wet nappy, day 2: 2, day 3: 3, day 4: 4, day 5: 5, 6 days to 6 weeks: 6 or more, heavy, pale yellow or clear.",
+    "AAP HealthyChildren: 6 or more wet diapers per day, nearly colorless or pale yellow urine, by 5 to 7 days old.",
+    "Kemenkes (kms.kemkes.go.id, dikutip CNN Indonesia 3 Agu 2026): menyusu 8-12 kali sehari, BAK lebih dari 6 kali, berat tidak turun lebih dari 10%, kembali ke berat lahir dalam 10-14 hari."
+  ]
+}

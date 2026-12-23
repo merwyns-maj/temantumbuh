@@ -1,0 +1,106 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "comment",
+  "disclaimer": true,
+  "slot": "2027-01-13T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 45,
+    "scores": {
+      "universal": 8,
+      "number": 9,
+      "calming": 9,
+      "visual": 10,
+      "window": 9
+    }
+  },
+  "tiktok_title": "Anak 2 tahun gambarnya cuma coretan, normal? Tahap gambar per umur",
+  "first_comment": "Gambar terakhir anakmu bentuknya apa? 👇",
+  "caption": "Kertasnya penuh coretan, terus dia bilang itu kucing. Di umur 2 tahun, itu memang tahapnya.\n\nUmur 15 bulan sampai 2,5 tahun: coretan bebas. Umur 2 sampai 3 tahun: coretannya mulai diatur, garis atau putaran. Umur 3 sampai 5 tahun: mulai jadi gambar orang atau benda (Zero to Three). Patokan CDC: 18 bulan udah nyoret-nyoret, 3 tahun bisa niru gambar lingkaran, 4 tahun gambar orang dengan 3 bagian tubuh atau lebih.\n\nUmurnya saling tumpang tindih, jadi nggak perlu dibandingin sama anak sebelah. Obrolin sama dokter kalau dia belum sampai patokan CDC di umurnya, atau ada kemampuan yang hilang.\n\nGambar terakhir anakmu bentuknya apa? Umur berapa?\n\nSumber: Zero to Three, CDC\n\n#gambaranak #anak2tahun #motorikhalus #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "MENGGAMBAR · 1-5 TAHUN",
+      "lines": [
+        "Umur 2 tahun,",
+        "gambarnya masih",
+        "coretan? Normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 112,
+      "sub": "Kapan jadi gambar orang? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-coretan-cover.png",
+      "art_check": "Toddler hand with a chunky crayon and loose scribbles on paper.",
+      "series_no": "#PatokanUmur 11"
+    },
+    {
+      "type": "panels",
+      "title": "Gambar anak, per umur",
+      "rows": [
+        {
+          "art_path": "design/svg/kit/v3-coretan-1.png",
+          "head": "15 bulan sampai 2,5 tahun",
+          "verdict": "Coretan bebas",
+          "tone": "sage",
+          "line": "Yang seru gerakannya, bukan gambarnya."
+        },
+        {
+          "art_path": "design/svg/kit/v3-coretan-2.png",
+          "head": "2 sampai 3 tahun",
+          "verdict": "Mulai diatur",
+          "tone": "sun",
+          "line": "Garis atau putaran yang diulang-ulang."
+        },
+        {
+          "art_path": "design/svg/kit/v3-coretan-3.png",
+          "head": "3 sampai 5 tahun",
+          "verdict": "Jadi orang",
+          "tone": "terra",
+          "line": "Awalnya kepala sama kaki aja."
+        }
+      ],
+      "note": "Umurnya saling tumpang tindih. Itu wajar.",
+      "note_top": 1130,
+      "source": "Sumber: Zero to Three"
+    },
+    {
+      "type": "split",
+      "title": "Bantu di rumah, dan kapan dicek",
+      "left": {
+        "label": "Bantu",
+        "items": [
+          "Kasih krayon gede sama kertas",
+          "Tanya “ini cerita apa?”",
+          "Biarin dia coret dulu, nggak usah dibenerin"
+        ]
+      },
+      "right": {
+        "label": "Obrolin sama dokter",
+        "items": [
+          "18 bulan belum nyoret sama sekali",
+          "3 tahun belum bisa niru lingkaran",
+          "4 tahun belum gambar orang dengan 3 bagian tubuh",
+          "Ada kemampuan yang hilang"
+        ]
+      },
+      "note": "Patokan CDC: yang udah bisa dilakuin minimal 3 dari 4 anak."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 12: ASI cukup nggak? Hitung popok basahnya.",
+      "pill": "CERITAIN GAMBARNYA DI KOMENTAR",
+      "source": "Sumber: Zero to Three, Learning to Write and Draw. CDC, Milestones 18 bulan, 3 dan 4 tahun.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Zero to Three, Learning to Write and Draw: random scribbling 15 months to 2.5 years. controlled scribbling 2 to 3 years. lines and patterns 2.5 to 3.5 years. pictures of objects or people 3 to 5 years.",
+    "CDC: 18 months 'Scribbles'. 3 years 'Draws a circle, when you show him how'. 4 years 'Draws a person with three or more body parts'. 75% or more of children. act early if a milestone is missed or skills are lost."
+  ]
+}

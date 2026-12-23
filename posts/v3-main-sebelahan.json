@@ -1,0 +1,114 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "comment",
+  "disclaimer": true,
+  "slot": "2027-01-29T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 42,
+    "scores": {
+      "universal": 8,
+      "number": 8,
+      "calming": 10,
+      "visual": 8,
+      "window": 8
+    }
+  },
+  "tiktok_title": "Anak 2 tahun main sebelahan tapi nggak bareng, normal nggak?",
+  "first_comment": "Anakmu udah punya teman main favorit? 👇",
+  "caption": "Diajak playdate, eh dua-duanya main sendiri-sendiri, sebelahan. Kelihatannya cuek, padahal itu memang cara main umur segitu.\n\nUmur 2 tahun, anak belum pintar main bareng walau duduknya sebelahan (AAP). Patokan CDC: di 30 bulan, kebanyakan main di sebelah anak lain dan kadang bareng. Di 3 tahun, kebanyakan udah nyamperin anak lain buat ikut main.\n\nJadi nggak usah dipaksa. Mulai dari 2 sampai 3 anak dulu, biarin mereka main, sambil kamu awasin.\n\nCeritain ke dokter kalau di 3 tahun dia belum mau ikut main sama anak lain. Kalau dia jarang nengok pas dipanggil, atau kemampuan yang udah ada malah hilang, ceritain sekarang, nggak usah nunggu 3 tahun.\n\nAnakmu umur berapa, udah punya teman main favorit?\n\nSumber: AAP HealthyChildren, CDC, IDAI\n\n#anak2tahun #playdate #sosialisasianak #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "MAIN SAMA TEMAN · 2-3 TAHUN",
+      "lines": [
+        "Main sebelahan,",
+        "nggak bareng?",
+        "Umur 2, normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 118,
+      "sub": "Kapan mulai main bareng? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-main-sebelahan-cover.png",
+      "art_check": "Two toddlers side by side, each with own blocks, not looking at each other, calm.",
+      "series_no": "#PatokanUmur 19"
+    },
+    {
+      "type": "ruler",
+      "title": "Main bareng itu dipelajari pelan-pelan.",
+      "accent": "pelan-pelan.",
+      "from": 24,
+      "to": 48,
+      "unit": "bulan",
+      "ticks": [
+        24,
+        30,
+        36,
+        48
+      ],
+      "bands": [
+        {
+          "from": 24,
+          "to": 30,
+          "label": "Sekitar 2 tahun",
+          "sub": "main sendiri, sebelahan",
+          "tone": "sky"
+        },
+        {
+          "from": 30,
+          "to": 36,
+          "label": "2,5 tahun",
+          "sub": "sebelahan, kadang bareng",
+          "tone": "sun"
+        },
+        {
+          "from": 36,
+          "to": 48,
+          "label": "Mulai 3 tahun",
+          "sub": "nyamperin, ikut main",
+          "tone": "sage"
+        }
+      ],
+      "note": "Umur 2,5 dan 3 itu patokan CDC.",
+      "source": "Sumber: AAP HealthyChildren, CDC"
+    },
+    {
+      "type": "split",
+      "title": "Bantu dikit, sambil diawasin",
+      "left": {
+        "label": "Bantu",
+        "items": [
+          "Sering kasih kesempatan main sama anak lain",
+          "Temenin sebentar di awal",
+          "Cukup 2 sampai 3 anak dulu"
+        ]
+      },
+      "right": {
+        "label": "Ceritain ke dokter",
+        "items": [
+          "3 tahun belum mau ikut main sama anak lain",
+          "Lewat 1 tahun masih jarang nengok pas dipanggil",
+          "Kemampuan yang udah ada malah hilang"
+        ]
+      },
+      "note": "Duduk sebelahan juga lagi belajar berteman."
+    },
+    {
+      "type": "close_v3",
+      "when": "SERI BERIKUTNYA",
+      "next": "#PatokanUmur 20: anak ngomong sendiri pas main, normal?",
+      "pill": "TULIS UMUR ANAKMU DI KOMENTAR",
+      "source": "Sumber: AAP HealthyChildren, Social Development: 2 Year Olds. CDC, Milestones 30 bulan dan 3 tahun. IDAI.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP HealthyChildren, Social Development 2 Year Olds: 'they do not interact well with other children, even when playing side by side'.",
+    "CDC: 30 months 'Plays next to other children and sometimes plays with them'. 3 years 'Notices other children and joins them to play'. act early on lost skills."
+  ]
+}

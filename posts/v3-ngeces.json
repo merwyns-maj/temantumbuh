@@ -1,0 +1,108 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-08T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 42,
+    "scores": {
+      "universal": 8,
+      "number": 9,
+      "calming": 9,
+      "visual": 7,
+      "window": 9
+    }
+  },
+  "tiktok_title": "Bayi ngeces terus, normal sampai umur berapa? Kata AAP sekitar 18 bulan",
+  "first_comment": "Sehari ganti slaber berapa kali? 👇",
+  "caption": "Slaber udah ganti tiga kali, masih basah juga. Normal kok. Kelenjar ludah bayi mulai rajin di umur 2 sampai 3 bulan, sementara otot buat nelennya belum kuat. Jadi luber.\n\nMasanya kira-kira dari umur 2 sampai 18 bulan, habis itu biasanya berkurang (AAP). Jadi ngeces belum tentu mau tumbuh gigi.\n\nLap pelan biar nggak jadi ruam di dagu. Obrolin sama dokter kalau udah lewat masa itu dan ludahnya masih susah ditahan, atau dia kelihatan sakit, demam, atau susah nelen. Kalau tiba-tiba ngeces sambil susah napas atau kayak tersedak, langsung ke IGD.\n\nAnakmu sekarang umur berapa, masih ngeces?\n\nSumber: AAP HealthyChildren, Drooling and Your Baby\n\n#bayingeces #tumbuhgigi #bayi #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "NGECES · 2-18 BULAN",
+      "lines": [
+        "Ngeces terus",
+        "di umur segini?",
+        "Normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 124,
+      "sub": "Belum tentu mau tumbuh gigi →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-ngeces-cover.png",
+      "art_check": "Baby with a wet bib and one drool drop.",
+      "series_no": "#PatokanUmur 09"
+    },
+    {
+      "type": "ruler",
+      "title": "Ngeces itu ada masanya.",
+      "accent": "ada masanya.",
+      "from": 0,
+      "to": 24,
+      "unit": "bulan",
+      "ticks": [
+        0,
+        2,
+        6,
+        12,
+        18,
+        24
+      ],
+      "bands": [
+        {
+          "from": 2,
+          "to": 18,
+          "label": "Umur 2 sampai 18 bulan",
+          "sub": "ngeces itu biasa",
+          "tone": "sage"
+        },
+        {
+          "from": 18,
+          "to": 24,
+          "label": "Habis itu",
+          "sub": "biasanya berkurang",
+          "tone": "sun"
+        }
+      ],
+      "note": "Kelenjar ludahnya udah rajin, otot nelennya belum kuat. Jadi luber.",
+      "source": "Sumber: AAP HealthyChildren"
+    },
+    {
+      "type": "split",
+      "title": "Biasa, atau perlu dicek?",
+      "left": {
+        "label": "Biasa",
+        "items": [
+          "Basah terus, tapi anaknya ceria",
+          "Umurnya masih 2 sampai 18 bulan",
+          "Dagunya agak merah kena ludah"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter",
+        "items": [
+          "Demam atau kelihatan sakit",
+          "Susah nelen",
+          "Lewat masanya, ludah masih susah ditahan"
+        ]
+      },
+      "note": "Tiba-tiba ngeces sambil susah napas atau kayak tersedak? Langsung ke IGD."
+    },
+    {
+      "type": "close_v3",
+      "when": "SENIN MALAM",
+      "next": "Lingkaran hijau, biru, merah di bungkus obat. Artinya apa?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: AAP HealthyChildren, Drooling and Your Baby.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP HealthyChildren, Drooling and Your Baby: glands kick into high gear around 2 to 3 months. flows between about 2 and 18 months. 'usually tapers off after about 18 months'. muscles needed to swallow excess spit aren't fully developed. call pediatrician if ill, fever, trouble swallowing. emergency if suddenly drooling with choking or trouble breathing."
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-20T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "meaning",
+    "pola_hit": 43,
+    "scores": {
+      "universal": 8,
+      "number": 10,
+      "calming": 6,
+      "visual": 9,
+      "window": 10
+    }
+  },
+  "tiktok_title": "Arti angka 1 sampai 7 di bawah wadah makan anak",
+  "first_comment": "Wadah di rumahmu paling banyak nomor berapa? 👇",
+  "caption": "Balik wadah makan anakmu. Ada segitiga kecil dengan angka di tengahnya. Itu kode jenis plastiknya.\n\n1 PET, 2 HDPE, 3 PVC, 4 LDPE, 5 PP, 6 PS (polistirena, termasuk styrofoam), 7 jenis lainnya. Buat makanan, yang umumnya lebih disaranin 1, 2, 4, dan 5 (Academy of Nutrition and Dietetics). AAP nyaranin hindari 3, 6, dan 7, kecuali nomor 7 yang ada label biobased atau greenware.\n\nNomor berapa pun, sebisanya jangan dipanasin di microwave. Pindahin dulu ke mangkuk kaca atau keramik. BPOM juga bilang styrofoam jangan dipakai di microwave. Yang udah telanjur dipakai nggak usah panik, ganti pelan-pelan aja.\n\nWadah di rumahmu paling banyak nomor berapa?\n\nSumber: American Academy of Pediatrics, Academy of Nutrition and Dietetics, BPOM\n\n#wadahmpasi #kodeplastik #mpasi #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "krem",
+      "chip": "KODE DI WADAH MAKAN",
+      "lines": [
+        "Angka di bawah",
+        "wadah makan itu",
+        "kode plastiknya."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 112,
+      "sub": "1 sampai 7, artinya beda →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-kode-plastik-cover.png",
+      "art_check": "Food container upside down with the recycling triangle and number 5. No bottle."
+    },
+    {
+      "type": "cards",
+      "title": "Cek angka wadahmu",
+      "cols": 2,
+      "top": 230,
+      "compact": true,
+      "cards": [
+        {
+          "head": "1 PET",
+          "line": "Botol air mineral",
+          "tone": "sage"
+        },
+        {
+          "head": "2 HDPE",
+          "line": "Jeriken, botol tebal",
+          "tone": "sage"
+        },
+        {
+          "head": "4 LDPE",
+          "line": "Plastik lentur, kantong",
+          "tone": "sage"
+        },
+        {
+          "head": "5 PP",
+          "line": "Sedotan, wadah makanan panas",
+          "tone": "sage"
+        },
+        {
+          "head": "3 PVC",
+          "line": "Bisa ada ftalat",
+          "tone": "terra"
+        },
+        {
+          "head": "6 PS",
+          "line": "Termasuk styrofoam",
+          "tone": "terra"
+        },
+        {
+          "head": "7 Lainnya",
+          "line": "Campuran, sebagian ada bisfenol",
+          "tone": "terra"
+        }
+      ],
+      "note": "Hijau: umumnya lebih disaranin buat makanan. Merah: AAP nyaranin dihindari.",
+      "note_top": 1040,
+      "source": "Sumber: AAP, Academy of Nutrition and Dietetics"
+    },
+    {
+      "type": "split",
+      "title": "Nomornya bagus, tetap jangan dipanasin",
+      "left": {
+        "label": "Lebih aman",
+        "items": [
+          "Pindahin ke mangkuk kaca atau keramik sebelum masuk microwave",
+          "Cuci pakai tangan",
+          "Nomor 7 dengan label biobased atau greenware"
+        ]
+      },
+      "right": {
+        "label": "Sebisanya hindari",
+        "items": [
+          "Microwave pakai wadah plastik",
+          "Wadah plastik masuk mesin cuci piring",
+          "Nomor 3, 6, dan 7 buat makanan"
+        ]
+      },
+      "note": "Udah telanjur punya? Nggak usah panik, ganti pelan-pelan."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 15: bayi kaget sendiri pas tidur, kenapa?",
+      "pill": "SIMPAN BUAT CEK DAPURMU",
+      "source": "Sumber: AAP, Key Points about Plastic Additives. Academy of Nutrition and Dietetics, How to Use Plastic Food Storage Containers. BPOM. Mississippi State University Extension.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP, Key Points about Plastic Additives: avoid plastics with recycling codes 3 (phthalates), 6 (styrene), and 7 (bisphenols) unless labelled biobased or greenware. avoid microwaving food in plastic if possible. do not put plastic food containers in the dishwasher.",
+    "Academy of Nutrition and Dietetics (eatright.org): 'In general, safer choices for food use are numbers 1, 2, 4 and 5.' never microwave in plastic food containers."
+  ]
+}

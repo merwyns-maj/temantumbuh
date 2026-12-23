@@ -1,0 +1,118 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-21T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "meaning",
+    "pola_hit": 40,
+    "scores": {
+      "universal": 8,
+      "number": 9,
+      "calming": 9,
+      "visual": 9,
+      "window": 5
+    }
+  },
+  "tiktok_title": "Bayi kaget sendiri pas tidur? Biasanya refleks Moro. Hilangnya umur berapa?",
+  "first_comment": "Bayimu paling kaget sama suara apa? 👇",
+  "caption": "Udah nyenyak, tiba-tiba tangannya kebuka lebar kayak mau jatuh. Biasanya itu refleks Moro. Kepalanya geser dikit atau ada suara keras, badannya langsung bereaksi.\n\nPaling sering di bulan pertama, terus mulai hilang setelah sekitar 2 bulan (AAP). Umumnya udah nggak ada di umur 3 sampai 4 bulan (MedlinePlus). Refleks bawaan lainnya juga ada masanya: nyari puting sampai 4 bulan, genggam jari kamu sampai 5 atau 6 bulan.\n\nCeritain ke dokter kalau cuma satu tangan yang gerak, atau masih kaget kayak gini lewat 4 bulan. Kalau kaget atau kakunya berulang tiap beberapa detik, sering pas baru bangun, videoin dan langsung ke dokter hari itu juga. Itu bisa jadi kejang.\n\nBayimu umur berapa sekarang?\n\nSumber: AAP HealthyChildren, MedlinePlus\n\n#refleksmoro #bayikaget #newborn #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "REFLEKS · 0-6 BULAN",
+      "lines": [
+        "Bayi kaget",
+        "sendiri pas tidur?",
+        "Biasanya refleks."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 116,
+      "sub": "Hilangnya umur berapa? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-kaget-cover.png",
+      "art_check": "Baby on its back on a flat empty mattress, arms flung open. No blanket, no pillow.",
+      "series_no": "#PatokanUmur 15"
+    },
+    {
+      "type": "ruler",
+      "title": "Refleks bawaan lahir ada masanya.",
+      "accent": "ada masanya.",
+      "from": 0,
+      "to": 6,
+      "unit": "bulan",
+      "ticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "bands": [
+        {
+          "from": 0,
+          "to": 4,
+          "label": "Kaget, tangan kebuka",
+          "sub": "mulai hilang di 2, habis di 3-4 bulan",
+          "tone": "terra"
+        },
+        {
+          "from": 0,
+          "to": 4,
+          "label": "Nyari puting",
+          "sub": "sampai 4 bulan",
+          "tone": "sun"
+        },
+        {
+          "from": 0,
+          "to": 6,
+          "label": "Genggam jari kamu",
+          "sub": "sampai 5-6 bulan",
+          "tone": "sage"
+        }
+      ],
+      "note": "Kagetnya paling sering di bulan pertama.",
+      "source": "Sumber: AAP HealthyChildren, MedlinePlus"
+    },
+    {
+      "type": "split",
+      "title": "Kaget biasa, atau perlu dicek?",
+      "left": {
+        "label": "Kaget biasa",
+        "items": [
+          "Tangan kebuka, terus nutup lagi",
+          "Ada pemicunya: suara, atau kepala kegeser",
+          "Umurnya masih di bawah 4 bulan"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter",
+        "items": [
+          "Cuma satu tangan yang gerak",
+          "Masih gini lewat 4 bulan",
+          "Kaget atau kaku berulang tiap beberapa detik: hari itu juga"
+        ]
+      },
+      "note": "Yang berulang-ulang gitu bisa kejang. Videoin, tunjukin ke dokter."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "Bekas suntik BCG jadi bisul. Normal nggak?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: AAP HealthyChildren, Newborn Reflexes dan Infantile Spasms. MedlinePlus, Moro reflex.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP HealthyChildren, Newborn Reflexes: Moro appears at birth, disappears 2 months. rooting 4 months. palmar grasp 5-6 months. Moro peaks in the first month and starts to disappear after about 2 months.",
+    "MedlinePlus, Moro reflex: normally goes away after 3 or 4 months. absence on one side suggests shoulder or nerve injury. abnormal in an older infant.",
+    "AAP HealthyChildren, Infantile Spasms: starts 2-12 months, body stiffens suddenly, series every 5-10 seconds, most common just after waking. talk to pediatrician right away, video it."
+  ]
+}

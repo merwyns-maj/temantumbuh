@@ -1,0 +1,122 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-19T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 46,
+    "scores": {
+      "universal": 9,
+      "number": 10,
+      "calming": 10,
+      "visual": 9,
+      "window": 8
+    }
+  },
+  "tiktok_title": "15 bulan belum jalan, normal? Rentang WHO 8 sampai 17,5 bulan",
+  "first_comment": "Anakmu jalan sendiri umur berapa? 👇",
+  "caption": "Sepupunya jalan di 11 bulan, anakmu 15 bulan masih rambatan. Bisa normal.\n\nDi studi WHO, anak sehat mulai jalan sendiri di umur 8 sampai 17,5 bulan. Sebelum itu biasanya lewat dulu: jalan sambil dituntun (6 sampai 13,5 bulan) dan berdiri sendiri (7 sampai 17 bulan). Rentangnya memang lebar.\n\nPatokan CDC: di 15 bulan, kebanyakan anak udah coba beberapa langkah. Di 18 bulan, kebanyakan udah jalan tanpa pegangan. Jadi kalau 18 bulan belum jalan sendiri, cek ke dokter anak. Kalau 15 bulan belum nyoba melangkah sama sekali, tanyain juga. Kemampuan yang udah bisa malah hilang? Jangan ditunggu.\n\nAnakmu jalan sendiri umur berapa?\n\nSumber: WHO Motor Development Study (2006), CDC, AAP\n\n#belajarjalan #anak15bulan #tumbuhkembang #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "JALAN · 8-18 BULAN",
+      "lines": [
+        "15 bulan",
+        "belum jalan?",
+        "Bisa normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 130,
+      "sub": "Lihat rentang aslinya →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-belum-jalan-cover.png",
+      "art_check": "Toddler standing holding a low table, one hand free. No baby walker, no shoes.",
+      "series_no": "#PatokanUmur 14"
+    },
+    {
+      "type": "ruler",
+      "title": "Rentang jalan itu lebar banget.",
+      "accent": "lebar banget.",
+      "from": 6,
+      "to": 18,
+      "unit": "bulan",
+      "ticks": [
+        6,
+        8,
+        10,
+        12,
+        15,
+        18
+      ],
+      "bands": [
+        {
+          "from": 6,
+          "to": 13.7,
+          "label": "Jalan sambil dituntun",
+          "sub": "6 sampai 13,5 bulan",
+          "tone": "sky"
+        },
+        {
+          "from": 6.9,
+          "to": 16.9,
+          "label": "Berdiri sendiri",
+          "sub": "7 sampai 17 bulan",
+          "tone": "sun"
+        },
+        {
+          "from": 8.2,
+          "to": 17.6,
+          "label": "Jalan sendiri",
+          "sub": "8 sampai 17,5 bulan",
+          "tone": "sage"
+        }
+      ],
+      "pins": [
+        {
+          "at": 15,
+          "label": "15 bulan",
+          "sub": "masih di dalam rentang"
+        }
+      ],
+      "source": "Sumber: WHO Motor Development Study, 2006"
+    },
+    {
+      "type": "split",
+      "title": "Tunggu dulu, atau cek?",
+      "left": {
+        "label": "Biasanya tinggal nunggu",
+        "items": [
+          "Udah rambatan atau mau dituntun",
+          "Makin hari makin berani",
+          "Udah nyoba selangkah dua langkah"
+        ]
+      },
+      "right": {
+        "label": "Cek ke dokter",
+        "items": [
+          "15 bulan belum nyoba melangkah: tanyain",
+          "18 bulan belum jalan sendiri",
+          "Kemampuan yang udah bisa malah hilang"
+        ]
+      },
+      "note": "Kalau ditanya kapan jalannya, jawab aja: masih di rentang WHO."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "Angka di bawah wadah makan anak itu kode apa?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: WHO Motor Development Study (2006). CDC, Milestones 15 dan 18 bulan. AAP HealthyChildren.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "WHO MGRS (2006), windows of achievement 1st-99th percentile: walking with assistance 5.9-13.7, standing alone 6.9-16.9, walking alone 8.2-17.6 months. https://www.rti.org/publication/motor-development-study-windows-achievement-six-gross-motor-development-milestones",
+    "CDC: 15 months 'Takes a few steps on his own'. 18 months 'Walks without holding on to anyone or anything'. act early if a milestone is missed or a skill is lost."
+  ]
+}
