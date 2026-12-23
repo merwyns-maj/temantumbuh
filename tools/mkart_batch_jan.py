@@ -470,11 +470,46 @@ def mpasi_asi():
     return svg_doc(WD, H, out, SUN_BG)
 
 
-COVERS = {'mpasi-piring': mpasi_piring, 'mpasi-jadwal': mpasi_jadwal, 'mpasi-asi': mpasi_asi, 'isap-jempol': isap_jempol, 'ingus': ingus, 'tantrum': tantrum, 'napas': napas, 'gumoh': gumoh, 'ngeces': ngeces, 'logo-obat': logo_obat, 'nafsu-makan': nafsu_makan,
+def gtm():
+    """Close-up: lips shut, eyes looking away from a full spoon."""
+    cx, cy, r = 500, 440, 330
+    out = blob([(200, 893), (260, 760), (420, 715), (600, 715), (750, 770), (800, 893)], SAGE, 2) + baby_head(cx, cy, r, 2, mood='tenang', look=(-26, 4))
+    out += f'<g transform="translate(70 40)">' + blob([(890, 520), (930, 470), (1010, 450), (1075, 500), (1060, 545), (920, 560)], '#F5D9A2', 1.8)
+    out += tube([(1060, 552), (1400, 660)], 30, SAGE_SH, 1.8) + blob([(860, 520), (985, 528), (1100, 520), (1080, 590), (985, 618), (890, 590)], SAGE, 1.8) + '</g>'
+    return svg_doc(WD, H, out, PINK_BG)
+
+
+def small_bowl(x, y, w):
+    return blob([(x - w * .4, y), (x, y - w * .2), (x + w * .4, y)], '#F5D9A2', 1.4) + blob([(x - w / 2, y), (x + w / 2, y), (x + w * .36, y + w * .36), (x - w * .36, y + w * .36)], WHITE, 1.6)
+
+
+def gtm_1():
+    out = small_bowl(120, 270, 160) + small_bowl(360, 270, 160)
+    out += line([(120, 200), (170, 140), (240, 122), (310, 140), (360, 200)], 1, 9, SAGE_SH) + line([(340, 190), (361, 203), (372, 178)], 1, 9, SAGE_SH)
+    return panel(out, MINT_BG)
+
+
+def gtm_2():
+    out = ellipse(240, 240, 168, 168, WHITE, 2.4)
+    out += '<path d="M240 240 L240 96 A144 144 0 0 1 240 384 Z" fill="#E07856"/>'
+    for h in range(12):
+        t = math.radians(h * 30)
+        out += ellipse(240 + math.sin(t) * 144, 240 - math.cos(t) * 144, 6, 6, INK, outline=False)
+    return panel(out + line([(240, 240), (240, 368)], 1, 13) + ellipse(240, 240, 13, 13, INK, outline=False), PINK_BG)
+
+
+def gtm_3():
+    slices = ''
+    for y in (170, 325):   # two snack plates, soft banana cut lengthwise
+        slices += ellipse(240, y, 158, 66, WHITE, 1.8) + tube([(150, y - 6), (240, y + 14), (330, y - 6)], 30, MUSTARD, 1.4) + line([(172, y - 2), (240, y + 12), (308, y - 2)], 1, 4, MUSTARD_SH)
+    return panel(slices, SUN_BG)
+
+
+COVERS = {'gtm': gtm, 'mpasi-piring': mpasi_piring, 'mpasi-jadwal': mpasi_jadwal, 'mpasi-asi': mpasi_asi, 'isap-jempol': isap_jempol, 'ingus': ingus, 'tantrum': tantrum, 'napas': napas, 'gumoh': gumoh, 'ngeces': ngeces, 'logo-obat': logo_obat, 'nafsu-makan': nafsu_makan,
           'coretan': coretan, 'pipis': pipis, 'bercak-biru': bercak, 'mata-juling': mata, 'belum-jalan': belum_jalan,
           'kode-plastik': kode_plastik, 'kaget': kaget, 'bcg': bcg, 'tinggi': tinggi, 'urutan-gigi': urutan_gigi, 'ngeden': ngeden,
           'omongan-jelas': omongan, 'main-sebelahan': main_sebelahan}
-PANELS = {'v3-mpasi-isi': mpasi_isi, 'v3-mpasi-6': lambda: mini_bowl(150, 26, SUN_BG, 3), 'v3-mpasi-9': lambda: mini_bowl(180, 31, PINK_BG, 5), 'v3-mpasi-12': lambda: mini_bowl(205, 36, MINT_BG, 5),
+PANELS = {'v3-gtm-1': gtm_1, 'v3-gtm-2': gtm_2, 'v3-gtm-3': gtm_3, 'v3-mpasi-isi': mpasi_isi, 'v3-mpasi-6': lambda: mini_bowl(150, 26, SUN_BG, 3), 'v3-mpasi-9': lambda: mini_bowl(180, 31, PINK_BG, 5), 'v3-mpasi-12': lambda: mini_bowl(205, 36, MINT_BG, 5),
           'v3-coretan-1': coretan_1, 'v3-coretan-2': coretan_2, 'v3-coretan-3': coretan_3, 'v3-bercak-1': bercak_1, 'v3-bercak-2': bercak_2,
           **{f'v3-bcg-{k + 1}': (lambda k=k: bcg_steps(k)) for k in range(4)}, 'v3-ingus-1': lambda: tissue('#D8ECF2', MINT_BG), 'v3-ingus-2': lambda: tissue('#B5C95A', SUN_BG), 'v3-ingus-3': lambda: tissue('#EDA6A0', PINK_BG),
           'v3-pup-1': pup_1, 'v3-pup-2': pup_2}

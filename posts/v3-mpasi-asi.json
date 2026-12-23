@@ -91,8 +91,8 @@
     },
     {
       "type": "close_v3",
-      "when": "SERI BERIKUTNYA",
-      "next": "#PatokanUmur 20: anak ngomong sendiri pas main, normal?",
+      "when": "SABTU DEPAN",
+      "next": "Anak GTM? Sering soal cara makannya.",
       "pill": "SIMPAN BUAT CEK NANTI",
       "source": "Sumber: Kemenkes, Yuk Cermati MPASI Anak. WHO, Infant and Young Child Feeding.",
       "disclaimer": true

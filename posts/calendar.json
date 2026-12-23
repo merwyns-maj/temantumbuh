@@ -1705,6 +1705,14 @@
    "status": "draft",
    "design": "v3",
    "tebar_post": null
+  },
+  {
+   "date": "2027-02-06",
+   "slot": "19:00",
+   "slug": "v3-gtm",
+   "status": "draft",
+   "design": "v3",
+   "tebar_post": null
   }
  ],
  "backlog": [
