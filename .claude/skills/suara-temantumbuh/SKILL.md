@@ -82,7 +82,20 @@ Say where it comes from, casually: *riset nemuin*, *kata IDAI*, *WHO nyaranin*. 
 
 Hooks and titles in sentence case, never all caps and never Title Case (Merwyn, 27 Oct 2026: no need to capslock everything). Emphasis comes from size and weight, not caps. Series tags may stay uppercase. No emoji on slides; at most two in a caption.
 
-## 7. Before and after
+## 7. Hooks
+
+Say what is normal or what it means, not what to do. 6 of our 7 hit carousels gave the answer on the cover (`pola-hit`, "Cover line").
+
+| Instruction or label | Hook |
+| --- | --- |
+| Stop pakai baby walker! | Belum jalan di 15 bulan? Bisa normal. |
+| Cara mengatasi bayi yang sering menyusu | Sering nyusu bukan tanda ASI kurang. |
+| Tips menghadapi anak yang menolak makan | Nutup mulut nggak selalu GTM. |
+
+- Name the worry in the parent's words, then calm it. Only write "bisa normal" when the source says so, and keep the "kapan cek ke dokter" line on slide 3.
+- No scare numbers, and no number a parent can't place.
+
+## 8. Before and after
 
 | AI-sounding | TemanTumbuh |
 | --- | --- |
@@ -92,7 +105,7 @@ Hooks and titles in sentence case, never all caps and never Title Case (Merwyn, 
 | Yuk simak 5 tips berikut untuk memaksimalkan tumbuh kembang si kecil! | 5 kebiasaan receh yang ngaruh banget ke otak anak. |
 | Sediakan berbagai benda yang aman untuk dieksplorasi oleh anak. | Kasih benda aman buat diulik: sendok, wadah plastik, kain. |
 
-## 8. The workflow
+## 9. The workflow
 
 1. Draft the post as a JSON spec (the renderer's input).
 2. Run `python tools/lint_copy.py <spec>.json`. Zero errors before anything else.
