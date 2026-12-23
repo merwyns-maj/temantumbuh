@@ -1,0 +1,128 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-26T19:00:00+07:00",
+  "tebar_post": "ce4bf27d-0399-4722-b2c9-9543e838b9ba",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 47,
+    "scores": {
+      "universal": 9,
+      "number": 10,
+      "calming": 8,
+      "visual": 10,
+      "window": 10
+    }
+  },
+  "tiktok_title": "Urutan tumbuh gigi susu per umur, dari seri sampai geraham",
+  "first_comment": "Gigi anakmu sekarang ada berapa? 👇",
+  "caption": "Taringnya belum ada, kok gerahamnya udah nongol? Memang gitu urutannya.\n\nPatokan ADA: gigi seri tengah 6 sampai 12 bulan, biasanya yang bawah duluan. Seri samping 9 sampai 16 bulan. Geraham pertama 13 sampai 19 bulan. Baru taring, 16 sampai 23 bulan. Terakhir geraham kedua, 23 sampai 33 bulan. Totalnya 20 gigi susu.\n\nUmurnya beda-beda banget tiap anak, dan urutannya kadang juga ketuker. Kunjungan pertama ke dokter gigi disaranin pas gigi pertama muncul atau paling lambat umur 1 tahun. Kalau umur 1 tahun belum ada gigi, tanyain sekalian di kunjungan itu.\n\nGigi anakmu sekarang ada berapa, umur berapa?\n\nSumber: American Dental Association, MSD Manual, AAP, IDAI\n\n#tumbuhgigi #gigisusu #gigianak #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "GIGI SUSU · 6-33 BULAN",
+      "lines": [
+        "Geraham muncul",
+        "sebelum taring?",
+        "Memang gitu."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 118,
+      "sub": "Ini urutan lengkapnya →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-urutan-gigi-cover.png",
+      "art_check": "Open smiling baby mouth with two lower and two upper front teeth and first molars, gap where canines go.",
+      "series_no": "#PatokanUmur 17"
+    },
+    {
+      "type": "ruler",
+      "title": "Urutan gigi susu, per umur",
+      "from": 6,
+      "to": 33,
+      "unit": "bulan",
+      "ticks": [
+        6,
+        12,
+        18,
+        24,
+        33
+      ],
+      "bands": [
+        {
+          "from": 6,
+          "to": 12,
+          "label": "1. Seri tengah",
+          "sub": "6-12 bulan",
+          "tone": "sky"
+        },
+        {
+          "from": 9,
+          "to": 16,
+          "label": "2. Seri samping",
+          "sub": "9-16 bulan",
+          "tone": "sage"
+        },
+        {
+          "from": 13,
+          "to": 19,
+          "label": "3. Geraham pertama",
+          "sub": "13-19 bulan",
+          "tone": "terra"
+        },
+        {
+          "from": 16,
+          "to": 23,
+          "label": "4. Taring",
+          "sub": "16-23 bulan",
+          "tone": "sun"
+        },
+        {
+          "from": 23,
+          "to": 33,
+          "label": "5. Geraham kedua",
+          "sub": "23-33 bulan",
+          "tone": "sage"
+        }
+      ],
+      "note": "Totalnya 20. Urutannya kadang ketuker.",
+      "source": "Sumber: American Dental Association (atas dan bawah digabung)"
+    },
+    {
+      "type": "split",
+      "title": "Tinggal nunggu, atau cek?",
+      "left": {
+        "label": "Biasanya tinggal nunggu",
+        "items": [
+          "Umur 10 bulan masih ompong",
+          "Gigi atas duluan dari bawah",
+          "Ada celah di tempat taring"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter gigi",
+        "items": [
+          "Gigi pertama muncul, atau umur 1 tahun: kunjungan pertama",
+          "Umur 1 tahun belum ada gigi: tanyain di kunjungan itu",
+          "Gigi ada bercak putih atau garis hitam"
+        ]
+      }
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "Ingus hijau itu tandanya apa?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: American Dental Association, Primary Tooth Development. MSD Manual, Tooth Eruption Times. AAP, IDAI, Kemenkes.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "ADA MouthHealthy, primary tooth development: upper central 8-12, lateral 9-13, canine 16-22, first molar 13-19, second molar 25-33. lower central 6-10, lateral 10-16, canine 17-23, first molar 14-18, second molar 23-31 months.",
+    "MSD Manual: age at eruption varies greatly. 20 baby teeth.",
+    "First dental visit by first tooth or age 1: AAP/ADA (to be verified by cek-fakta). No teeth by 18 months: to be verified by cek-fakta."
+  ]
+}

@@ -1,0 +1,333 @@
+date,slug,claim,verdict,source
+2026-12-23,v3-tantrum,Tantrum di umur 2 tahun itu normal,OK,https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Temper-Tantrums.aspx
+2026-12-23,v3-tantrum,"Umur 1,5-2 tahun: sekitar 9 dari 10 anak tantrum",OK,https://statpearls.com/sp/al/36/29919/
+2026-12-23,v3-tantrum,"Umur 2,5-3 tahun: sekitar 9 dari 10 anak tantrum",OK,https://statpearls.com/sp/al/36/29919/
+2026-12-23,v3-tantrum,"Umur 3,5-4 tahun: sekitar 6 dari 10 anak tantrum",OK,https://statpearls.com/sp/al/36/29919/
+2026-12-23,v3-tantrum,Kebanyakan tantrum cuma beberapa menit,OK,https://statpearls.com/sp/al/36/29919/
+2026-12-23,v3-tantrum,Biasanya wajar di umur 1 sampai 4 tahun,OK,https://www.msdmanuals.com/professional/pediatrics/behavioral-problems-in-children/temper-tantrums
+2026-12-23,v3-tantrum,Habis tantrum main lagi kayak biasa itu wajar,OK,https://statpearls.com/sp/al/36/29919/
+2026-12-23,v3-tantrum,Obrolin sama dokter kalau tantrum sering lewat 15 menit,OK,https://www.msdmanuals.com/professional/pediatrics/behavioral-problems-in-children/temper-tantrums
+2026-12-23,v3-tantrum,Obrolin sama dokter kalau tantrum berkali-kali dalam sehari,OK,https://www.msdmanuals.com/professional/pediatrics/behavioral-problems-in-children/temper-tantrums
+2026-12-23,v3-tantrum,Obrolin sama dokter kalau dia nyakitin diri sendiri atau orang lain,OK,https://statpearls.com/sp/al/36/29919/
+2026-12-23,v3-tantrum,Obrolin sama dokter kalau tantrum masih sering setelah umur 5 tahun,OK,https://statpearls.com/sp/al/36/29919/
+2026-12-23,v3-tantrum,"Maunya banyak, kata-katanya belum cukup",OK,https://www.nhs.uk/baby/babys-development/behaviour/temper-tantrums/
+2026-12-23,v3-tantrum,Menjelang 4 tahun tantrum mulai berkurang,OK,https://www.nhs.uk/baby/babys-development/behaviour/temper-tantrums/
+2026-12-23,v3-napas,Napas bayi memang lebih cepat,OK,https://healthcare.utah.edu/the-scope/kids-zone/all/2017/12/how-tell-if-your-newborn-having-trouble-breathing
+2026-12-23,v3-napas,Napas cepat di bawah 2 bulan: 60 kali per menit atau lebih,OK,https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/eri-ch-14-01-operationalguidance-2015-imnci-chart-booklet.pdf
+2026-12-23,v3-napas,Napas cepat umur 2-12 bulan: 50 kali per menit atau lebih,OK,https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/eri-ch-14-01-operationalguidance-2015-imnci-chart-booklet.pdf
+2026-12-23,v3-napas,Napas cepat umur 1-5 tahun: 40 kali per menit atau lebih,OK,https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/eri-ch-14-01-operationalguidance-2015-imnci-chart-booklet.pdf
+2026-12-23,v3-napas,Sampai batas napas cepat atau lebih: periksain (semua umur),Overstated,https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/eri-ch-14-01-operationalguidance-2015-imnci-chart-booklet.pdf
+2026-12-23,v3-napas,"Hitung napas 1 menit penuh, pas anak tenang",OK,https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/eri-ch-14-01-operationalguidance-2015-imnci-chart-booklet.pdf
+2026-12-23,v3-napas,Hitung napas boleh pas anak tidur,No source,https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/eri-ch-14-01-operationalguidance-2015-imnci-chart-booklet.pdf
+2026-12-23,v3-napas,"Di bawah 6 bulan, berhenti napas 5 sampai 10 detik terus lanjut lagi itu wajar",OK,https://my.clevelandclinic.org/health/diseases/periodic-breathing
+2026-12-23,v3-napas,Pas tidur napas lebih pelan,OK,https://healthcare.utah.edu/the-scope/kids-zone/all/2017/12/how-tell-if-your-newborn-having-trouble-breathing
+2026-12-23,v3-napas,Dada ketarik ke dalam tiap napas: langsung ke IGD,OK,https://healthcare.utah.edu/the-scope/kids-zone/all/2017/12/how-tell-if-your-newborn-having-trouble-breathing
+2026-12-23,v3-napas,Bibir atau kulit kebiruan: langsung ke IGD,OK,https://my.clevelandclinic.org/health/diseases/periodic-breathing
+2026-12-23,v3-napas,Berhenti napas lebih dari 10 detik: langsung ke IGD,OK,https://my.clevelandclinic.org/health/diseases/periodic-breathing
+2026-12-23,v3-napas,Susah dibangunin: langsung ke IGD,OK,https://my.clevelandclinic.org/health/diseases/periodic-breathing
+2026-12-23,v3-napas,Batuk dan napas cepat: periksain hari itu juga (semua umur),Overstated,https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/eri-ch-14-01-operationalguidance-2015-imnci-chart-booklet.pdf
+2026-12-23,v3-napas,Bayi baru lahir umumnya napas 40 sampai 60 kali semenit,OK,https://healthcare.utah.edu/the-scope/kids-zone/all/2017/12/how-tell-if-your-newborn-having-trouble-breathing
+2026-12-23,v3-napas,"Hitung satu menit penuh, pas dia tenang atau tidur",No source,https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/eri-ch-14-01-operationalguidance-2015-imnci-chart-booklet.pdf
+2026-12-23,v3-napas,"Sampai batas napas cepat atau lebih, bawa ke puskesmas atau dokter (semua umur)",Overstated,https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/eri-ch-14-01-operationalguidance-2015-imnci-chart-booklet.pdf
+2026-12-23,v3-napas,"dr. Wahyuni Indawati, Sp.A(K), ANTARA, 17 Nov 2024",OK,https://kupang.antaranews.com/berita/142625/deteksi-dini-pneumonia-lewat-hitung-napas-dalam-1-menit
+2026-12-23,v3-gumoh,Gumoh habis nyusu bisa normal,OK,https://jogja.antaranews.com/berita/837260/idai-jelaskan-alasan-gumoh-normal-terjadi-pada-bayi
+2026-12-23,v3-gumoh,Umur 0-3 bulan: sekitar 5 dari 10 bayi gumoh tiap hari,OK,https://www.aafp.org/pubs/afp/issues/2015/1015/p705.html
+2026-12-23,v3-gumoh,Umur 4 bulan: sekitar 7 dari 10 bayi gumoh tiap hari,OK,https://www.aafp.org/pubs/afp/issues/2015/1015/p705.html
+2026-12-23,v3-gumoh,Umur 7 bulan: sekitar 1 dari 10 bayi gumoh tiap hari,OK,https://www.aafp.org/pubs/afp/issues/2015/1015/p705.html
+2026-12-23,v3-gumoh,Umur 10-14 bulan: di bawah 5% bayi gumoh tiap hari,OK,https://www.aafp.org/pubs/afp/issues/2015/1015/p705.html
+2026-12-23,v3-gumoh,Gumoh paling ramai di umur 4 bulan,OK,https://www.aafp.org/pubs/afp/issues/2015/1015/p705.html
+2026-12-23,v3-gumoh,"Gumoh biasa: nggak maksa, bayi ceria, mau nyusu, berat badan naik",OK,https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/GERD-Reflux.aspx
+2026-12-23,v3-gumoh,Gumoh hijau atau ada darah: ke dokter,OK,https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/GERD-Reflux.aspx
+2026-12-23,v3-gumoh,Gumoh nyemprot terus-terusan: ke dokter,OK,https://www.aafp.org/pubs/afp/issues/2015/1015/p705.html
+2026-12-23,v3-gumoh,Nolak nyusu atau berat badan susah naik: ke dokter,OK,https://jogja.antaranews.com/berita/837260/idai-jelaskan-alasan-gumoh-normal-terjadi-pada-bayi
+2026-12-23,v3-gumoh,Baru mulai muntah setelah umur 6 bulan: ke dokter,OK,https://www.aafp.org/pubs/afp/issues/2015/1015/p705.html
+2026-12-23,v3-gumoh,Muntah hijau: langsung ke IGD,OK,https://www.aafp.org/pubs/afp/issues/2015/1015/p705.html
+2026-12-23,v3-gumoh,Kebanyakan gumoh selesai sebelum ulang tahun pertama,OK,https://www.aafp.org/pubs/afp/issues/2015/1015/p705.html
+2026-12-23,v3-gumoh,"Sebagian besar gumoh proses normal: katup lambung belum matang, lambung kecil, minumnya cair (dr. Sri Kesuma Astuti, IDAI)",OK,https://jogja.antaranews.com/berita/837260/idai-jelaskan-alasan-gumoh-normal-terjadi-pada-bayi
+2026-12-23,v3-ngeces,Ngeces umur 2-24 bulan itu normal,Overstated,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,Ngeces belum tentu mau tumbuh gigi,OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,Ngeces biasa di umur 2 sampai 18 bulan,OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,Setelah 18 bulan ngeces biasanya berkurang,OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,"Kelenjar ludah udah rajin, otot nelen belum kuat",OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,Ngeces makin banyak pas masukin tangan ke mulut,No source,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,Dagu agak merah kena ludah itu biasa,OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,Ngeces dengan demam atau kelihatan sakit: ke dokter,OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,Ngeces dan susah nelen: ke dokter,OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,"Lewat masanya, ludah masih susah ditahan: ke dokter",OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,Tiba-tiba ngeces sambil susah napas atau kayak tersedak: langsung ke IGD,OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,Kelenjar ludah mulai rajin di umur 2 sampai 3 bulan,OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-ngeces,Lap pelan biar nggak jadi ruam di dagu,OK,https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx
+2026-12-23,v3-logo-obat,"Lingkaran hijau: obat bebas, tanpa resep, contoh parasetamol",OK,https://keslan.kemkes.go.id/view_artikel/4482/kenali-penggolongan-obat-di-indonesia-jangan-salah-pilih-gunakan-obat-secara-bijak
+2026-12-23,v3-logo-obat,"Lingkaran biru: bebas terbatas, tanpa resep, baca tanda peringatan, contoh CTM",OK,https://keslan.kemkes.go.id/view_artikel/4482/kenali-penggolongan-obat-di-indonesia-jangan-salah-pilih-gunakan-obat-secara-bijak
+2026-12-23,v3-logo-obat,"Lingkaran merah K: obat keras, pakai resep dokter, contoh amoksisilin",OK,https://keslan.kemkes.go.id/view_artikel/4482/kenali-penggolongan-obat-di-indonesia-jangan-salah-pilih-gunakan-obat-secara-bijak
+2026-12-23,v3-logo-obat,Warna di bungkus obat nunjukin cara belinya,Overstated,https://keslan.kemkes.go.id/view_artikel/4482/kenali-penggolongan-obat-di-indonesia-jangan-salah-pilih-gunakan-obat-secara-bijak
+2026-12-23,v3-logo-obat,"Takar obat pakai sendok atau gelas bawaannya, bukan sendok dapur",OK,https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Choosing-Over-the-Counter-Medicines-for-Your-Child.aspx
+2026-12-23,v3-logo-obat,Obat batuk pilek di bawah 4 tahun: tanya dokter dulu,OK,https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Choosing-Over-the-Counter-Medicines-for-Your-Child.aspx
+2026-12-23,v3-logo-obat,Ibuprofen di bawah 6 bulan: tanya dokter dulu,OK,https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Choosing-Over-the-Counter-Medicines-for-Your-Child.aspx
+2026-12-23,v3-logo-obat,Bayi di bawah 3 bulan demam 38°C: langsung periksa,OK,https://jogja.antaranews.com/berita/859574/rekomendasi-penanganan-demam-pada-bayi-berusia-di-bawah-tiga-bulan
+2026-12-23,v3-logo-obat,"Hijau dan biru tetap obat, ada aturan pakainya",OK,https://keslan.kemkes.go.id/view_artikel/4482/kenali-penggolongan-obat-di-indonesia-jangan-salah-pilih-gunakan-obat-secara-bijak
+2026-12-23,v3-nafsu-makan,"Lewat 1 tahun makannya dikit, bisa normal",OK,https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/feeding-and-nutrition-your-one-year-old.aspx
+2026-12-23,v3-nafsu-makan,"Berat 2x di 5 bulan, 3x di 1 tahun, hampir 4x di 2 tahun",OK,https://msdmanuals.com/professional/pediatrics/growth-and-development/physical-growth-of-infants-and-children
+2026-12-23,v3-nafsu-makan,"Tumbuhnya melambat, jadi butuh makan lebih sedikit",OK,https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/feeding-and-nutrition-your-one-year-old.aspx
+2026-12-23,v3-nafsu-makan,"1.000 kalori sehari, dibagi 3 kali makan dan 2 kali camilan",Overstated,https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/feeding-and-nutrition-your-one-year-old.aspx
+2026-12-23,v3-nafsu-makan,"1.000 kalori sehari, dihitung per beberapa hari",Overstated,https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/feeding-and-nutrition-your-one-year-old.aspx
+2026-12-23,v3-nafsu-makan,Tetap timbang tiap bulan,OK,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2026-12-23,v3-nafsu-makan,"Ke dokter kalau berat turun, nggak naik, atau grafiknya mendatar",OK,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2026-12-23,v3-nafsu-makan,Ke dokter kalau nolak hampir semua makanan,No source,https://www.msdmanuals.com/id/home/masalah-kesehatan-anak/masalah-perilaku-pada-anak-anak/masalah-perilaku-makan-pada-anak-anak
+2026-12-23,v3-nafsu-makan,Ke dokter kalau sering tersedak pas makan,OK,https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/
+2026-12-23,v3-nafsu-makan,"Hari ini dikit, besok banyak: biasanya fase",OK,https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/feeding-and-nutrition-your-one-year-old.aspx
+2026-12-23,v3-nafsu-makan,Tetap aktif main: biasanya fase,No source,https://www.msdmanuals.com/id/home/masalah-kesehatan-anak/masalah-perilaku-pada-anak-anak/masalah-perilaku-makan-pada-anak-anak
+2026-12-23,v3-nafsu-makan,Berat masih naik di buku KIA: biasanya fase,OK,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2026-12-23,v3-coretan,"Umur 2 tahun masih coretan, normal",OK,https://zerotothree.org/resource/learning-to-write-and-draw
+2026-12-23,v3-coretan,"15 bulan sampai 2,5 tahun coretan bebas",OK,https://zerotothree.org/resource/learning-to-write-and-draw
+2026-12-23,v3-coretan,"2 sampai 3 tahun mulai diatur, garis atau putaran diulang",OK,https://zerotothree.org/resource/learning-to-write-and-draw
+2026-12-23,v3-coretan,3 sampai 5 tahun gambar orang atau benda,OK,https://zerotothree.org/resource/learning-to-write-and-draw
+2026-12-23,v3-coretan,Awalnya kepala sama kaki aja,OK,https://www.frontiersin.org/articles/10.3389/fpsyg.2015.00812/full
+2026-12-23,v3-coretan,18 bulan udah nyoret-nyoret,OK,https://cdc.gov/act-early/milestones/18-months.html
+2026-12-23,v3-coretan,3 tahun bisa niru gambar lingkaran,OK,https://cdc.gov/act-early/milestones/3-years.html
+2026-12-23,v3-coretan,4 tahun gambar orang dengan 3 bagian tubuh atau lebih,OK,https://www.cdc.gov/ncbddd/actearly/milestones/milestones-4yr.html
+2026-12-23,v3-coretan,4 tahun belum gambar orang,Overstated,https://www.cdc.gov/ncbddd/actearly/milestones/milestones-4yr.html
+2026-12-23,v3-coretan,Patokan CDC: yang udah bisa dilakuin 3 dari 4 anak,Overstated,https://cdc.gov/act-early/milestones/3-years.html
+2026-12-23,v3-coretan,Umurnya saling tumpang tindih,OK,https://zerotothree.org/resource/learning-to-write-and-draw
+2026-12-23,v3-coretan,Ke dokter kalau belum sampai patokan atau ada kemampuan hilang,OK,https://www.cdc.gov/ncbddd/actearly/milestones/milestones-4yr.html
+2026-12-23,v3-coretan,Kasih krayon gede dan kertas lebar,No source,https://zerotothree.org/resource/learning-to-write-and-draw
+2026-12-23,v3-coretan,"Tanya ceritanya, jangan dibenerin",OK,https://zerotothree.org/resource/learning-to-write-and-draw
+2026-12-23,v3-pipis,"Hari 1 sampai 5: 1, 2, 3, 4, 5 popok basah",OK,https://www.hse.ie/babies-children/breastfeeding/a-good-start/is-your-baby-getting-enough-breast-milk/
+2026-12-23,v3-pipis,"Mulai hari ke-6: 6 atau lebih sehari, tanda cukup ASI",OK,https://www.hse.ie/babies-children/breastfeeding/a-good-start/is-your-baby-getting-enough-breast-milk/
+2026-12-23,v3-pipis,Pipis kuning pucat atau bening,OK,https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx
+2026-12-23,v3-pipis,Kemenkes: pipis lebih dari 6 kali sehari tanda cukup ASI,No source,https://kms.kemkes.go.id/contents/1721203867753-TandakecukupanASIpadabayiyahyarena.pdf
+2026-12-23,v3-pipis,Nyusu 8 sampai 12 kali sehari,OK,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2026-12-23,v3-pipis,Berat balik ke berat lahir di hari 10 sampai 14,No source,https://kms.kemkes.go.id/contents/1721203867753-TandakecukupanASIpadabayiyahyarena.pdf
+2026-12-23,v3-pipis,Berat balik ke berat lahir di hari 10 sampai 14,No source,https://kms.kemkes.go.id/contents/1721203867753-TandakecukupanASIpadabayiyahyarena.pdf
+2026-12-23,v3-pipis,Hubungi kalau popok basah jauh di bawah itu,Overstated,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2026-12-23,v3-pipis,"Hubungi kalau popoknya jauh di bawah itu, pekat, atau lemas",Overstated,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2026-12-23,v3-pipis,"Lemas, susah dibangunin: hubungi bidan atau dokter",Overstated,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2026-12-23,v3-pipis,Pipisnya pekat: hubungi,OK,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2026-12-23,v3-pipis,Berat turun lebih dari 10%: hubungi,OK,https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx
+2026-12-23,v3-pipis,"Sumber: Kemenkes, Tanda Kecukupan ASI",No source,https://kms.kemkes.go.id/contents/1721203867753-TandakecukupanASIpadabayiyahyarena.pdf
+2026-12-23,v3-bercak-biru,"Biru di pantat atau punggung bawah biasanya tanda lahir, bukan memar",OK,https://my.clevelandclinic.org/health/diseases/congenital-dermal-melanocytosis
+2026-12-23,v3-bercak-biru,"Umum banget di anak Asia, paling sering di pantat dan punggung bawah",OK,https://www.rch.org.au/kidsinfo/fact_sheets/Congenital_dermal_melanocytosis/
+2026-12-23,v3-bercak-biru,"Memar berubah warna, ukuran, bentuk dalam beberapa hari",OK,https://www.rch.org.au/kidsinfo/fact_sheets/Congenital_dermal_melanocytosis/
+2026-12-23,v3-bercak-biru,"Tanda lahir biru keabuan, rata, tetap berbulan-bulan, nggak sakit",OK,https://www.rch.org.au/kidsinfo/fact_sheets/Congenital_dermal_melanocytosis/
+2026-12-23,v3-bercak-biru,"Banyak hilang di tahun pertama, sebagian besar hilang umur 6 sampai 10 tahun",OK,https://my.clevelandclinic.org/health/diseases/congenital-dermal-melanocytosis
+2026-12-23,v3-bercak-biru,Nggak perlu diobatin,OK,https://www.rch.org.au/kidsinfo/fact_sheets/Congenital_dermal_melanocytosis/
+2026-12-23,v3-bercak-biru,Ke dokter kalau luas banget atau makin besar,OK,https://www.rch.org.au/kidsinfo/fact_sheets/Congenital_dermal_melanocytosis/
+2026-12-23,v3-bercak-biru,Lebih cepat kalau ragu itu memar,OK,https://www.rch.org.au/kidsinfo/fact_sheets/Congenital_dermal_melanocytosis/
+2026-12-23,v3-bercak-biru,Kamu ragu itu memar: tunjukin ke dokter,Overstated,https://www.uhsussex.nhs.uk/wp-content/uploads/2022/09/My-baby-has-a-bruise-or-unusual-skin-mark.pdf
+2026-12-23,v3-bercak-biru,Tunjukin ke dokter pas kontrol biar dicatat,No source,https://www.rch.org.au/kidsinfo/fact_sheets/Congenital_dermal_melanocytosis/
+2026-12-23,v3-mata-juling,"Di bawah 4 bulan kadang juling, wajar",OK,https://healthychildren.org/English/health-issues/conditions/eyes/Pages/Warning-Signs-of-Vison-Problems-in-Children.aspx
+2026-12-23,v3-mata-juling,Otot matanya belum kompak,OK,https://health.clevelandclinic.org/newborn-cross-eyed
+2026-12-23,v3-mata-juling,Sekitar 4 bulan dua mata biasanya gerak bareng,OK,https://health.clevelandclinic.org/newborn-cross-eyed
+2026-12-23,v3-mata-juling,Hubungi dokter kalau masih nyilang setelah umur 6 bulan,Wrong,https://healthychildren.org/English/health-issues/conditions/eyes/Pages/Warning-Signs-of-Vison-Problems-in-Children.aspx
+2026-12-23,v3-mata-juling,Lewat 6 bulan masih nyilang: cek ke dokter,Wrong,https://healthychildren.org/English/health-issues/conditions/eyes/Pages/Warning-Signs-of-Vison-Problems-in-Children.aspx
+2026-12-23,v3-mata-juling,Hubungi dokter: masih gitu setelah 6 bulan,Wrong,https://healthychildren.org/English/health-issues/conditions/eyes/Pages/Warning-Signs-of-Vison-Problems-in-Children.aspx
+2026-12-23,v3-mata-juling,Hubungi dokter kalau sering nyilang atau lebih dari beberapa detik,OK,https://health.clevelandclinic.org/newborn-cross-eyed
+2026-12-23,v3-mata-juling,Ada yang cuma kelihatan juling karena hidung lebar dan lipatan kulit,OK,https://health.clevelandclinic.org/newborn-cross-eyed
+2026-12-23,v3-mata-juling,Cuma kelihatan juling karena hidungnya lebar: biasanya wajar,Overstated,https://aao.org/eye-health/diseases/pseudostrabismus
+2026-12-23,v3-mata-juling,"Juling bisa ditangani, makin cepat ketahuan makin baik",OK,https://health.clevelandclinic.org/newborn-cross-eyed
+2026-12-23,v3-mata-juling,Sumber: Cleveland Clinic saja,Overstated,https://healthychildren.org/English/health-issues/conditions/eyes/Pages/Warning-Signs-of-Vison-Problems-in-Children.aspx
+2026-12-23,v3-belum-jalan,"Jalan sambil dituntun: 6 sampai 13,5 bulan",OK,https://www.rti.org/publication/motor-development-study-windows-achievement-six-gross-motor-development-milestones
+2026-12-23,v3-belum-jalan,Berdiri sendiri: 7 sampai 17 bulan,OK,https://www.rti.org/publication/motor-development-study-windows-achievement-six-gross-motor-development-milestones
+2026-12-23,v3-belum-jalan,"Jalan sendiri: 8 sampai 17,5 bulan",OK,https://www.rti.org/publication/motor-development-study-windows-achievement-six-gross-motor-development-milestones
+2026-12-23,v3-belum-jalan,"15 bulan belum jalan bisa normal, masih di dalam rentang",OK,https://www.rti.org/publication/motor-development-study-windows-achievement-six-gross-motor-development-milestones
+2026-12-23,v3-belum-jalan,CDC: di 15 bulan kebanyakan anak udah coba beberapa langkah,OK,https://www.cdc.gov/act-early/milestones-in-action/15-months.html
+2026-12-23,v3-belum-jalan,CDC: di 18 bulan kebanyakan udah jalan tanpa pegangan,OK,https://www.cdc.gov/act-early/milestones-in-action/18-months.html
+2026-12-23,v3-belum-jalan,18 bulan belum jalan sendiri: cek ke dokter,OK,https://www.cdc.gov/ncbddd/actearly/milestones/checklist/18-Month-Checklist-form.html
+2026-12-23,v3-belum-jalan,Belum sampai 18 bulan: biasanya tinggal nunggu,Overstated,https://www.cdc.gov/act-early/milestones-in-action/15-months.html ; https://www.cdc.gov/ncbddd/actearly/milestones/checklist/18-Month-Checklist-form.html
+2026-12-23,v3-belum-jalan,Kemampuan yang udah bisa malah hilang: cek ke dokter,No source,https://cdc.gov/act-early/families/concerned.html
+2026-12-23,v3-belum-jalan,Gerak kanan dan kirinya beda: cek ke dokter,No source,https://www.healthychildren.org/English/ages-stages/baby/Pages/Is-Your-Babys-Physical-Development-on-Track.aspx
+2026-12-23,v3-kode-plastik,"Angka di segitiga itu kode jenis plastiknya, 1 sampai 7",OK,https://www.eatright.org/food/home-food-safety/safe-food-storage/how-to-use-plastic-food-storage-containers
+2026-12-23,v3-kode-plastik,"1, 2, 4, dan 5 umumnya lebih disaranin buat makanan",OK,https://www.eatright.org/food/home-food-safety/safe-food-storage/how-to-use-plastic-food-storage-containers
+2026-12-23,v3-kode-plastik,"AAP nyaranin hindari 3, 6, dan 7",OK,https://www.aap.org/en/patient-care/environmental-health/promoting-healthy-environments-for-children/plasticizers/
+2026-12-23,v3-kode-plastik,Nomor 7 berlabel biobased atau greenware dikecualikan,OK,https://www.aap.org/en/patient-care/environmental-health/promoting-healthy-environments-for-children/plasticizers/
+2026-12-23,v3-kode-plastik,3 PVC bisa ada ftalat,OK,https://www.aap.org/en/patient-care/environmental-health/promoting-healthy-environments-for-children/plasticizers/
+2026-12-23,v3-kode-plastik,"7 campuran, sebagian ada bisfenol",OK,https://www.eatright.org/food/home-food-safety/safe-food-storage/how-to-use-plastic-food-storage-containers
+2026-12-23,v3-kode-plastik,"Sebisanya jangan microwave pakai wadah plastik, pindahin ke kaca atau keramik",OK,https://www.aap.org/en/patient-care/environmental-health/promoting-healthy-environments-for-children/plasticizers/
+2026-12-23,v3-kode-plastik,"Wadah plastik jangan masuk mesin cuci piring, cuci pakai tangan",OK,https://www.aap.org/en/patient-care/environmental-health/promoting-healthy-environments-for-children/plasticizers/
+2026-12-23,v3-kode-plastik,"Nama resin dan contoh barang: PET botol air, HDPE jeriken, LDPE kantong, PP kotak makan, PS termasuk styrofoam",No source,https://extension.msstate.edu/publications/know-the-numbers-reduce-plastic-waste
+2026-12-23,v3-kaget,Bayi kaget sendiri pas tidur: itu refleks (Moro),Overstated,https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx
+2026-12-23,v3-kaget,"Paling sering di bulan pertama, mulai hilang setelah sekitar 2 bulan",OK,https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx
+2026-12-23,v3-kaget,Kaget: mulai hilang di 2 bulan,OK,https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx
+2026-12-23,v3-kaget,Umumnya udah nggak ada di umur 3 sampai 4 bulan,OK,https://medlineplus.gov/ency/article/003293.htm
+2026-12-23,v3-kaget,Nyari puting sampai 4 bulan,OK,https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx
+2026-12-23,v3-kaget,Genggam jari sampai 5 atau 6 bulan,OK,https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx
+2026-12-23,v3-kaget,Cuma satu tangan yang gerak: ke dokter,OK,https://medlineplus.gov/ency/article/003293.htm
+2026-12-23,v3-kaget,Masih kaget lewat 4 bulan: ke dokter,OK,https://medlineplus.gov/ency/article/003293.htm
+2026-12-23,v3-kaget,"Tangan kebuka itu kaget biasa, yang perlu dicek badan kaku berulang",Overstated,https://www.healthychildren.org/English/health-issues/conditions/seizures/Pages/Infantile-Spasms-What-Parents-Need-to-Know.aspx
+2026-12-23,v3-kaget,"Yang berulang bisa kejang, videoin, langsung ke dokter, sering pas baru bangun",OK,https://www.healthychildren.org/English/health-issues/conditions/seizures/Pages/Infantile-Spasms-What-Parents-Need-to-Know.aspx
+2026-12-23,v3-bcg,Minggu 2 sampai 3 mulai merah,OK,https://keslan.kemkes.go.id/view_artikel/785/mengenal-bcg-itis-reaksi-abnormal-pasca-imunisasi-bcg
+2026-12-23,v3-bcg,"Minggu 3 sampai 4 jadi benjolan 5 sampai 15 mm, bisa bernanah",OK,https://keslan.kemkes.go.id/view_artikel/785/mengenal-bcg-itis-reaksi-abnormal-pasca-imunisasi-bcg
+2026-12-23,v3-bcg,Berkoreng sampai sekitar minggu 13,Wrong,https://keslan.kemkes.go.id/view_artikel/785/mengenal-bcg-itis-reaksi-abnormal-pasca-imunisasi-bcg
+2026-12-23,v3-bcg,Akhirnya tinggal parut datar 3 sampai 7 mm,Overstated,https://keslan.kemkes.go.id/view_artikel/785/mengenal-bcg-itis-reaksi-abnormal-pasca-imunisasi-bcg
+2026-12-23,v3-bcg,Bekas BCG jadi bisul atau bernanah umumnya normal,OK,https://keslan.kemkes.go.id/view_artikel/785/mengenal-bcg-itis-reaksi-abnormal-pasca-imunisasi-bcg
+2026-12-23,v3-bcg,Sembuhnya bisa berbulan-bulan,OK,https://www.nhs.uk/vaccinations/bcg-vaccine-for-tuberculosis-tb
+2026-12-23,v3-bcg,"Biarin kebuka, kalau basah tutup kasa kering, bukan plester",OK,https://www.nhs.uk/vaccinations/bcg-vaccine-for-tuberculosis-tb
+2026-12-23,v3-bcg,Jangan dipencet,No source,https://royalberkshire.nhs.uk/media/2fzj3wtq/care-of-bcg-vaccination-site.pdf
+2026-12-23,v3-bcg,Lewat 4 bulan belum sembuh: ke dokter,OK,https://keslan.kemkes.go.id/view_artikel/785/mengenal-bcg-itis-reaksi-abnormal-pasca-imunisasi-bcg
+2026-12-23,v3-bcg,"Benjolan ketiak 15 mm atau lebih, atau merah: ke dokter, yang kecil masih bisa normal",OK,https://keslan.kemkes.go.id/view_artikel/785/mengenal-bcg-itis-reaksi-abnormal-pasca-imunisasi-bcg
+2026-12-23,v3-bcg,Demam atau kelihatan sakit: ke dokter,OK,https://keslan.kemkes.go.id/view_artikel/785/mengenal-bcg-itis-reaksi-abnormal-pasca-imunisasi-bcg
+2026-12-23,v3-tinggi,Tingginya nggak secepat dulu? Normal.,Overstated,https://www.nemours.org/kidshealth/parents/articles/childs-growth.html
+2026-12-23,v3-tinggi,Tahun pertama naik sekitar 25 cm,OK,https://www.nemours.org/kidshealth/parents/articles/childs-growth.html
+2026-12-23,v3-tinggi,Tahun kedua 10 sampai 12 cm,OK,https://kidshealth.org/NAPNAP/en/parents/grow12yr.html
+2026-12-23,v3-tinggi,Tahun ketiga 5 sampai 8 cm,OK,https://kidshealth.org/NAPNAP/en/parents/grow12yr.html
+2026-12-23,v3-tinggi,Habis itu sekitar 6 cm setahun sampai menjelang puber,OK,https://www.nemours.org/kidshealth/parents/articles/childs-growth.html
+2026-12-23,v3-tinggi,Garis mendatar atau menjauh dari kurvanya: obrolin sama dokter,OK,https://www.peraturan.go.id/files/bn7-2020.pdf
+2026-12-23,v3-tinggi,Di bawah garis -2 SD: obrolin sama dokter,No source,https://www.peraturan.go.id/files/bn7-2020.pdf
+2026-12-23,v3-tinggi,Di bawah 2 tahun ngukurnya sambil tiduran,No source,https://www.peraturan.go.id/files/bn7-2020.pdf
+2026-12-23,v3-tinggi,"Ukur di posyandu, kurvanya ada di buku KIA bagian tinggi badan menurut umur",No source,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2026-12-23,v3-urutan-gigi,Geraham pertama muncul sebelum taring,OK,https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf
+2026-12-23,v3-urutan-gigi,Seri tengah 6-12 bulan,OK,https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf
+2026-12-23,v3-urutan-gigi,Seri samping 9-16 bulan,OK,https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf
+2026-12-23,v3-urutan-gigi,Geraham pertama 13-19 bulan,OK,https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf
+2026-12-23,v3-urutan-gigi,Taring 16-23 bulan,OK,https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf
+2026-12-23,v3-urutan-gigi,Geraham kedua 23-33 bulan,OK,https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf
+2026-12-23,v3-urutan-gigi,Biasanya gigi seri bawah duluan,OK,https://www.healthychildren.org/english/ages-stages/baby/teething-tooth-care/Pages/Babys-First-Tooth-Facts-Parents-Should-Know.aspx
+2026-12-23,v3-urutan-gigi,Totalnya 20 gigi susu,OK,https://www.msdmanuals.com/home/multimedia/table/tooth-eruption-times-for-baby-teeth
+2026-12-23,v3-urutan-gigi,"Umur beda-beda, urutan kadang ketuker, gigi atas bisa duluan",OK,https://www.aapd.org/globalassets/media/policies_guidelines/r_dentalgrowth.pdf
+2026-12-23,v3-urutan-gigi,Celah di tempat taring biasanya tinggal nunggu,OK,https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf
+2026-12-23,v3-urutan-gigi,Kunjungan pertama pas gigi pertama atau paling lambat 1 tahun,OK,https://www.idai.or.id/artikel/seputar-kesehatan-anak/kapan-anak-mulai-menggosok-gigi
+2026-12-23,v3-urutan-gigi,Umur 1 tahun masih ompong: biasanya tinggal nunggu,Overstated,https://www.healthychildren.org/english/ages-stages/baby/teething-tooth-care/Pages/Babys-First-Tooth-Facts-Parents-Should-Know.aspx
+2026-12-23,v3-urutan-gigi,18 bulan belum ada gigi sama sekali: ke dokter gigi,No source,https://publications.aap.org/pediatricsinreview/article/32/1/e4/32902/Delayed-Tooth-Emergence
+2026-12-23,v3-urutan-gigi,18 bulan belum ada gigi sama sekali: cek ke dokter gigi,No source,https://publications.aap.org/pediatricsinreview/article/32/1/e4/32902/Delayed-Tooth-Emergence
+2026-12-23,v3-urutan-gigi,"Bercak putih, cokelat, atau hitam: ke dokter gigi",No source,https://keslan.kemkes.go.id/view_artikel/2976/deteksi-dini-dan-proteksi-terhadap-karies-gigi-anak
+2026-12-23,v3-ngeden,Pup lembek berarti bukan sembelit,OK,https://frimley-healthiertogether.nhs.uk/parentscarers/worried-your-baby-unwell-under-3-months/my-baby-constipated
+2026-12-23,v3-ngeden,Belum bisa barengin dorong perut dan lemesin otot bawah,OK,https://www.childrensmn.org/educationmaterials/childrensmn/article/21819/infant-dyschezia/
+2026-12-23,v3-ngeden,Keras kayak kelereng mengarah ke sembelit,OK,https://www.idai.or.id/artikel/seputar-kesehatan-anak/tinja-bayi-normal-atau-tidak-bagian-1
+2026-12-23,v3-ngeden,"Biasanya 10 sampai 20 menit, kadang lebih",OK,https://www.childrensmn.org/educationmaterials/childrensmn/article/21819/infant-dyschezia/
+2026-12-23,v3-ngeden,Bisa di bayi di bawah 9 bulan,OK,https://www.childrensmn.org/educationmaterials/childrensmn/article/21819/infant-dyschezia/
+2026-12-23,v3-ngeden,Kebanyakan lewat di umur 2-3 bulan,OK,https://my.clevelandclinic.org/health/diseases/24109-dyschezia
+2026-12-23,v3-ngeden,Nggak perlu obat,OK,https://www.childrensmn.org/educationmaterials/childrensmn/article/21819/infant-dyschezia/
+2026-12-23,v3-ngeden,Pup keras atau ada darah: ke dokter,OK,https://www.childrensmn.org/educationmaterials/childrensmn/article/21819/infant-dyschezia/
+2026-12-23,v3-ngeden,"Perut kembung keras, muntah, malas nyusu: ke dokter",OK,https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Constipation
+2026-12-23,v3-ngeden,Jangan dirangsang pakai cotton bud atau sabun,Overstated,https://www.childrensmn.org/educationmaterials/childrensmn/article/21819/infant-dyschezia/
+2026-12-23,v3-ngeden,"Kalau dirangsang terus, dia jadi nggak belajar sendiri",Overstated,https://my.clevelandclinic.org/health/diseases/24109-dyschezia
+2026-12-23,v3-ngeden,"Jangan dirangsang, karena dia jadi nggak belajar sendiri",Overstated,https://my.clevelandclinic.org/health/diseases/24109-dyschezia
+2026-12-23,v3-ngeden,Nggak pup 7 hari: ke dokter,Overstated,https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Constipation
+2026-12-23,v3-ngeden,"Ke dokter kalau nggak pup 7 hari, kembung, muntah, malas nyusu",Overstated,https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Constipation
+2026-12-23,v3-omongan-jelas,Umur 2 omongan belum jelas masih normal,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/keterlambatan-bicara
+2026-12-23,v3-omongan-jelas,Umur 2: separuh,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/keterlambatan-bicara
+2026-12-23,v3-omongan-jelas,Umur 3: 75% (orang yang tiap hari bareng),OK,https://kidshealth.org/NAPNAP/en/parents/not-talk.html
+2026-12-23,v3-omongan-jelas,"Umur 4: hampir semua, termasuk orang baru",OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/keterlambatan-bicara
+2026-12-23,v3-omongan-jelas,Ulang pakai kata yang benar,OK,https://www.alderhey.nhs.uk/conditions/patient-information-leaflets/strategies-to-help-understand-children-with-unclear-speech/
+2026-12-23,v3-omongan-jelas,Nggak usah disuruh ngulang,OK,https://www.alderhey.nhs.uk/conditions/patient-information-leaflets/strategies-to-help-understand-children-with-unclear-speech/
+2026-12-23,v3-omongan-jelas,2 tahun belum gabung 2 kata: cek,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/keterlambatan-bicara
+2026-12-23,v3-omongan-jelas,Kemampuan ngomong mundur: cek,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/keterlambatan-bicara
+2026-12-23,v3-omongan-jelas,Umur 2 dan 3 dihitung dari yang tiap hari bareng dia,Overstated,https://www.idai.or.id/artikel/klinik/keluhan-anak/keterlambatan-bicara
+2026-12-23,v3-omongan-jelas,Semua angka dari KidsHealth,Overstated,https://www.idai.or.id/artikel/klinik/keluhan-anak/keterlambatan-bicara
+2026-12-23,v3-omongan-jelas,"Umur 2, orang yang tiap hari bareng dia ngerti sekitar separuh",Overstated,https://www.idai.or.id/artikel/klinik/keluhan-anak/keterlambatan-bicara
+2026-12-23,v3-omongan-jelas,3 tahun masih susah dimengerti: cek,Overstated,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/mencegah-terlambat-bicara-pada-anak
+2026-12-23,v3-omongan-jelas,2 tahun kamu susah ngerti hampir semua omongannya: cek,Overstated,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/mencegah-terlambat-bicara-pada-anak
+2026-12-23,v3-omongan-jelas,Kasih waktu dia nyelesaiin kalimat,No source,https://www.healthychildren.org/English/ages-stages/toddler/Pages/Stuttering-in-Toddlers-Preschoolers.aspx
+2026-12-23,v3-main-sebelahan,"Umur 2 main sebelahan, belum main bareng",OK,https://www.healthychildren.org/English/ages-stages/toddler/Pages/social-development-2-year-olds.aspx
+2026-12-23,v3-main-sebelahan,"30 bulan: sebelahan, kadang bareng",OK,https://cdc.gov/act-early/milestones/30-months.html
+2026-12-23,v3-main-sebelahan,"3 tahun: nyamperin, ikut main",OK,https://www.cdc.gov/act-early/milestones/3-years.html
+2026-12-23,v3-main-sebelahan,"Main bareng itu dipelajari, nggak usah dipaksa",OK,https://www.healthychildren.org/English/ages-stages/toddler/Pages/social-development-2-year-olds.aspx
+2026-12-23,v3-main-sebelahan,Kemampuan yang udah ada hilang: ceritain ke dokter,OK,https://www.cdc.gov/act-early/milestones/3-years.html
+2026-12-23,v3-main-sebelahan,Patokan CDC: 3 dari 4 anak,Overstated,https://cdc.gov/act-early/milestones/30-months.html
+2026-12-23,v3-main-sebelahan,3 tahun nggak pernah merhatiin anak lain: ceritain ke dokter,Overstated,https://www.cdc.gov/act-early/milestones/3-years.html
+2026-12-23,v3-main-sebelahan,Jarang nengok pas dipanggil: ceritain ke dokter,Overstated,https://www.idai.or.id/artikel/seputar-kesehatan-anak/mengenal-keterlambatan-perkembangan-umum-pada-anak
+2026-12-23,v3-main-sebelahan,"Di 3 tahun: nggak merhatiin, jarang nengok, kemampuan hilang",Overstated,https://www.idai.or.id/artikel/seputar-kesehatan-anak/mengenal-keterlambatan-perkembangan-umum-pada-anak
+2026-12-23,v3-main-sebelahan,"Bantu dikit, terus biarin",Overstated,https://www.healthychildren.org/English/ages-stages/toddler/Pages/social-development-2-year-olds.aspx
+2026-12-23,v3-main-sebelahan,Sediain dua mainan yang mirip,No source,https://raisingchildren.net.au/toddlers/behaviour/friends-siblings/toddlers-making-friends
+2026-12-23,v3-main-sebelahan,"Playdate pendek aja, berdua dulu",No source,https://raisingchildren.net.au/toddlers/behaviour/friends-siblings/toddlers-making-friends
+2026-12-23,v3-main-sebelahan,"Dua mainan mirip, temenin sebentar, terus biarin",Overstated,https://www.healthychildren.org/English/ages-stages/toddler/Pages/social-development-2-year-olds.aspx
+2026-12-23,v3-isap-jempol,Isap jempol di umur 2 tahun masih wajar,OK,https://www.aapd.org/globalassets/media/policies_guidelines/bp_developdentition.pdf
+2026-12-23,v3-isap-jempol,"Bayi dan batita isap jempol itu wajar, cara nenangin diri",OK,https://health.clevelandclinic.org/thumb-sucking
+2026-12-23,v3-isap-jempol,Kebanyakan berhenti sendiri di umur 2 sampai 4 tahun,OK,https://www.chop.edu/conditions-diseases/thumb-sucking
+2026-12-23,v3-isap-jempol,Lewat umur itu isapan masih kuat: bentuk mulut atau susunan gigi bisa kena (AAP),OK,https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Pacifiers-and-Thumb-Sucking.aspx
+2026-12-23,v3-isap-jempol,"Diemin dulu, sering berhenti sendiri",OK,https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Pacifiers-and-Thumb-Sucking.aspx
+2026-12-23,v3-isap-jempol,Puji pas dia lagi nggak ngisap,OK,https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Pacifiers-and-Thumb-Sucking.aspx
+2026-12-23,v3-isap-jempol,Kasih mainan biar tangannya sibuk,OK,https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Pacifiers-and-Thumb-Sucking.aspx
+2026-12-23,v3-isap-jempol,Nggak usah dimarahin atau diledekin,OK,https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Pacifiers-and-Thumb-Sucking.aspx
+2026-12-23,v3-isap-jempol,Susunan gigi atau langit-langit mulut berubah: tanya dokter gigi anak,OK,https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Pacifiers-and-Thumb-Sucking.aspx
+2026-12-23,v3-isap-jempol,Lewat 4 tahun isapan masih kuat: tanya dokter gigi,Overstated,https://www.aapd.org/resources/parent/faq/
+2026-12-23,v3-isap-jempol,"Tanya dokter gigi: lewat 4 tahun, isapannya masih kuat",Overstated,https://www.aapd.org/resources/parent/faq/
+2026-12-23,v3-isap-jempol,Tanyain ke dokter gigi anak kalau lewat 4 tahun isapannya masih kuat,Overstated,https://www.aapd.org/resources/parent/faq/
+2026-12-23,v3-isap-jempol,"Yang dilihat seberapa kuat isapannya, bukan cuma umurnya",Overstated,https://www.aapd.org/globalassets/media/policies_guidelines/bp_developdentition.pdf
+2026-12-23,v3-isap-jempol,"AAP, CHOP dan Cleveland Clinic punya halaman soal isap jempol",OK,https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Pacifiers-and-Thumb-Sucking.aspx
+2026-12-23,v3-ingus,Ingus hijau belum tentu perlu antibiotik,OK,https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Antibiotic-Prescriptions-for-Children.aspx
+2026-12-23,v3-ingus,Ingus berubah bening ke kuning atau hijau itu normal pas pilek biasa,OK,https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Antibiotic-Prescriptions-for-Children.aspx
+2026-12-23,v3-ingus,Hijau dari sel darah putih yang lagi kerja,OK,https://www.childrenscolorado.org/just-ask-childrens/articles/snot-colors/
+2026-12-23,v3-ingus,Pilek paling sering dari virus,OK,https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Antibiotic-Prescriptions-for-Children.aspx
+2026-12-23,v3-ingus,Pilek biasanya reda dalam 7 sampai 10 hari (dr. Rina Triasih),OK,https://sumut.antaranews.com/berita/562491/dokter-anak-alami-selesma-bisa-sembuh-sendiri-dalam-7-10-hari
+2026-12-23,v3-ingus,Ingus bening: awal pilek,Overstated,https://www.childrenscolorado.org/just-ask-childrens/articles/snot-colors/
+2026-12-23,v3-ingus,"Bening bisa juga alergi, kalau bersin dan gatal",OK,https://www.childrenscolorado.org/just-ask-childrens/articles/snot-colors/
+2026-12-23,v3-ingus,Ingus merah muda: hidungnya iritasi,Overstated,https://www.childrenscolorado.org/just-ask-childrens/articles/snot-colors/
+2026-12-23,v3-ingus,Merah muda: kecampur darah sedikit,OK,https://www.childrenscolorado.org/just-ask-childrens/articles/snot-colors/
+2026-12-23,v3-ingus,"Yang penting udah berapa hari, bukan warnanya",Overstated,https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/Pages/Children-and-Colds.aspx
+2026-12-23,v3-ingus,Lewat 10 hari nggak membaik: ke dokter,OK,https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Antibiotic-Prescriptions-for-Children.aspx
+2026-12-23,v3-ingus,"Ke dokter kalau ingus kental plus demam di atas 39°C, 3 hari atau lebih",Wrong,https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx
+2026-12-23,v3-ingus,Ke dokter kalau ingus kental kuning atau hijau bareng demam di atas 39°C selama 3 hari atau lebih,Wrong,https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx
+2026-12-23,v3-ingus,Muka sakit dan demam: ke dokter,OK,https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Antibiotic-Prescriptions-for-Children.aspx
+2026-12-23,v3-ingus,"Ingus bau perlu dicek, bisa jadi ada benda di hidung",OK,https://sumut.antaranews.com/berita/562491/dokter-anak-alami-selesma-bisa-sembuh-sendiri-dalam-7-10-hari
+2026-12-23,v3-ingus,Pilek biasa: masih mau main dan minum,OK,https://keslan.kemkes.go.id/view_artikel/1959/terapi-yang-aman-saat-anak-batuk-pilek
+2026-12-23,v3-ingus,Pilek biasa (berlaku semua umur),Overstated,https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/Pages/Children-and-Colds.aspx
+2026-12-23,v3-ingus,"Susah napas, atau di bawah 3 bulan demam 38°C: langsung periksa",OK,https://jogja.antaranews.com/berita/859574/rekomendasi-penanganan-demam-pada-bayi-berusia-di-bawah-tiga-bulan
+2026-12-23,v3-ingus,"Susah napas, atau bayi di bawah 3 bulan demam 38°C: jangan ditunggu",Overstated,https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/Pages/Children-and-Colds.aspx
+2026-12-23,v3-ingus,"dr. Rina Triasih, Sp.A(K), konsultan respirologi, ANTARA 20 Feb 2024",OK,https://www.idai.or.id/tentang-idai/kolegium-ilmu-kesehatan-anak/daftar-konsultan
+2026-12-23,v3-ingus,"Judul sumber: Antibiotic Prescriptions for Children, Snot Colors",Outdated,https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Antibiotic-Prescriptions-for-Children.aspx
+2026-12-23,v3-mpasi-piring,Sayur MPASI porsinya emang dikit,OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,Lauk hewani yang utama,OK,https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf
+2026-12-23,v3-mpasi-piring,6-8 bulan: nasi 3 sdm (30 gram),OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,6-8 bulan: 1 telur atau ikan 40 gram,OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,6-8 bulan: sayur 10 gram,OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,6-8 bulan: santan 30 ml,OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,Takaran 6-8 bulan buat 1-2 kali makan,OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,"6-8 bulan: lumat, kental",OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,"9-11 bulan: nasi 4 sdm, ikan 50 g, sayur 20 gram, dicincang",OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,"12-23 bulan: nasi 5 sdm, ikan 60 g, sayur 20 gram",OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,12-23 bulan: diiris,Overstated,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,Takaran per umur tanpa keterangan buat berapa kali makan,Overstated,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,"Ikan bisa diganti telur, ayam, atau hati",OK,https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf
+2026-12-23,v3-mpasi-piring,"Kata dr. Meta di webinar IDAI, sayur dan buah pas MPASI sifatnya pengenalan dulu",No source,https://www.tempo.co/gaya-hidup/dokter-anak-ungkap-alasan-mpasi-tak-boleh-didominasi-buah-dan-sayur-1197124
+2026-12-23,v3-mpasi-piring,Protein hewani diutamain karena sayur punya zat yang ngehambat penyerapan zat besi dan zinc,Overstated,https://www.tempo.co/gaya-hidup/dokter-anak-ungkap-alasan-mpasi-tak-boleh-didominasi-buah-dan-sayur-1197124
+2026-12-23,v3-mpasi-piring,Sayurnya tetap dikenalin,Overstated,https://ncbi.nlm.nih.gov/books/n/who373358/pdf
+2026-12-23,v3-mpasi-piring,Telur dan ikan dimasak sampai matang,OK,https://www.cdc.gov/food-safety/foods/children-under-5.html
+2026-12-23,v3-mpasi-piring,Berat badan nggak naik: obrolin sama dokter anak,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-mpasi-piring,Riwayat alergi: obrolin sama dokter anak,OK,https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/starting-solid-foods.aspx
+2026-12-23,v3-mpasi-piring,Sumber: IDAI lewat Tempo (Jan 2025),No source,https://www.tempo.co/gaya-hidup/dokter-anak-ungkap-alasan-mpasi-tak-boleh-didominasi-buah-dan-sayur-1197124
+2026-12-23,v3-mpasi-jadwal,"Makan 3 kali sehari: jam 8, 12, dan 6 sore",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-jadwal,"6-8 bulan: ASI 06, 10, 14, 16, 20, 22, 24, 03, makan 08, 12, 18",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-jadwal,"9-11 bulan: ASI 06, 14, 16, 20, 22, 24, makan 08, 12, 18, camilan 10",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-jadwal,"12-23 bulan: ASI 06, 14, 20, makan 08, 12, 18, camilan 10 dan 16",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-jadwal,Mulai 9 bulan nambah camilan jam 10,Overstated,https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf
+2026-12-23,v3-mpasi-jadwal,"Lewat setahun, camilannya 2 kali",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-jadwal,"Jamnya boleh geser, ASI ikut maunya",OK,https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding
+2026-12-23,v3-mpasi-jadwal,Jaga polanya biar dia sempat lapar sebelum makan,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-mpasi-jadwal,"6-8 bulan makan 2 kali masih masuk patokan WHO, 2 sampai 3 kali",OK,https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding
+2026-12-23,v3-mpasi-jadwal,Sekali makan cukup 30 menit,OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak
+2026-12-23,v3-mpasi-jadwal,"Malam masih minta nyusu: wajar, tetap kasih",OK,https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding
+2026-12-23,v3-mpasi-jadwal,Baru habis 2-3 sendok di awal MPASI: wajar,OK,https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf
+2026-12-23,v3-mpasi-jadwal,Berat badan nggak naik: ke dokter anak,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-mpasi-jadwal,Nolak makan terus-terusan: ke dokter anak,OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak
+2026-12-23,v3-mpasi-jadwal,Sering tersedak tiap makan: ke dokter anak,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-mpasi-asi,"Udah MPASI, ASI-nya masih yang utama (6-23 bulan)",Overstated,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-asi,"6-8 bulan: ASI 70%, makanan 30%",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-asi,"9-11 bulan: ASI 50%, makanan 50%",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-asi,"12-23 bulan: ASI 30%, makanan 70%",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-asi,"Makanan naik pelan-pelan, nyusunya ikut berkurang: wajar",OK,https://keslan.kemkes.go.id/view_artikel/3866
+2026-12-23,v3-mpasi-asi,Awal MPASI makannya masih dikit: wajar,OK,https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf
+2026-12-23,v3-mpasi-asi,Lewat 1 tahun masih mau nyusu: wajar,OK,https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding
+2026-12-23,v3-mpasi-asi,WHO nyaranin nyusu lanjut sampai 2 tahun atau lebih,OK,https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding
+2026-12-23,v3-mpasi-asi,Tiba-tiba nggak mau nyusu: ke dokter,OK,https://www.mayoclinic.org/health/breastfeeding-strike/AN02155/
+2026-12-23,v3-mpasi-asi,Pipisnya jadi jarang: ke dokter,OK,https://www.nhs.uk/conditions/dehydration/
+2026-12-23,v3-mpasi-asi,Berat badan nggak naik: ke dokter,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-gtm,GTM sering bukan soal menunya,Overstated,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak
+2026-12-23,v3-gtm,"Kata IDAI, penyebab GTM paling sering cara ngasih makan yang belum pas, bukan cuma menunya",OK,https://www.idai.or.id/artikel/klinik/asi/gerakan-tutup-mulut-gtm-pada-batita
+2026-12-23,v3-gtm,Jeda minimal 2 jam antar makan atau camilan,OK,https://health.detik.com/berita-detikhealth/d-8198484/feeding-rules-2-30-2-cara-sederhana-membiasakan-anak-makan-teratur
+2026-12-23,v3-gtm,Di sela-sela makan air putih aja,Overstated,https://www.idai.or.id/artikel/klinik/asi/pentingnya-mengatur-jadwal-makan-anak
+2026-12-23,v3-gtm,"Sekali makan paling lama 30 menit, habis nggak habis selesai",OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak
+2026-12-23,v3-gtm,2 camilan di antara 3 kali makan besar,OK,https://www.idai.or.id/artikel/klinik/asi/gerakan-tutup-mulut-gtm-pada-batita
+2026-12-23,v3-gtm,Jeda makan biar dia sempat lapar dulu,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-gtm,"Nutup mulut: tawarin lagi dengan santai, jangan dipaksa",OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak
+2026-12-23,v3-gtm,"TV, HP, mainan disimpan pas makan",OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak
+2026-12-23,v3-gtm,"Porsi kecil, minumnya belakangan",OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak
+2026-12-23,v3-gtm,10-15 menit tetap nolak: selesai dulu,OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/sulit-makan-pada-bayi-dan-anak
+2026-12-23,v3-gtm,Coba lagi di jam makan berikutnya,OK,https://health.detik.com/berita-detikhealth/d-8198484/feeding-rules-2-30-2-cara-sederhana-membiasakan-anak-makan-teratur
+2026-12-23,v3-gtm,Aturan ini buat anak 1 tahun ke atas,OK,https://www.idai.or.id/artikel/klinik/asi/pentingnya-mengatur-jadwal-makan-anak
+2026-12-23,v3-gtm,Berat badan nggak naik: ke dokter,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-gtm,Nolak makan terus-terusan: ke dokter,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-gtm,Sering tersedak pas makan: ke dokter,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/penangan-kesulitan-makan-feeding-difficulty-pada-si-kecil
+2026-12-23,v3-gtm,GTM juga bisa karena lagi sakit,OK,https://www.idai.or.id/artikel/klinik/asi/gerakan-tutup-mulut-gtm-pada-batita
+2026-12-23,v3-gtm,GTM juga bisa karena sariawan,OK,https://www.cdc.gov/hand-foot-mouth/signs-symptoms/index.html
+2026-12-23,v3-gtm,"Patokan 2-30-2 dari Prof. Damayanti Rusli Sjarif, Sp.A(K), detikHealth 2025",OK,https://health.detik.com/berita-detikhealth/d-8198484/feeding-rules-2-30-2-cara-sederhana-membiasakan-anak-makan-teratur

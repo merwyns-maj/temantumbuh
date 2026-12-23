@@ -1,0 +1,110 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-25T19:00:00+07:00",
+  "tebar_post": "98e4f82c-6f18-44c2-86c1-66780e10f345",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 48,
+    "scores": {
+      "universal": 9,
+      "number": 10,
+      "calming": 9,
+      "visual": 10,
+      "window": 10
+    }
+  },
+  "tiktok_title": "Tinggi anak naik berapa cm setahun? Dari 25 cm jadi 5-8 cm",
+  "first_comment": "Tinggi anakmu sekarang berapa? Umur berapa? 👇",
+  "caption": "Tahun pertama celananya kekecilan terus. Tahun kedua, kok awet. Memang gitu jalannya.\n\nRata-rata tinggi anak naik sekitar 25 cm di tahun pertama, 10 sampai 12 cm di tahun kedua, dan 5 sampai 8 cm di tahun ketiga. Habis itu kira-kira 6 cm setahun sampai menjelang puber (KidsHealth).\n\nIni rata-rata. Yang dilihat tetap garisnya di buku KIA: naiknya ikut kurva atau nggak. Ukur rutin di posyandu, dan di bawah 2 tahun ngukurnya sambil tiduran.\n\nObrolin sama dokter kalau garisnya mendatar, turun menjauh dari kurvanya, atau tingginya di bawah garis -2 SD.\n\nTinggi anakmu sekarang berapa?\n\nSumber: KidsHealth (Nemours), Kemenkes (Permenkes 2/2020)\n\n#tinggibadananak #tumbuhkembang #bukukia #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "TINGGI · 1-5 TAHUN",
+      "lines": [
+        "Tingginya nggak",
+        "secepat dulu?",
+        "Umumnya normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 108,
+      "sub": "Naik berapa cm setahun? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-tinggi-cover.png",
+      "art_check": "Toddler standing barefoot against a height chart on the wall.",
+      "series_no": "#PatokanUmur 16"
+    },
+    {
+      "type": "bars",
+      "title": "Naik berapa cm dalam setahun?",
+      "min": 0,
+      "max": 26,
+      "bars": [
+        {
+          "value": 25,
+          "label": "25 cm",
+          "age": "tahun ke-1",
+          "tone": "terra"
+        },
+        {
+          "value": 11,
+          "label": "10-12 cm",
+          "age": "tahun ke-2",
+          "tone": "sun"
+        },
+        {
+          "value": 6.5,
+          "label": "5-8 cm",
+          "age": "tahun ke-3",
+          "tone": "sage"
+        },
+        {
+          "value": 6,
+          "label": "6 cm",
+          "age": "habis itu",
+          "tone": "sage"
+        }
+      ],
+      "note": "Celananya jadi lebih awet. Itu bukan tanda dia berhenti tumbuh.",
+      "source": "Sumber: KidsHealth (Nemours). Rata-rata, tiap anak beda."
+    },
+    {
+      "type": "split",
+      "title": "Lihat garisnya, bukan cuma angkanya",
+      "left": {
+        "label": "Yang bantu",
+        "items": [
+          "Ukur rutin di posyandu",
+          "Di bawah 2 tahun, ukur sambil tiduran",
+          "Bandingin sama kurvanya sendiri, bukan sama sepupunya"
+        ]
+      },
+      "right": {
+        "label": "Obrolin sama dokter",
+        "items": [
+          "Garisnya mendatar",
+          "Makin menjauh dari kurvanya",
+          "Di bawah garis -2 SD"
+        ]
+      },
+      "note": "Kurvanya ada di buku KIA, bagian tinggi badan menurut umur."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 17: geraham muncul duluan dari taring?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: KidsHealth (Nemours), Your Child's Growth dan Growth and Your 1- to 2-Year-Old. Permenkes 2/2020, Standar Antropometri Anak.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Nemours KidsHealth, Your Child's Growth: first year 10 inches (25 cm). after age 2, about 6 cm per year until adolescence.",
+    "Nemours KidsHealth, Growth and Your 1- to 2-Year-Old: 4 or 5 inches (10 to 12 cm) from 1 to 2. 2-3 inches from second to third birthday.",
+    "Permenkes 2/2020 Standar Antropometri Anak: PB/U untuk 0-24 bulan diukur telentang. pendek di bawah -2 SD."
+  ]
+}

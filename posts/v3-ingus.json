@@ -1,0 +1,107 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "send",
+  "disclaimer": true,
+  "slot": "2027-01-27T19:00:00+07:00",
+  "tebar_post": "4a768b23-47f2-439a-902d-aae3da019a8f",
+  "topic": {
+    "kind": "meaning",
+    "pola_hit": 43,
+    "scores": {
+      "universal": 10,
+      "number": 7,
+      "calming": 8,
+      "visual": 10,
+      "window": 8
+    }
+  },
+  "tiktok_title": "Ingus anak hijau, perlu antibiotik? Arti warna ingus",
+  "first_comment": "Lagi musim pilek di rumahmu? 👇",
+  "caption": "Kemarin bening, hari ini kuning, besoknya hijau. Panik? Pas pilek biasa, perubahan warna itu normal (AAP).\n\nHijaunya dari sel darah putih yang lagi kerja. Jadi warna aja belum berarti butuh antibiotik, karena pilek paling sering dari virus. Biasanya reda dalam 7 sampai 10 hari, kata dr. Rina Triasih, dokter anak konsultan respirologi.\n\nYang dilihat bukan warnanya, tapi lamanya dan kondisi anaknya. Ke dokter kalau lewat 10 hari nggak membaik, demamnya di atas 39°C, demamnya lewat 3 hari (di bawah 2 tahun: lewat 24 jam), atau mukanya sakit dan demam. Ingus bau juga perlu dicek, bisa jadi ada benda di hidungnya.\n\nSusah napas, lemas, nggak mau minum, atau bayi di bawah 3 bulan demam 38°C: langsung ke dokter. Bayi di bawah 3 bulan yang pilek, kabari dokter dari awal walau belum demam (AAP).\n\nKirim ke yang lagi panik lihat ingus hijau. Di rumahmu siapa yang lagi pilek?\n\nSumber: AAP HealthyChildren, Children's Hospital Colorado, dr. Rina Triasih lewat ANTARA (2024)\n\n#anakpilek #ingushijau #batukpilek #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "WARNA INGUS",
+      "lines": [
+        "Ingusnya hijau?",
+        "Belum tentu perlu",
+        "antibiotik."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 112,
+      "sub": "Ini arti tiap warnanya →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-ingus-cover.png",
+      "art_check": "Toddler with a green drip under the nose and a tissue. No medicine shown."
+    },
+    {
+      "type": "panels",
+      "title": "Warna ingus, artinya apa?",
+      "rows": [
+        {
+          "art_path": "design/svg/kit/v3-ingus-1.png",
+          "head": "Bening",
+          "verdict": "Sering di awal pilek",
+          "tone": "sage",
+          "line": "Bisa juga alergi, kalau bersin dan gatal."
+        },
+        {
+          "art_path": "design/svg/kit/v3-ingus-2.png",
+          "head": "Kuning atau hijau",
+          "verdict": "Umum pas pilek",
+          "tone": "sun",
+          "line": "Belum tentu butuh antibiotik."
+        },
+        {
+          "art_path": "design/svg/kit/v3-ingus-3.png",
+          "head": "Merah muda",
+          "verdict": "Sering karena iritasi",
+          "tone": "terra",
+          "line": "Kecampur darah sedikit."
+        }
+      ],
+      "note": "Lihat lamanya dan kondisi anaknya.",
+      "note_top": 1115,
+      "source": "Sumber: AAP, Children's Hospital Colorado"
+    },
+    {
+      "type": "split",
+      "title": "Pilek biasa, atau perlu dokter?",
+      "left": {
+        "label": "Pilek biasa (di atas 3 bulan)",
+        "items": [
+          "Reda dalam 7 sampai 10 hari",
+          "Warnanya ganti-ganti",
+          "Dia masih mau main dan minum"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter",
+        "items": [
+          "Lewat 10 hari nggak membaik",
+          "Demam di atas 39°C, atau lewat 3 hari (di bawah 2 tahun: 24 jam)",
+          "Ingusnya bau"
+        ]
+      },
+      "note": "Susah napas, atau di bawah 3 bulan demam 38°C? Langsung periksa."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 18: umur 2 tahun, omongannya belum jelas?",
+      "pill": "KIRIM KE YANG LAGI PANIK",
+      "source": "Sumber: AAP HealthyChildren, Antibiotics for Children, Children and Colds, dan Fever: When to Call the Pediatrician. Children's Hospital Colorado, What Your Child's Snot is Telling You. dr. Rina Triasih, Sp.A(K), lewat ANTARA, 20 Feb 2024.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP HealthyChildren, Antibiotic Prescriptions for Children: 'During a common cold, it is normal for mucus from the nose to get thick and to change from clear to yellow or green.' most often viral, can last up to 10 days. bacterial sinusitis signs: longer than 10 days not improving, thick yellow or green mucus with fever over 39C for at least 3 or 4 days, facial pain with fever.",
+    "Children's Hospital Colorado, Snot Colors: yellow or green contains white blood cells, does not automatically mean antibiotics. red or pink: lining irritated, small amount of blood. clear: start of a cold, or allergy with sneezing and itching. https://www.childrenscolorado.org/just-ask-childrens/articles/snot-colors/",
+    "ANTARA 20 Feb 2024, dr. Rina Triasih, dokter anak konsultan respirologi: selesma sembuh sendiri 7-10 hari. warna ingus tidak selalu indikasi antibiotik. ingus berbau perlu diwaspadai, bisa benda di hidung. https://sumut.antaranews.com/berita/562491/dokter-anak-alami-selesma-bisa-sembuh-sendiri-dalam-7-10-hari",
+    "AAP HealthyChildren, Fever: When to Call the Pediatrician: fever over 24 hours under age 2, over 3 days from age 2. https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+    "Fever under 3 months: same line as v3-demam-umur (AAP, IDAI)."
+  ]
+}

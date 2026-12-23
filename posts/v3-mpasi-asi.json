@@ -1,0 +1,105 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-30T19:00:00+07:00",
+  "tebar_post": "1705a6a4-bf07-4dd7-aa9d-5be642974215",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 43,
+    "scores": {
+      "universal": 8,
+      "number": 10,
+      "calming": 9,
+      "visual": 9,
+      "window": 7
+    }
+  },
+  "tiktok_title": "ASI masih perlu sebanyak apa setelah MPASI? 70%, 50%, 30% per umur",
+  "first_comment": "Anakmu masih nyusu berapa kali sehari? 👇",
+  "caption": "Udah mulai makan, ASI-nya masih penting? Masih banget.\n\nPatokan Kemenkes: umur 6-8 bulan, ASI sekitar 70% dan makanan 30%. Umur 9-11 bulan jadi setengah-setengah. Umur 12-23 bulan, ASI sekitar 30% dan makanan 70%.\n\nJadi kalau di awal MPASI makannya baru dikit, itu wajar. Makanannya memang naik pelan-pelan, dan nyusunya ikut berkurang.\n\nWHO nyaranin nyusu lanjut sampai 2 tahun atau lebih. Bawa ke dokter kalau dia tiba-tiba nggak mau nyusu, pipisnya jadi jarang, atau berat badannya nggak naik.\n\nAnakmu umur berapa, masih nyusu berapa kali sehari?\n\nSumber: Kemenkes, WHO\n\n#asi #mpasi #menyusui #parentingindonesia #SeriMPASI",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "ASI SETELAH MPASI · 6-8 BULAN",
+      "lines": [
+        "Udah MPASI,",
+        "ASI-nya masih",
+        "yang utama."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 116,
+      "sub": "Sampai umur berapa? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-mpasi-asi-cover.png",
+      "art_check": "Mother holding her baby close, small bowl beside. No bottle, no exposed breast.",
+      "series_no": "#SeriMPASI"
+    },
+    {
+      "type": "stack",
+      "title": "ASI sama makanan, bagiannya:",
+      "parts": [
+        [
+          "ASI",
+          "sky"
+        ],
+        [
+          "Makanan",
+          "sun"
+        ]
+      ],
+      "bars": [
+        {
+          "share": 70,
+          "age": "6-8 bulan"
+        },
+        {
+          "share": 50,
+          "age": "9-11 bulan"
+        },
+        {
+          "share": 30,
+          "age": "12-23 bulan"
+        }
+      ],
+      "note": "Sampai 8 bulan, ASI masih yang utama.",
+      "source": "Sumber: Kemenkes, Yuk Cermati MPASI Anak"
+    },
+    {
+      "type": "split",
+      "title": "ASI sama makannya, wajar?",
+      "left": {
+        "label": "Biasanya wajar",
+        "items": [
+          "Turunnya pelan-pelan, makannya naik",
+          "Awal MPASI, makannya masih dikit",
+          "Lewat 1 tahun masih mau nyusu"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter anak",
+        "items": [
+          "Tiba-tiba nggak mau nyusu",
+          "Pipisnya jadi jarang",
+          "Berat badannya nggak naik"
+        ]
+      },
+      "note": "Kata WHO, nyusu lanjut sampai 2 tahun atau lebih."
+    },
+    {
+      "type": "close_v3",
+      "when": "SABTU DEPAN",
+      "next": "Anak GTM? Sering soal cara makannya.",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: Kemenkes, Yuk Cermati MPASI Anak. WHO, Infant and Young Child Feeding.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Kemenkes, Yuk Cermati MPASI Anak (keslan.kemkes.go.id/view_artikel/3866), Niken Sulistyaningsih, S.Gz, RSUP Fatmawati, 2024: 'Bayi usia 6 - 8 bulan = ASI 70 persen dan MPASI 30 %.' 9-11 bulan 50/50. 12-23 bulan ASI 30, MPASI 70.",
+    "WHO, Infant and young child feeding: breast milk can provide half or more of energy needs at 6-12 months and one third at 12-24 months. continued breastfeeding up to 2 years or beyond. https://www.who.int/News-Room/Fact-Sheets/Detail/Infant-and-Young-Child-Feeding"
+  ]
+}

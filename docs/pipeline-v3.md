@@ -12,11 +12,11 @@ Replaces the daily run in `docs/pipeline.md`. Merwyn still approves every post, 
 ## Flow
 
 ```
-Sun   topic-scout ──► backlog/topics-YYYY-WW.md (10 ranked topics, pola-hit 35+)
+Sun   topic-scout ──► backlog/topics-YYYY-WW.md (10 ranked topics, pola-hit gate and 35+)
           │
           ▼  Merwyn picks / vetoes in one batch (5 min)
 Daily writer ─► cek-fakta ─► visual-director ─► thumbstop-judge ─► review sheet ─► Merwyn ─► Tebar
-                                   (grid + phone preview)        (<15/25: rewrite cover)
+                                   (grid + phone preview)        (fix: smallest change, once)
 Nightly studio-analyst (mini PC, 18:00-23:00, read only) ─► data/studio/posts.csv + Discuss line in Arachelle's brief
 20:30   community ─► reply drafts ─► Merwyn ─► reply-video picks ─► video-producer (weekends)
 Weekly  affiliate-matcher ─► products on winning topics only, earnings log
@@ -34,7 +34,12 @@ Weekly  affiliate-matcher ─► products on winning topics only, earnings log
 - Instagram Reels and Threads (IG 11 followers after 18 posts, Threads 0): stop the extra IG render and posting work; cross-post only if it costs nothing, revisit at 5K TikTok followers.
 - Dad series, play ideas, parenting-skill posts on TikTok (median 200 to 350 views). Play ideas move to the worksheet/Kitab product.
 
+## Topic mix (from 23 Dec 2026)
+
+At least 5 of the week's carousels pass the `pola-hit` gate and score 35+. At most 1 or 2 advice posts a week, each with a reason in `"test"`. Old drafts go through the gate before they are put into v3.
+
 ## Tests (one at a time, rule from the growth plan: 2x with 3+ posts a side)
 
-- **Test G (2 weeks): v3 cover + visual slide 2 vs v2**, same topic family (#PatokanUmur), alternating days. Metric: views at 48 h and swipe to slide 2 (Studio).
+- **Test G, closed 23 Dec 2026, no visible lift:** 11 v3 carousels, median 242 views, 0 hits. Not a clean read, because 7 of the 11 were advice topics and the posts before them ran beside Promote. v3 stays for readability. Original plan: **v3 cover + visual slide 2 vs v2**, same topic family (#PatokanUmur), alternating days. Metric: views at 48 h and swipe to slide 2 (Studio).
 - **Test H (after G): 15 s comment-reply video vs no video** on weekends. Metric: follows per 1K views, promoted traffic excluded.
+- **Test K (January): answer-first covers vs question covers.** The 24 Dec to 1 Jan posts are nearly all questions; January covers put the reassuring answer first. Metric: median views at 7 days and posts over 5K, passing topics only.

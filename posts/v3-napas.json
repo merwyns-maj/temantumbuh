@@ -1,0 +1,104 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-03T19:00:00+07:00",
+  "tebar_post": "336c053f-d6ff-4078-8612-08fdb900dbfa",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 43,
+    "scores": {
+      "universal": 8,
+      "number": 10,
+      "calming": 8,
+      "visual": 9,
+      "window": 8
+    }
+  },
+  "tiktok_title": "Napas bayi cepat, normalnya berapa kali semenit? Batas per umur",
+  "first_comment": "Udah pernah coba ngitung? Dapat berapa? 👇",
+  "caption": "Bayi memang napasnya lebih cepat dari kita. Bayi baru lahir umumnya 40 sampai 60 kali semenit, dan kadang berhenti sebentar 5 sampai 10 detik terus lanjut lagi. Itu namanya periodic breathing, normal sampai umur 6 bulan (Cleveland Clinic).\n\nKapan disebut napas cepat? Batasnya: 60 kali semenit di bawah 2 bulan, 50 kali di umur 2 sampai 12 bulan, 40 kali di umur 1 sampai 5 tahun. Hitung satu menit penuh pas dia tenang. Kalau hasilnya tinggi, hitung sekali lagi.\n\nSampai batas itu atau lebih, apalagi lagi batuk, bawa ke puskesmas atau dokter. Kalau umurnya di bawah 2 bulan, langsung ke IGD. Umur berapa pun, langsung ke IGD kalau dadanya ketarik ke dalam, bibirnya biru, berhenti napas lebih dari 10 detik, atau susah dibangunin.\n\nAnakmu sekarang umur berapa?\n\nSumber: Kemenkes (PNPK Pneumonia Anak 2026), WHO, dr. Wahyuni Indawati, Sp.A(K) lewat ANTARA, Cleveland Clinic, University of Utah Health\n\n#napasbayi #bayibarulahir #pneumonia #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "NAPAS · 0-5 TAHUN",
+      "lines": [
+        "Napas bayi",
+        "memang lebih",
+        "cepat."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 128,
+      "sub": "Batasnya beda per umur →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-napas-cover.png",
+      "art_check": "Sleeping baby on its back seen from above, flat empty mattress.",
+      "series_no": "#PatokanUmur 07"
+    },
+    {
+      "type": "bars",
+      "title": "Napas cepat itu mulai dari berapa?",
+      "min": 0,
+      "max": 66,
+      "bars": [
+        {
+          "value": 60,
+          "label": "60 kali",
+          "age": "di bawah 2 bulan",
+          "tone": "terra"
+        },
+        {
+          "value": 50,
+          "label": "50 kali",
+          "age": "2-12 bulan",
+          "tone": "sun"
+        },
+        {
+          "value": 40,
+          "label": "40 kali",
+          "age": "1-5 tahun",
+          "tone": "sage"
+        }
+      ],
+      "note": "Hitung 1 menit penuh pas dia tenang. Segini atau lebih: periksain. Di bawah 2 bulan: ke IGD.",
+      "source": "Batas napas cepat per menit. Sumber: WHO, dr. Wahyuni Indawati, Sp.A(K)"
+    },
+    {
+      "type": "split",
+      "title": "Yang wajar, dan yang harus buru-buru",
+      "left": {
+        "label": "Wajar",
+        "items": [
+          "Di bawah 6 bulan, napasnya berhenti 5 sampai 10 detik terus lanjut lagi",
+          "Pas tidur lebih pelan"
+        ]
+      },
+      "right": {
+        "label": "Langsung ke IGD",
+        "items": [
+          "Dada ketarik ke dalam tiap napas",
+          "Bibir atau kulit kebiruan",
+          "Berhenti napas lebih dari 10 detik",
+          "Susah dibangunin"
+        ]
+      },
+      "note": "Lagi batuk dan napasnya cepat? Periksain hari itu juga. Di bawah 2 bulan: langsung ke IGD."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "Jemur bayi, jam berapa?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: Kemenkes, PNPK Pneumonia Anak 2026. WHO, IMNCI. ANTARA, dr. Wahyuni Indawati, Sp.A(K), 18 Nov 2024. Cleveland Clinic, Periodic Breathing. University of Utah Health.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "ANTARA 17 Nov 2024 (kupang.antaranews.com/berita/142625), dr. Wahyuni Indawati, Sp.A(K), respirologi anak FKUI: batas 60 (<2 bulan), 50 (2-12 bulan), 40 (1-5 tahun). hitung satu menit. cek tarikan dinding dada. jangan tunggu sampai biru. Same thresholds as WHO IMCI / MTBS.",
+    "Cleveland Clinic, Periodic Breathing: pause usually 5 to 10 seconds, normal up to 6 months. ER if longer than 10 seconds, colour change, can't wake.",
+    "University of Utah Health: newborns breathe 40 to 60 times a minute, may slow to 30 to 40 asleep. retractions, grunting, flaring are warning signs."
+  ]
+}

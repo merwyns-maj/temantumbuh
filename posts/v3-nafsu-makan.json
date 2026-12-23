@@ -1,0 +1,97 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-12T19:00:00+07:00",
+  "tebar_post": "6283fd23-3112-4347-85cb-50ac42bc479a",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 44,
+    "scores": {
+      "universal": 10,
+      "number": 8,
+      "calming": 10,
+      "visual": 8,
+      "window": 8
+    }
+  },
+  "tiktok_title": "Anak 1 tahun makannya jadi sedikit, normal nggak? Ini sebabnya",
+  "first_comment": "Anakmu paling males makan pas umur berapa? 👇",
+  "caption": "Dulu bubur semangkuk habis. Habis ulang tahun pertama, tiga suap udah geleng-geleng. Sering banget kejadian, dan biasanya normal.\n\nSebabnya, tumbuhnya melambat. Dari lahir ke 1 tahun, beratnya jadi sekitar 3 kali berat lahir. Setahun berikutnya cuma nambah sampai hampir 4 kali (MSD Manual). Jadi dia memang nggak butuh sebanyak itu. AAP nyebut kira-kira 1.000 kalori sehari. Kalau masih nyusu, ASI nyumbang sekitar sepertiga kebutuhannya (WHO). Patokan makannya 3 sampai 4 kali, plus 1 sampai 2 kali selingan (Buku KIA), dan jumlahnya bisa naik turun tiap hari.\n\nTetap timbang tiap bulan. Ke dokter kalau beratnya turun atau nggak naik, grafiknya mendatar di buku KIA, dia nolak makan terus, atau sering tersedak pas makan.\n\nAnakmu sekarang umur berapa, lagi di fase ini?\n\nSumber: AAP HealthyChildren, MSD Manual, WHO, Buku KIA Kemenkes\n\n#anaksusahmakan #gtm #anak1tahun #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "MAKAN · 1-2 TAHUN",
+      "lines": [
+        "Lewat 1 tahun,",
+        "makannya dikit?",
+        "Bisa normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 120,
+      "sub": "Bukan salah masakanmu →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-nafsu-makan-cover.png",
+      "art_check": "Toddler in a high chair turning away from a bowl of soft food, calm face. No round foods, no bottle.",
+      "series_no": "#PatokanUmur 10"
+    },
+    {
+      "type": "bars",
+      "title": "Tumbuhnya melambat, makannya ikut turun",
+      "min": 0,
+      "max": 2.1,
+      "bars": [
+        {
+          "value": 2,
+          "label": "nambah 2x berat lahir",
+          "age": "tahun pertama",
+          "tone": "terra"
+        },
+        {
+          "value": 0.9,
+          "label": "nambah hampir 1x",
+          "age": "tahun kedua",
+          "tone": "sun"
+        }
+      ],
+      "note": "Contoh: lahir 3 kg. Umur 1 tahun sekitar 9 kg, umur 2 tahun hampir 12 kg.",
+      "source": "Sumber: MSD Manual (rata-rata, tiap anak beda)"
+    },
+    {
+      "type": "split",
+      "title": "Fase biasa, atau perlu dicek?",
+      "left": {
+        "label": "Biasanya fase",
+        "items": [
+          "Hari ini dikit, besok banyak",
+          "Beratnya masih naik di buku KIA"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter",
+        "items": [
+          "Berat turun, atau grafiknya mendatar",
+          "Nolak makan terus dan beratnya nggak naik",
+          "Sering tersedak pas makan"
+        ]
+      },
+      "note": "Kira-kira 1.000 kalori sehari, termasuk ASI. Lihatnya per beberapa hari, bukan per piring."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 11: anak 2 tahun gambarnya cuma coretan?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: AAP HealthyChildren, Feeding and Nutrition: Your One Year Old. MSD Manual, Physical Growth. WHO, Infant Feeding. Kemenkes, Buku KIA.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP HealthyChildren, Feeding and Nutrition Your One Year Old: 'After your child's first birthday, you'll probably notice a sharp drop in his or her appetite.' growth rate has slowed. about 1,000 calories in three meals and two snacks. balances out over several days.",
+    "MSD Manual Professional, Physical Growth: 'doubling their birth weight by 5 months, tripling it by 12 months, and almost quadrupling it by 2 years.'",
+    "MSD Manual (id), Masalah Perilaku Makan pada Anak-anak: penurunan nafsu makan karena laju pertumbuhan melambat, banyak pada usia sekitar 1 tahun. ke dokter kalau berat turun atau berhenti naik."
+  ]
+}

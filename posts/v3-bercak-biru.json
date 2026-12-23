@@ -1,0 +1,97 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "send",
+  "disclaimer": true,
+  "slot": "2027-01-15T19:00:00+07:00",
+  "tebar_post": "e0a24bb2-2595-49e2-910f-81f11294b6f4",
+  "topic": {
+    "kind": "meaning",
+    "pola_hit": 42,
+    "scores": {
+      "universal": 8,
+      "number": 7,
+      "calming": 10,
+      "visual": 8,
+      "window": 9
+    }
+  },
+  "tiktok_title": "Bercak biru di pantat bayi itu apa? Biasanya tanda lahir, bukan memar",
+  "first_comment": "Anakmu punya juga? Di sebelah mana? 👇",
+  "caption": "Pas mandiin, kelihatan biru-biru di pantat atau punggung bawah. Tenang, biasanya itu tanda lahir, bukan memar. Namanya melanositosis dermal, dulu sering disebut bercak mongol. Di anak Asia, ini umum banget (RCH Melbourne).\n\nCara bedain: memar berubah warna dan bentuk dalam beberapa hari. Tanda lahir ini warnanya tetap berbulan-bulan, dan nggak sakit.\n\nBanyak yang hilang di tahun pertama, dan sebagian besar udah hilang di umur 6 sampai 10 tahun (Cleveland Clinic). Nggak perlu diobatin.\n\nBoleh ditanyain sekalian pas kontrol. Kalau bercaknya luas banget, makin besar, atau kamu ragu itu memar, jangan nunggu jadwal kontrol.\n\nBukan karena dicubit makhluk halus ya. Kirim ke yang pernah panik lihat ini.\n\nAnakmu punya juga?\n\nSumber: RCH Melbourne, Cleveland Clinic\n\n#tandalahir #bercakmongol #bayibarulahir #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "KULIT BAYI",
+      "lines": [
+        "Pantat bayi biru?",
+        "Biasanya bukan",
+        "memar."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 114,
+      "sub": "Ini cara bedainnya →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-bercak-biru-cover.png",
+      "art_check": "Baby on tummy in a diaper, seen from behind, blue-grey patch on the lower back above the diaper. Not nude."
+    },
+    {
+      "type": "panels",
+      "title": "Tanda lahir atau memar?",
+      "rows": [
+        {
+          "art_path": "design/svg/kit/v3-bercak-1.png",
+          "head": "Tanda lahir",
+          "verdict": "Warnanya tetap",
+          "tone": "sage",
+          "line": "Biru keabuan, rata, nggak sakit. Berbulan-bulan sama aja."
+        },
+        {
+          "art_path": "design/svg/kit/v3-bercak-2.png",
+          "head": "Memar",
+          "verdict": "Cepat berubah",
+          "tone": "terra",
+          "line": "Warna, ukuran, dan bentuknya ganti dalam beberapa hari."
+        }
+      ],
+      "note": "Umum banget di bayi Asia, paling sering di pantat dan punggung bawah.",
+      "note_top": 880,
+      "source": "Sumber: RCH Melbourne, Cleveland Clinic"
+    },
+    {
+      "type": "split",
+      "title": "Hilang sendiri, atau perlu dicek?",
+      "left": {
+        "label": "Biasanya hilang sendiri",
+        "items": [
+          "Banyak yang pudar di tahun pertama",
+          "Sebagian besar hilang di umur 6 sampai 10 tahun",
+          "Nggak perlu diobatin"
+        ]
+      },
+      "right": {
+        "label": "Tunjukin ke dokter",
+        "items": [
+          "Luas banget atau makin besar",
+          "Ragu itu memar? Jangan nunggu jadwal kontrol",
+          "Lainnya: tanyain sekalian pas kontrol"
+        ]
+      },
+      "note": "Bukan dicubit makhluk halus. Bukan salah siapa-siapa juga."
+    },
+    {
+      "type": "close_v3",
+      "when": "SENIN MALAM",
+      "next": "#PatokanUmur 13: mata bayi kadang juling, wajar?",
+      "pill": "KIRIM KE YANG PERNAH PANIK",
+      "source": "Sumber: RCH Melbourne, Congenital dermal melanocytosis. Cleveland Clinic, Congenital Dermal Melanocytosis.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "RCH Melbourne fact sheet: extremely common among Asian children. base of the spine, buttocks and back. usually gone by adolescence. 'Bruises change colour, size and shape over the course of just a few days'. see doctor if doubt, particularly large, growing.",
+    "Cleveland Clinic: lower back or butt. 'Many disappear during your child's first year, and the majority are gone by age 6 to 10.' 'It's easy to mistake them for bruises, but they aren't.' very large or widespread can rarely be linked to a metabolic disorder."
+  ]
+}
