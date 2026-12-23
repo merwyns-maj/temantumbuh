@@ -63,7 +63,7 @@ An advice post can still go out for a reason other than reach (urgent safety, an
 
 Write a topic only if it passes the gate **and** scores 35 or more. Otherwise park it in `backlog/`.
 
-**This applies to old drafts too.** Of the 11 carousels posted from 15 to 22 Dec, 7 were advice drafts put into the new design without a topic check. Only 4 passed. Every new v3 spec therefore carries `"topic": {"kind": "normal", "pola_hit": 41}`, or `"test": "<reason>"`, and the linter stops specs without one.
+**This applies to old drafts too.** Of the 11 carousels posted from 15 to 22 Dec, 7 were advice posts, most of them older drafts put into the new design with no topic check on record. Only 4 passed. Every new v3 spec therefore carries `"topic": {"kind": "normal", "pola_hit": 41}`, or `"test": "<reason>"`, and the linter stops specs without one.
 
 ### What to expect
 
