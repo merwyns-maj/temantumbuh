@@ -22,10 +22,21 @@ A hit answers **a question every parent of that age asks themselves**, with **a 
 
 Flops share a shape too: a narrow problem only some parents have today (kolik, sembelit, cegukan, ruam, kaki O, kepala peyang: median about 350), parenting-skill and play posts (about 250), the dad series (about 220), and product-first affiliate videos (about 80).
 
+### Time on the post goes with views (22 Dec 2026, 89 of our carousels)
+
+| Average time on the post | Posts | Median views | Posts over 5K |
+|---|---|---|---|
+| under 8 s | 21 | 267 | 0 |
+| 8 to 11 s | 32 | 527 | 1 |
+| 12 to 15 s | 21 | 546 | 2 |
+| 16 s or more | 15 | 3,414 | 5 |
+
+This is a correlation, and part of it may run the other way. Saves alone don't explain hits: our posts over 5K views and the rest have nearly the same save rate (8 to 9 per 1,000). So ask of every topic: **what will the parent stay to read, compare or find on this post?** "Find my child's age in the picture" is a good answer. "One line of advice" is not.
+
 ## 2. Score a topic (0 to 10 each, total 50)
 
 1. **Universal question.** Would most parents of a child this age wonder it this month? (milestones, amounts, schedules: 8 to 10. A symptom some babies get: 3 to 5.)
-2. **Number or range.** Is the answer a number, an age or a range a parent can check against their own child? (yes: 10, a list of tips: 2)
+2. **Number or range.** Is the answer a number, an age or a range a parent can check against their own child? (yes: 10, a day-by-day or hour-by-hour plan for one age: 8, a list of tips: 2)
 3. **Calming turn.** Does the answer make a worried parent breathe out? ("rentangnya lebar", "bisa normal")
 4. **Visual answer.** Can the answer be drawn as an age ruler, a scale, a stage strip or a before/after, not a table? (see `desain-v3`)
 5. **Broad window.** How wide is the age window? (0 to 24 months: 10. One week of newborn life: 3.)
@@ -47,6 +58,15 @@ Candidate families, each to be checked against a source before writing (IDAI, KP
 - Angka per usia (ASI/ASIP ml, porsi MPASI, jam tidur, berat naik per bulan, lingkar kepala)
 - Gigi per usia (urutan, kapan tanggal, kapan ke dokter gigi)
 - Decoder (gelar dokter, kode di buku KIA, label di kemasan, hasil lab bayi)
+
+### Test H: one-page sheets (proposed 22 Dec 2026)
+
+Two small accounts got about 45 to 50 saves per 1,000 views with a plan for one age: a weekly play schedule for age 2 (316.6K views) and a daily routine for age 2 (273.4K views). Milestone charts for 0 to 12 months are crowded: only 3 of 24 in one TikTok search passed 1,000 likes.
+
+- Make 3 daily routine sheets ("jadwal harian": tidur, makan, susu, mandi, main): 6 to 12, 12 to 18 and 18 to 24 months. Times are shown as an example, never as a rule, and sleep and feeding amounts come from WHO, IDAI or Kemenkes. Our own words and drawings. Never copy another account's sheet.
+- Play schedules stay off TikTok, because play posts were stopped in the v3 plan (`docs/pipeline-v3.md`). They fit the worksheet product. Reopen this only if Merwyn says so.
+- **Pass:** at least 2 of 3 reach 2x the median views of the previous 10 carousels at 7 days, with an average time of 16 s or more. Otherwise stop.
+- Being useful is not enough on its own: our "menu seminggu" (24 Nov) had 36 saves per 1,000 but only 496 views. The new part is one narrow age and a full plan on one page.
 
 ## 4. Re-cuts
 

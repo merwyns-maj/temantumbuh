@@ -10,7 +10,7 @@ Anchors (views): Duduk/merangkak/jalan 107K, Gelar dokter 97K, Gigi pertama 32K,
 Score 1 to 5 each, with one line why:
 1. Stop: would a mom of a child in this age range stop on the cover in under a second?
 2. Universal: does the question apply to most parents of that age?
-3. Swipe: does slide 2 show the answer as a picture worth swiping for?
+3. Swipe and stay: does slide 2 show the answer as a picture worth swiping for, and is there something to find or compare there (their child's age, amount or sign)?
 4. Different: does the cover stand out on the grid preview?
 5. Follow: does the last slide give a reason to come back tomorrow?
 Under 15 of 25: write 3 alternative cover questions and say what slide 2 should show instead. End with the total and the five scores on one line; whoever called you logs it in `data/predictions.csv`.
