@@ -14,6 +14,7 @@ Spec: "design": "v3", "slides": [...] with these types:
   sheet     {title, how, art_path, art_h?}      white page that also works as a screenshot or print
   chat      {title, bubbles:[{who: kamu|anak, text, tag?}], note?}
   asks      {title, rows:[{age, how, say, tone, art_path?}], note?, source?}
+  panels    {title, rows:[{art_path, head, verdict, tone, line}], note?, source?}  picture + verdict per row (boleh / hindari)
   close_v3 also takes answers:{label, art_path} (game answers above the next-post line)
 Grounds: malam | sun | blush | krem.  Tones: sage | terra | sun | sky.
 Text never goes in the bottom 120 px; the brand line sits just above it.
@@ -292,6 +293,23 @@ def asks(sl, n, total):
 {note}<div class="src" style="position:absolute;left:72px;right:190px;top:1220px">{E(sl.get('source', ''))}</div>{brand()}</div>"""
 
 
+def panels(sl, n, total):
+    rows = ''
+    for r in sl['rows']:
+        bg, ink = {'sage': (tok('sage-tint'), tok('sage-ink')), 'terra': (tok('blush'), tok('terra-ink')), 'sun': ('#fbeac0', tok('seri-mpasi-ink'))}[r.get('tone', 'sage')]
+        rows += (f'<div style="display:flex;height:270px;border-radius:36px;overflow:hidden;background:{bg}">'
+                 f'<img src="{(ROOT / r["art_path"]).as_uri()}" style="width:270px;height:270px;flex:0 0 auto">'
+                 f'<div style="padding:0 28px;align-self:center"><div style="font:800 32px Nunito;color:{tok("ink")}">{E(r["head"])}</div>'
+                 f'<div style="font:600 56px/1.1 Fredoka;color:{ink};margin:2px 0 6px">{E(r["verdict"])}</div>'
+                 f'<div style="font:700 32px/1.25 Nunito;color:{tok("ink")}">{E(r["line"])}</div></div></div>')
+    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{sl.get("note_top", 1130)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    return f"""<div class="s" style="background:{tok('surface-100')}">
+<div class="pg">{n}/{total}</div>
+<h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
+<div style="position:absolute;left:72px;right:72px;top:{sl.get('top', 240)}px;display:flex;flex-direction:column;gap:24px">{rows}</div>
+{note}<div class="src" style="position:absolute;left:72px;right:190px;top:1235px">{E(sl.get('source', ''))}</div>{brand()}</div>"""
+
+
 def main(spec_path, out_dir=None):
     spec = json.load(open(spec_path))
     slug = Path(spec_path).stem
@@ -299,7 +317,7 @@ def main(spec_path, out_dir=None):
     slides = spec['slides']; total = len(slides); pages = []
     for i, sl in enumerate(slides, 1):
         t = sl['type']
-        body = {'cover_v3': lambda: cover(sl), 'ruler': lambda: ruler(sl, i, total), 'split': lambda: split(sl, i, total), 'cards': lambda: cards(sl, i, total), 'steps': lambda: steps(sl, i, total), 'bars': lambda: bars(sl, i, total), 'close_v3': lambda: close(sl, i, total), 'art': lambda: artslide(sl, i, total), 'game': lambda: game(sl, i, total), 'sheet': lambda: worksheet(sl, i, total), 'chat': lambda: chat(sl, i, total), 'asks': lambda: asks(sl, i, total)}[t]()
+        body = {'cover_v3': lambda: cover(sl), 'ruler': lambda: ruler(sl, i, total), 'split': lambda: split(sl, i, total), 'cards': lambda: cards(sl, i, total), 'steps': lambda: steps(sl, i, total), 'bars': lambda: bars(sl, i, total), 'close_v3': lambda: close(sl, i, total), 'art': lambda: artslide(sl, i, total), 'game': lambda: game(sl, i, total), 'sheet': lambda: worksheet(sl, i, total), 'chat': lambda: chat(sl, i, total), 'asks': lambda: asks(sl, i, total), 'panels': lambda: panels(sl, i, total)}[t]()
         pages.append(body)
     from playwright.sync_api import sync_playwright
     paths = []
