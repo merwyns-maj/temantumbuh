@@ -5,7 +5,7 @@ You are producing content for TemanTumbuh, a faceless Indonesian parenting chann
 ## Rules that never bend
 
 1. **Voice:** follow `.claude/skills/suara-temantumbuh/SKILL.md`. Spoken Indonesian (kamu, nggak, udah), no em or en dashes, no AI openers, no "Bunda" alone. `tools/lint_copy.py` must report zero errors.
-2. **Score gate:** topics need 35+ on `pola-hit`; rendered posts need 15+ of 25 from the `thumbstop-judge` agent (replaces the judged half of `skor-konten`). Rewrite anything below before it reaches Merwyn.
+2. **Score gate:** topics need 35+ on `pola-hit`; rendered v3 posts need 15+ of 25 from the `thumbstop-judge` agent. `skor-konten` and `tools/score_post.py` score older v2 specs only (they expect 6 to 9 slides and a CTA slide). Rewrite anything below the bar before it reaches Merwyn.
 3. **One job per post:** `"job"` is save, send or comment, and the CTA pill must match it.
 4. **Safety and claims:**
    - Health, development and MPASI content follows IDAI, Kemenkes or WHO, carries a `source` line on the last slide, and keeps the disclaimer.
@@ -18,7 +18,17 @@ You are producing content for TemanTumbuh, a faceless Indonesian parenting chann
 
 ## Workflow
 
-See `docs/pipeline-v3.md` (approved 14 Dec 2026; the v3 agents live in `.claude/agents/`). Older detail in `docs/pipeline.md`. In short: draft spec → lint → render → score (machine half + judged half in `data/judged.json`) → review sheet to Merwyn → on approval, move to scheduling.
+`docs/pipeline-v3.md` is the current pipeline; its agents live in `.claude/agents/`. In short: draft spec → lint → `cek-fakta` → render and preview → `thumbstop-judge` (log the score in `data/predictions.csv`) → review sheet to Merwyn → on approval, schedule in Tebar.
+
+`docs/pipeline.md` describes the v2 process. Use it only for v2 specs, art strips and stories.
+
+## Rendering
+
+`tools/render_v3.py` needs the Python Playwright package at the same version as the browser already on the machine. If the import fails in a cloud session:
+
+```
+pip install -r requirements.txt "playwright==$(node -p "require('playwright/package.json').version")"
+```
 
 ## Verify, don't recall
 

@@ -1,4 +1,6 @@
-# Pipeline
+# Pipeline (v2, older)
+
+> The daily run and scoring below are replaced by `docs/pipeline-v3.md`. Posting moved from Metricool to Tebar on 26 Oct 2026, so don't follow the Metricool steps. The sections on art strips, stories, product research and the tracker still help with v2 specs.
 
 How a TemanTumbuh post goes from idea to TikTok, and what runs on a schedule.
 

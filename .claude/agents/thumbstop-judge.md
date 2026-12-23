@@ -13,4 +13,4 @@ Score 1 to 5 each, with one line why:
 3. Swipe: does slide 2 show the answer as a picture worth swiping for?
 4. Different: does the cover stand out on the grid preview?
 5. Follow: does the last slide give a reason to come back tomorrow?
-Under 15 of 25: write 3 alternative cover questions and say what slide 2 should show instead. Log your prediction in `data/predictions.csv`.
+Under 15 of 25: write 3 alternative cover questions and say what slide 2 should show instead. End with the total and the five scores on one line; whoever called you logs it in `data/predictions.csv`.

@@ -10,7 +10,8 @@ Every post is a JSON spec. The tools turn it into slides that follow the design 
 pip install -r requirements.txt
 python tools/lint_copy.py posts/d02-potong-makanan.json      # voice + compliance check
 python tools/render.py posts/d02-potong-makanan.json         # slides -> out/d02-potong-makanan/
-python tools/score_post.py posts/d*.json                     # score out of 100
+python tools/score_post.py posts/d*.json                     # v2 specs: score out of 100
+python tools/render_v3.py posts/v3-jam-tidur.json            # v3 specs (see CLAUDE.md, Rendering)
 python tools/review_sheet.py out/review.pdf posts/d*.json    # one page per post, for review on a phone
 ```
 

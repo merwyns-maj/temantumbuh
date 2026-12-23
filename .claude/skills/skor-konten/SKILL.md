@@ -1,9 +1,11 @@
 ---
 name: skor-konten
-description: Score every TemanTumbuh post out of 100 before it goes to Merwyn for review, rewrite anything under 70, and log the prediction so it can be checked against real TikTok numbers later. Use after the copy passes the linter and before rendering for review.
+description: Score an older v2 TemanTumbuh post (render.py spec, 6 to 9 slides) out of 100 and log the prediction. Not for v3 posts (specs with design v3), which are scored by the thumbstop-judge agent.
 ---
 
 # Skor konten
+
+**v2 specs only.** `tools/score_post.py` expects 6 to 9 slides and a CTA slide, so a good v3 post scores about 20 of 40 on the machine half. For v3, use the `thumbstop-judge` agent (15+ of 25).
 
 A post is only as good as the one job it does. Every post declares **one** job in its spec (`"job"`):
 
