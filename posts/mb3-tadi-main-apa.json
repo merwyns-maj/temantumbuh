@@ -1,0 +1,99 @@
+{
+  "design": "v3",
+  "series": "main-bareng",
+  "disclaimer": true,
+  "tebar_post": null,
+  "job": "comment",
+  "slot": "2027-01-07T19:00:00+07:00",
+  "tiktok_title": "Ditanya “tadi main apa?” jawabnya “nggak tahu”? Coba tanya gini",
+  "first_comment": "Jawaban paling lucu dari anakmu apa? 👇",
+  "caption": "“Tadi main apa?” “Nggak tahu.” Wajar kok. Cerita soal kejadian yang udah lewat itu masih dipelajari.\n\nMenurut CDC, di umur 4 tahun kebanyakan anak bisa cerita minimal satu kejadian hari itu. Sebelum itu, pertanyaannya bisa dibikin lebih gampang: kasih pilihan dulu, baru tanya siapa, baru tanya ceritanya.\n\nKalau kamu khawatir soal bicaranya, obrolin sama dokter anak.\n\nCoba besok pas makan malam, terus tulis jawaban anakmu di komentar.\n\nSumber: CDC, Buku KIA Kemenkes\n\n#ngobrolsamaanak #anak3tahun #anak4tahun #bicaraanak #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "NGOBROL · 2-4 TAHUN",
+      "lines": [
+        "“Tadi main",
+        "apa?”"
+      ],
+      "accent": 1,
+      "qfirst": true,
+      "q_size": 140,
+      "sub": "3 pertanyaan yang lebih gampang dijawab →",
+      "art_top": 690,
+      "art_path": "design/svg/kit/mb3-cover.png"
+    },
+    {
+      "type": "asks",
+      "title": "Coba tanya gini",
+      "rows": [
+        {
+          "age": "2",
+          "how": "Kasih 2 pilihan",
+          "say": "“Tadi main bola atau balok?”",
+          "tone": "sun",
+          "art_path": "design/svg/kit/mb3-i2.png"
+        },
+        {
+          "age": "3",
+          "how": "Tanya orangnya",
+          "say": "“Tadi main sama siapa?”",
+          "tone": "sky",
+          "art_path": "design/svg/kit/mb3-i3.png"
+        },
+        {
+          "age": "4",
+          "how": "Tanya satu kejadian",
+          "say": "“Tadi apa yang bikin ketawa?”",
+          "tone": "sage",
+          "art_path": "design/svg/kit/mb3-i4.png"
+        }
+      ],
+      "note": "Di umur 4 tahun, kebanyakan anak bisa cerita minimal satu kejadian hari itu (CDC)."
+    },
+    {
+      "type": "chat",
+      "title": "Udah dijawab? Tambahin dikit.",
+      "bubbles": [
+        {
+          "who": "kamu",
+          "text": "“Tadi main sama siapa?”"
+        },
+        {
+          "who": "anak",
+          "text": "“Sama Kakak. Bola.”"
+        },
+        {
+          "who": "kamu",
+          "tag": "Ulang, terus tambahin",
+          "text": "“Oh, main bola sama Kakak ya.”"
+        },
+        {
+          "who": "kamu",
+          "tag": "Tanya satu lagi, terus tunggu",
+          "text": "“Terus bolanya ke mana?”"
+        },
+        {
+          "who": "anak",
+          "text": "“Masuk got!”"
+        }
+      ],
+      "note": "Dia diam? Tunggu sebentar. Nggak dijawab juga nggak apa-apa."
+    },
+    {
+      "type": "close_v3",
+      "ask": "Jawaban paling lucu dari anakmu apa?",
+      "when": "COBA BESOK",
+      "next": "Satu pertanyaan aja, pas makan malam.",
+      "pill": "TULIS DI KOMENTAR",
+      "source": "Sumber: CDC, Milestones by 3 Years dan 4 Years. Buku KIA Kemenkes (revisi 2021), stimulasi 4-5 tahun: anak diminta bercerita pengalaman.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "CDC 4 Years: 'Talks about at least one thing that happened during the day'. CDC milestones are what most children (75% or more) do by that age.",
+    "CDC 3 Years: 'Talks with you in conversation using at least two back-and-forth exchanges'.",
+    "Buku KIA Revisi 2021 p.52, 4-5 tahun: 'Bermain peran, anak diminta bercerita pengalaman'."
+  ]
+}

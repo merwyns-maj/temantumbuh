@@ -1,0 +1,62 @@
+{
+  "design": "v3",
+  "series": "main-bareng",
+  "disclaimer": true,
+  "tebar_post": null,
+  "job": "send",
+  "slot": "2026-12-31T19:00:00+07:00",
+  "tiktok_title": "Mana yang beda? Main bareng anak 2-4 tahun, 3 level",
+  "first_comment": "Anakmu berhenti di level berapa? 👇",
+  "caption": "Tunjukin ke anakmu, biar dia yang nunjuk. Ada 3 level, dari cari bebek yang beda warna sampai cari kaus kaki yang ilang pasangannya.\n\nUmurnya cuma kira-kira. Kalau dia maunya level 1 terus, nggak apa-apa. Kalau udah bosan, udahan aja.\n\nMain ini ngelatih anak merhatiin dan bandingin gambar. Bukan tes, jadi nggak ada nilai.\n\nKirim ke pasangan atau Nenek, biar bisa dimainin bareng juga. Anakmu berhenti di level berapa?\n\nSumber: Buku KIA Kemenkes, CDC\n\n#mainbarenganak #anak2tahun #anak3tahun #idemainanak #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "LEVEL 1 · MULAI 2 TAHUN",
+      "lines": [
+        "Mana yang",
+        "beda?"
+      ],
+      "accent": 1,
+      "qfirst": true,
+      "q_size": 150,
+      "sub": "Tunjukin ke anakmu. Ada 3 level →",
+      "art_top": 690,
+      "art_path": "design/svg/kit/mb1-level1.png"
+    },
+    {
+      "type": "game",
+      "level": "LEVEL 2 · SEKITAR 3 TAHUN",
+      "title": "Ikan mana yang salah arah?",
+      "art_path": "design/svg/kit/mb1-level2.png",
+      "say": "“Yang lain ke kanan. Siapa yang ke kiri?”",
+      "trains": "Yang dilatih: merhatiin arah."
+    },
+    {
+      "type": "game",
+      "level": "LEVEL 3 · SEKITAR 4 TAHUN",
+      "title": "Kaus kaki mana yang sendirian?",
+      "art_path": "design/svg/kit/mb1-level3.png",
+      "mood": "mikir",
+      "say": "“Cari pasangannya dulu, yuk.”",
+      "trains": "Yang dilatih: nyocokin warna dan motif."
+    },
+    {
+      "type": "close_v3",
+      "answers": {
+        "label": "Ketemu semua?",
+        "art_path": "design/svg/kit/mb1-jawaban.png"
+      },
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 05: anak tidur berapa jam sehari?",
+      "pill": "KIRIM KE TEMAN MAINNYA",
+      "source": "Sumber: Buku KIA Kemenkes (revisi 2021), stimulasi 2-3 tahun: mencocokkan gambar. CDC, tips main umur 3 tahun: main mencocokkan. Pembagian level dari TemanTumbuh.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Buku KIA Revisi 2021 p.49, 2-3 tahun: 'Mengelompokkan benda sejenis', 'Mencocokkan gambar dan benda'.",
+    "CDC Milestones by 3 Years tips: 'Play matching games. Ask your child to find objects in books or around the house that are the same.'",
+    "CDC Milestones by 30 Months: shows he knows at least one color."
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "design": "v3",
+  "series": "main-bareng",
+  "disclaimer": true,
+  "tebar_post": null,
+  "job": "save",
+  "slot": "2027-01-05T19:00:00+07:00",
+  "tiktok_title": "Bayangan bebek yang mana? 1 lembar buat anak 2, 3, dan 4 tahun",
+  "first_comment": "Lembar ini paling kepake buat umur berapa di rumahmu? 👇",
+  "caption": "Satu lembar, bisa dipakai dari umur 2 sampai 4 tahun. Yang ganti cuma pertanyaannya.\n\n2 tahun: tunjuk gambarnya. 3 tahun: cari bayangannya. 4 tahun: cerita gunanya buat apa.\n\nNggak punya printer? Screenshot slide 2, buka di galeri, terus dia tinggal nunjuk. Umurnya cuma kira-kira, ikutin anaknya aja.\n\nSimpan buat besok sore. Anakmu umur berapa sekarang?\n\nSumber: Buku KIA Kemenkes, CDC\n\n#worksheetanak #anak2tahun #anak3tahun #mainbarenganak #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "MAIN BARENG · 2-4 TAHUN",
+      "lines": [
+        "Bayangan bebek",
+        "yang mana?"
+      ],
+      "accent": 1,
+      "qfirst": true,
+      "q_size": 112,
+      "sub": "1 lembar buat umur 2, 3, dan 4 tahun →",
+      "art_top": 690,
+      "art_path": "design/svg/kit/mb2-cover.png"
+    },
+    {
+      "type": "sheet",
+      "title": "Cari bayangannya",
+      "how": "Tunjuk di layar, atau print dan tarik garis.",
+      "art_path": "design/svg/kit/mb2-lembar.png"
+    },
+    {
+      "type": "asks",
+      "title": "Tanyanya beda tiap umur",
+      "rows": [
+        {
+          "age": "2",
+          "how": "Tunjuk gambarnya",
+          "say": "“Mana bebeknya?”",
+          "tone": "sun",
+          "art_path": "design/svg/kit/mb2-i2.png"
+        },
+        {
+          "age": "3",
+          "how": "Cari bayangannya",
+          "say": "“Bayangan bebek yang mana?”",
+          "tone": "sky",
+          "art_path": "design/svg/kit/mb2-i3.png"
+        },
+        {
+          "age": "4",
+          "how": "Cerita gunanya",
+          "say": "“Payung dipakai buat apa?”",
+          "tone": "sage",
+          "art_path": "design/svg/kit/mb2-i4.png"
+        }
+      ],
+      "note": "Umur cuma kira-kira. Udah bosan? Udahan dulu."
+    },
+    {
+      "type": "close_v3",
+      "ask": "1 lembar, bisa dimainin berkali-kali.",
+      "when": "KAMIS MALAM",
+      "next": "“Tadi main apa?” “Nggak tahu.”",
+      "pill": "SIMPAN BUAT BESOK SORE",
+      "source": "Sumber: Buku KIA Kemenkes (revisi 2021), stimulasi 2-3 tahun: mencocokkan gambar. CDC, Milestones by 2 Years dan 4 Years.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "CDC 2 Years: 'Points to things in a book when you ask, like Where is the bear?'",
+    "Buku KIA Revisi 2021 p.49, 2-3 tahun: 'Mencocokkan gambar dan benda'.",
+    "CDC 4 Years: 'Answers simple questions like What is a coat for?'"
+  ]
+}
