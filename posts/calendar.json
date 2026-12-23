@@ -1457,6 +1457,78 @@
    "tebar_post": "9e248d0c",
    "note": "Video twin, scheduled outside the calendar",
    "permalink": "https://www.tiktok.com/@temantumbuhid/video/7722468926155803922"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "19:00",
+   "slug": "v3-pesawat",
+   "status": "terjadwal",
+   "design": "v3",
+   "tebar_post": "fcde49db",
+   "approved": "Merwyn, 23 Dec (project thread)"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "19:00",
+   "slug": "v3-demam-umur",
+   "status": "terjadwal",
+   "design": "v3",
+   "tebar_post": "acd757dc",
+   "approved": "Merwyn, 23 Dec (project thread)"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "19:00",
+   "slug": "v3-dadah",
+   "status": "terjadwal",
+   "design": "v3",
+   "tebar_post": "30040c0c",
+   "approved": "Merwyn, 23 Dec (project thread)"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "19:00",
+   "slug": "v3-jinjit",
+   "status": "terjadwal",
+   "design": "v3",
+   "tebar_post": "a9fecae9",
+   "approved": "Merwyn, 23 Dec (project thread)"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "19:00",
+   "slug": "v3-tidur-siang",
+   "status": "terjadwal",
+   "design": "v3",
+   "tebar_post": "d597a1ad",
+   "approved": "Merwyn, 23 Dec (project thread)"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "19:00",
+   "slug": "v3-grafik-bb",
+   "status": "terjadwal",
+   "design": "v3",
+   "tebar_post": "184a7312",
+   "approved": "Merwyn, 23 Dec (project thread)"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "19:00",
+   "slug": "v3-kembang-api",
+   "status": "terjadwal",
+   "design": "v3",
+   "tebar_post": "9b6f855e",
+   "approved": "Merwyn, 23 Dec (project thread)"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "19:00",
+   "slug": "v3-jam-tidur",
+   "status": "terjadwal",
+   "design": "v3",
+   "tebar_post": "3bb31200",
+   "approved": "Merwyn, 23 Dec (project thread)"
   }
  ],
  "backlog": [
