@@ -1,11 +1,11 @@
 ---
 name: ilustrasi
-description: Make TemanTumbuh cover art and slide pictures with ElevenLabs image models in the house vector style (picture-book flat vector, token palette), and check every safety pose before it reaches a slide. Use for any new cover, visual-answer slide or video scene, instead of hand-coded SVG shapes.
+description: Make TemanTumbuh cover art and slide pictures with ElevenLabs image models in the house vector style (picture-book flat vector, token palette), and check every safety pose before it reaches a slide. Use when a cover, visual-answer slide or video scene needs a picture that the sticker library and tools/kit.py can't supply, and for the safety check on any picture.
 ---
 
 # Ilustrasi (vector illustrations)
 
-From 14 Dec 2026 the art comes from an image model, not from `people.py` shapes. Merwyn picked the look: **generation UoLOM0HouXnLAWSca1y8** (ElevenLabs flow `LgRvPffH0byYETEieKLM`), saved as `design/refs/style-anchor.svg`. Clean dark-brown outlines, flat soft colours, rounded shapes, bald baby in a terracotta onesie, adult sleeves in sage with mustard cuffs, cream ground.
+Order for any picture: sticker library, then code drawing (`gambar-svg`), then a new AI picture after Merwyn says yes, because it spends credits. Don't use the old `people.py` shapes. Merwyn picked the look: **generation UoLOM0HouXnLAWSca1y8** (ElevenLabs flow `LgRvPffH0byYETEieKLM`), saved as `design/refs/style-anchor.svg`. Clean dark-brown outlines, flat soft colours, rounded shapes, bald baby in a terracotta onesie, adult sleeves in sage with mustard cuffs, cream ground.
 
 ## Which model
 
@@ -18,7 +18,7 @@ From 14 Dec 2026 the art comes from an image model, not from `people.py` shapes.
 
 **Without ElevenLabs.** Figma MCP `generate_vector_illustration` (real vectors) or `generate_image`, which spend Figma AI credits on Merwyn's starter team plan instead; feed the same style anchor PNG as a reference and run the same safety check. Free fallback: hand-drawn SVG in `tools/mkart_*.py` (lower polish, zero credits). Local models on the mini PC are not an option (no GPU).
 
-**Sticker library first (zero credits).** Before generating, check `design/stickers/catalog.json` (name, tags, source). If the parts exist, write `scenes/<slug>.json` and run `python3 tools/compose.py scenes/<slug>.json`, then use `design/svg/composed/<slug>.png` as `art_path`. Generate only a pose or object we don't have.
+**Sticker library first (zero credits).** Before generating, check `design/stickers/catalog.json` (name, tags, source). If the parts exist, write `scenes/<slug>.json` and run `python3 tools/compose.py scenes/<slug>.json`, then use `design/svg/composed/<slug>.png` as `art_path`. Generate only a pose or object we don't have and can't draw with `tools/kit.py`.
 - Grow the library after every pick: add the parts to a crops file (`[source png, [x0,y0,x1,y1], tags, mode, erase boxes]`, mode `grab` for parts with neighbours, `fillNN` for parts on plain paper) and run `python3 tools/stickers.py cut <crops.json>`. Check the cut-outs on the dark ground before using them.
 - Ask the image model for single subjects on a plain cream background when the picture is meant for the library; they cut cleanly. Scenes with doors, windows or furniture behind a person do not (the 14 Dec mother at the door was left out).
 - `tools/vectorize.py <png> [clean|detail]` traces a whole picture. `clean` can drop faint marks (it lost the p01 soft-spot marker), so re-run the safety check on any traced or composed picture.
@@ -63,4 +63,4 @@ If a picture fails, keep the code-drawn diagram (correct but plain) and say so i
 
 ## Where it fits
 
-`visual-director` runs this skill before rendering. `thumbstop-judge` and Merwyn see the picture on the review sheet as usual.
+`visual-director` runs the safety check before rendering and returns a prompt when a new AI picture is needed; the main session generates it after Merwyn's yes. `thumbstop-judge` and Merwyn see the picture on the review sheet as usual.

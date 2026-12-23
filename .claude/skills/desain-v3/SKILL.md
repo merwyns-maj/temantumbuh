@@ -1,6 +1,6 @@
 ---
 name: desain-v3
-description: Design rules for TemanTumbuh carousels from Dec 2026 (v3): covers that stop the scroll, a visual answer on slide 2 instead of a text table, and a last slide that gives a reason to follow. Use when specifying, rendering or reviewing any carousel.
+description: "Design rules for TemanTumbuh carousels from Dec 2026 (v3): covers that stop the scroll, a visual answer on slide 2 instead of a text table, and a last slide that gives a reason to follow. Use when specifying, rendering or reviewing any carousel."
 ---
 
 # Desain v3
@@ -54,6 +54,19 @@ python tools/feed_preview.py phone out/phone-<slug>.png out/<slug>/slide-1.png
 ```
 and put both images on the review sheet. If the new cover looks like its neighbours on the grid, redo it.
 
-## Render work still to do
+## Rendering
 
-`tools/render.py` draws v2. v3 needs: a `cover_v3` slide type (big number, colour ground, no header row) and the five visual-answer types above. Until then, v3 slides can be built from `design/v3/proto.html` (HTML at 1080x1440, screenshotted with Playwright), using the same fonts and tokens.
+`python tools/render_v3.py posts/<slug>.json` draws v3 specs (`"design": "v3"`). Slide types:
+
+| Type | Draws |
+|---|---|
+| `cover_v3` | the cover |
+| `ruler` | age ruler |
+| `bars` | amounts by age (scale) |
+| `steps` | numbered stage strip, up to 4 |
+| `split` | normal vs cek dokter |
+| `cards` | decoder cards |
+| `art` | one large picture with labels |
+| `close_v3` | the closing card |
+
+The docstring and the function for each type in `tools/render_v3.py` show its fields. If none fits, add a type there rather than building a slide by hand.

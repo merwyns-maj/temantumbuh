@@ -1,6 +1,6 @@
-# Pipeline v3 (proposed 14 Dec 2026, for Merwyn's review)
+# Pipeline v3 (approved 14 Dec 2026)
 
-Replaces the daily run in `docs/pipeline.md` once Merwyn approves. Publishing, Tebar and the human gate are unchanged.
+Replaces the daily run in `docs/pipeline.md`. Merwyn still approves every post, and posts are scheduled in Tebar.
 
 ## Why change
 

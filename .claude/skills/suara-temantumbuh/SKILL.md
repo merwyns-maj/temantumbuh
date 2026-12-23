@@ -80,7 +80,7 @@ Say where it comes from, casually: *riset nemuin*, *kata IDAI*, *WHO nyaranin*. 
 
 ## 6. Casing on slides
 
-Hooks UPPERCASE. Titles sentence case, never Title Case. Series tags uppercase. No emoji on slides; at most two in a caption.
+Hooks and titles in sentence case, never all caps and never Title Case (Merwyn, 27 Oct 2026: no need to capslock everything). Emphasis comes from size and weight, not caps. Series tags may stay uppercase. No emoji on slides; at most two in a caption.
 
 ## 7. Before and after
 
