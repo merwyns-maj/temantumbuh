@@ -83,8 +83,8 @@
     },
     {
       "type": "close_v3",
-      "when": "BESOK SIANG",
-      "next": "Tes tumit bayi baru lahir, buat apa?",
+      "when": "JUMAT MALAM",
+      "next": "#PatokanUmur 05: anak tidur berapa jam sehari?",
       "pill": "KIRIM KE GRUP KELUARGA",
       "source": "Sumber: WHO (batas puncak 120 dB anak, 140 dB dewasa) via Boys Town National Research Hospital. Purdue University (kembang api 120-170 dB). CHLA.",
       "disclaimer": true
