@@ -89,7 +89,7 @@
     {
       "type": "close_v3",
       "when": "BESOK MALAM",
-      "next": "Demam berapa °C harus ke dokter?",
+      "next": "Mana yang beda? Main bareng anak 2-4 tahun",
       "pill": "SIMPAN SEBELUM BELI TIKET",
       "source": "Sumber: AAP HealthyChildren, Flying with Baby dan tips perjalanan liburan. Mayo Clinic, Air travel with infant. Aturan Garuda dan Citilink dirangkum theAsianparent.",
       "disclaimer": true

@@ -3,7 +3,7 @@
   "series": null,
   "job": "save",
   "disclaimer": true,
-  "slot": "2026-12-26T19:00:00+07:00",
+  "slot": "2026-12-31T19:00:00+07:00",
   "tebar_post": "30040c0c-eba8-4b19-a360-55fb05849980",
   "tiktok_title": "Tepuk tangan dan dadah umur berapa? Kebanyakan bisa di 12 bulan",
   "first_comment": "Anakmu udah bisa dadah belum? Umur berapa? 👇",
@@ -89,7 +89,7 @@
     {
       "type": "close_v3",
       "when": "BESOK MALAM",
-      "next": "Jalan jinjit, kapan perlu dicek?",
+      "next": "#PatokanUmur 05: anak tidur berapa jam sehari?",
       "pill": "SIMPAN BUAT CEK NANTI",
       "source": "Sumber: CDC Learn the Signs, Act Early (milestones 9, 12, 15 bulan). MSD Manual, Developmental Milestones. AAP (skrining perkembangan 9, 18, 30 bulan).",
       "disclaimer": true

@@ -3,7 +3,7 @@
   "series": "patokan",
   "job": "save",
   "disclaimer": true,
-  "slot": "2026-12-25T19:00:00+07:00",
+  "slot": "2026-12-26T19:00:00+07:00",
   "tebar_post": "acd757dc-bf62-426c-b7c3-b6e7141686b5",
   "tiktok_title": "Demam berapa derajat harus ke dokter? Patokannya beda per umur",
   "first_comment": "Anakmu terakhir demam umur berapa? 👇",
@@ -90,7 +90,7 @@
     {
       "type": "close_v3",
       "when": "BESOK MALAM",
-      "next": "Kapan bisa dadah dan tepuk tangan?",
+      "next": "Jalan jinjit, kapan perlu dicek?",
       "pill": "SIMPAN BUAT JAGA-JAGA",
       "source": "Sumber: AAP HealthyChildren, Fever and Your Baby dan Fever: When to Call the Pediatrician. IDAI via ANTARA (12 Okt 2026).",
       "disclaimer": true
