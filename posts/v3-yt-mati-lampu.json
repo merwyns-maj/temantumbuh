@@ -6,53 +6,94 @@
   "disclaimer": true,
   "slot": "2026-12-27T12:00:00+07:00",
   "tebar_post": null,
-  "tiktok_title": "Tontonan anak yang pelan itu kayak gimana? Kami bikin satu di YouTube",
+  "tiktok_title": "Tontonan pelan buat anak, sekarang ada di YouTube TemanTumbuh ID",
   "first_comment": "Judulnya Mati Lampu, Siapa Itu. Cari TemanTumbuh ID di YouTube. Anakmu takut gelap nggak? 👇",
-  "caption": "TemanTumbuh sekarang ada di YouTube. Lagu cerita pertama: Mati Lampu, Siapa Itu? Durasinya 3 menitan, buat anak 2 sampai 5 tahun yang lagi takut gelap.\n\nKenapa dibikin pelan? Di studi tahun 2011, satu kartun yang cepat pindah tempat rata-rata tiap 11 detik, satu acara yang pelan tiap 34 detik. Di lagu kami sekitar semenit sekali, karena tempatnya cuma ruang tengah sama dapur. Sudut gambarnya tetap ganti biar nggak bosan.\n\nJujur ya, riset soal tempo belum satu suara. Studi lanjutannya di 2015 malah nemuin yang ngaruh ke fokus itu cerita yang serba khayal, bukan cepatnya, dan itu pun masih diteliti. Jadi pelan itu pilihan kami, bukan janji anak jadi lebih fokus.\n\nYang bisa kamu bantu: ikut nonton dan ikut nanya. Lagunya juga nanya terus, \"Siapa itu?\"\n\nDi bawah 2 tahun, WHO nggak nyaranin nonton layar. Umur 2 sampai 4 tahun, paling lama 1 jam sehari, makin sedikit makin baik.\n\nCari TemanTumbuh ID di YouTube. Anakmu takut gelap nggak?\n\nSumber: Lillard & Peterson 2011, Lillard dkk. 2015, Strouse dkk. 2013, WHO 2019\n\n#tontonananak #screentime #laguanak #parentingindonesia",
+  "caption": "TemanTumbuh sekarang ada di YouTube. Cari: TemanTumbuh ID.\n\nLagu cerita pertamanya Mati Lampu, Siapa Itu? Durasinya 3 menitan, buat anak 2 sampai 5 tahun yang lagi takut gelap.\n\nKami bikin temponya pelan. Tempatnya cuma ruang tengah sama dapur, sekitar semenit sekali baru pindah. Sebagai pembanding, di studi tahun 2011, satu kartun yang cepat pindah tempat rata-rata tiap 11 detik, satu acara yang pelan tiap 34 detik. Jujur ya, riset soal tempo belum satu suara, jadi pelan itu pilihan kami, bukan janji anak jadi lebih fokus.\n\nYang kami titip di ceritanya: takut itu boleh, yang bikin takut bisa dicek pelan-pelan, dan Papa juga bisa kaget.\n\nPaling seru ditonton bareng, sambil kamu tanya, \"Itu bayangan apa?\" Di satu studi, anak 3 tahun lebih paham cerita videonya kalau orang tuanya dilatih buat ikut nanya.\n\nDi bawah 2 tahun, WHO nggak nyaranin nonton layar. Umur 2 sampai 4 tahun, paling lama 1 jam sehari, makin sedikit makin baik.\n\nAnakmu takut gelap nggak?\n\nSumber: Lillard & Peterson 2011, Strouse dkk. 2013, WHO 2019\n\n#tontonananak #screentime #laguanak #parentingindonesia",
   "slides": [
     {
       "type": "cover_v3",
       "ground": "malam",
-      "chip": "TONTONAN · 2-5 TAHUN",
-      "lines": ["Tontonan anak", "yang pelan itu", "kayak gimana?"],
-      "accent": 1,
+      "chip": "BARU · BUAT 2-5 TAHUN",
+      "lines": [
+        "Tontonan pelan",
+        "buat anak, ada",
+        "di YouTube"
+      ],
+      "accent": 2,
       "qfirst": true,
-      "sub": "Kami bikin satu, di YouTube →",
-      "q_size": 112, "art_top": 690,
+      "sub": "Cari: TemanTumbuh ID",
+      "q_size": 112,
+      "art_top": 690,
       "art_path": "design/film/mati-lampu-gajah.png",
       "art_check": "Frame from our own film: Tunas shines a torch, the teapot casts an elephant shadow."
     },
     {
       "type": "bars",
-      "title": "Tiap berapa detik pindah tempat?",
+      "title": "Pelan: semenit baru pindah tempat",
       "min": 0,
       "max": 70,
       "bars": [
-        {"age": "kartun cepat", "label": "11 detik", "value": 11, "tone": "terra"},
-        {"age": "acara pelan", "label": "34 detik", "value": 34, "tone": "sky"},
-        {"age": "lagu kami", "label": "± 1 menit", "value": 64, "tone": "sage"}
+        {
+          "age": "kartun cepat",
+          "label": "11 detik",
+          "value": 11,
+          "tone": "terra"
+        },
+        {
+          "age": "acara pelan",
+          "label": "34 detik",
+          "value": 34,
+          "tone": "sky"
+        },
+        {
+          "age": "lagu kami",
+          "label": "± 1 menit",
+          "value": 64,
+          "tone": "sage"
+        }
       ],
-      "note": "Yang dihitung pindah tempat, bukan ganti sudut gambar. Coba hitung di tontonan anakmu.",
-      "source": "Rata-rata dari 1 kartun cepat dan 1 acara pelan: Lillard & Peterson 2011. Lagu kami: hitungan sendiri."
+      "note": "Biar dia sempat nebak dan kamu sempat nanya. Sudut gambarnya tetap ganti.",
+      "source": "Rata-rata dari 1 kartun cepat dan 1 acara pelan: Lillard & Peterson 2011. Lagu kami: hitungan sendiri."
     },
     {
-      "type": "chat",
-      "title": "Pas nonton, kamu ikut nanya",
-      "bubbles": [
-        {"who": "kamu", "tag": "KAMU", "text": "Itu bayangan siapa?"},
-        {"who": "anak", "tag": "ANAKMU", "text": "Gajah!"},
-        {"who": "kamu", "text": "Hidungnya yang mana?"},
-        {"who": "anak", "text": "Eh, itu teko."}
+      "type": "panels",
+      "title": "Nilai dari ceritanya",
+      "rows": [
+        {
+          "art_path": "design/film/ml-peluk.png",
+          "head": "Pas Tunas takut gelap",
+          "verdict": "Takut itu boleh",
+          "tone": "sage",
+          "line": "Mama nggak ngetawain. Dipeluk."
+        },
+        {
+          "art_path": "design/film/ml-baju.png",
+          "head": "Pas ada bayangan gede",
+          "verdict": "Cek pelan-pelan",
+          "tone": "sun",
+          "line": "Disorot senter, cuma baju Papa."
+        },
+        {
+          "art_path": "design/film/ml-papa.png",
+          "head": "Pas lampunya nyala",
+          "verdict": "Papa juga kaget",
+          "tone": "terra",
+          "line": "Dia ngaku, nggak sok berani."
+        }
       ],
-      "note": "Di satu studi, anak 3 tahun lebih paham ceritanya kalau orang tuanya ikut nanya pas nonton."
+      "note": "Pas nonton bareng, coba tanya: \"Kamu pernah takut apa?\"",
+      "note_top": 1125
     },
     {
       "type": "close_v3",
-      "answers": {"label": "Lagu pertama: Mati Lampu", "art_path": "design/film/mati-lampu-bayangan.png"},
+      "answers": {
+        "label": "Mulai dari: Mati Lampu",
+        "art_path": "design/film/mati-lampu-bayangan.png"
+      },
       "pill": "SIMPAN BUAT NONTON BARENG",
       "when": "UDAH ADA DI YOUTUBE",
       "next": "Cari: TemanTumbuh ID",
-      "source": "Di bawah 2 tahun, WHO nggak nyaranin nonton layar. Umur 2-4 tahun paling lama 1 jam sehari. Sumber: WHO 2019, Lillard & Peterson 2011, Strouse dkk. 2013.",
+      "source": "Di bawah 2 tahun, WHO nggak nyaranin nonton layar. Umur 2-4 tahun paling lama 1 jam sehari. Sumber: WHO 2019, Lillard & Peterson 2011.",
       "disclaimer": true
     }
   ],
