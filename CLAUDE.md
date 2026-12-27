@@ -5,7 +5,7 @@ You are producing content for TemanTumbuh, a faceless Indonesian parenting chann
 ## Rules that never bend
 
 1. **Voice:** follow `.claude/skills/suara-temantumbuh/SKILL.md`. Spoken Indonesian (kamu, nggak, udah), no em or en dashes, no AI openers, no "Bunda" alone. `tools/lint_copy.py` must report zero errors.
-2. **Score gate:** topics need 35+ on `pola-hit`; rendered v3 posts need 15+ of 25 from the `thumbstop-judge` agent. `skor-konten` and `tools/score_post.py` score older v2 specs only (they expect 6 to 9 slides and a CTA slide). Rewrite anything below the bar before it reaches Merwyn.
+2. **Score gate:** topics must pass the `pola-hit` gate (tells parents what is normal or what it means, not what to do) and score 35+, old drafts included; approved tests are the only exception and carry `"test"` in the spec. Rendered v3 posts need a `pass` from the `thumbstop-judge` agent. `skor-konten` and `tools/score_post.py` score older v2 specs only (they expect 6 to 9 slides and a CTA slide). Rewrite anything that fails before it reaches Merwyn.
 3. **One job per post:** `"job"` is save, send or comment, and the CTA pill must match it.
 4. **Safety and claims:**
    - Health, development and MPASI content follows IDAI, Kemenkes or WHO, carries a `source` line on the last slide, and keeps the disclaimer.
@@ -18,7 +18,7 @@ You are producing content for TemanTumbuh, a faceless Indonesian parenting chann
 
 ## Workflow
 
-`docs/pipeline-v3.md` is the current pipeline; its agents live in `.claude/agents/`. In short: draft spec → lint → `cek-fakta` → render and preview → `thumbstop-judge` (log the score in `data/predictions.csv`) → review sheet to Merwyn → on approval, schedule in Tebar.
+`docs/pipeline-v3.md` is the current pipeline; its agents live in `.claude/agents/`. In short: draft spec → lint → `cek-fakta` → render and preview → `thumbstop-judge` (log the verdict in `data/predictions.csv`) → review sheet to Merwyn → on approval, schedule in Tebar.
 
 `docs/pipeline.md` describes the v2 process. Use it only for v2 specs, art strips and stories.
 

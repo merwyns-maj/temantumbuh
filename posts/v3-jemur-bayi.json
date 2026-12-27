@@ -1,0 +1,75 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "send",
+  "disclaimer": true,
+  "slot": "2027-01-04T19:00:00+07:00",
+  "tebar_post": "35490e41-5b1d-434a-8fa6-fb2a7e504330",
+  "tiktok_title": "Bayi baru lahir dijemur jam berapa? Langsung, teduh, atau balik kaca",
+  "first_comment": "Di rumahmu, bayi dijemur jam berapa? 👇",
+  "caption": "Jemur bayi baru lahir, baiknya jam berapa? Kata IDAI, di bawah 6 bulan paparan matahari langsung dihindari dulu. Kulitnya masih tipis dan gampang rusak.\n\nMau ajak keluar? Boleh. Cari tempat teduh, pakai baju tertutup dan topi, hindari jam 10 pagi sampai 4 sore.\n\nDi balik kaca juga boleh, tapi UVB nggak tembus kaca, jadi nggak bikin vitamin D (NICE). UVA tetap tembus, jadi jangan sampai kena sinarnya langsung.\n\nBuat vitamin D, IDAI nyaranin suplemen 400 IU sehari sampai umur 12 bulan. Tanya dokter anakmu dulu ya. Buat bayi kuning, terapinya fototerapi, bukan dijemur. Kalau kuningnya muncul di hari pertama, makin kuning, atau dia susah dibangunin dan malas nyusu, langsung ke dokter.\n\nBukan salah Nenek kok. Dulu matahari memang pernah dipakai buat bayi kuning.\n\nKirim ke yang tiap pagi semangat jemur bayi.\n\nSumber: IDAI, AAP HealthyChildren, NICE\n\n#jemurbayi #bayibarulahir #bayikuning #newborn #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "BAYI BARU LAHIR · 0-6 BULAN",
+      "lines": ["Jemur bayi,", "jam berapa?"],
+      "accent": 1,
+      "qfirst": true,
+      "q_size": 150,
+      "sub": "Langsung, teduh, atau di balik kaca? →",
+      "art_top": 690,
+      "art_path": "design/svg/kit/v3-jemur-bayi-cover.png",
+      "art_check": "Swaddled newborn on its back on a flat mat, face clear."
+    },
+    {
+      "type": "panels",
+      "title": "Di bawah 6 bulan:",
+      "rows": [
+        {"art_path": "design/svg/kit/v3-jemur-langsung.png", "head": "Kena matahari langsung", "verdict": "Hindari dulu", "tone": "terra", "line": "Jam berapa pun. Kulitnya masih tipis."},
+        {"art_path": "design/svg/kit/v3-jemur-teduh.png", "head": "Di luar, tempat teduh", "verdict": "Boleh sebelum jam 10", "tone": "sage", "line": "Atau lewat jam 4 sore. Pakai baju tertutup."},
+        {"art_path": "design/svg/kit/v3-jemur-kaca.png", "head": "Di dalam, balik kaca", "verdict": "Boleh, tapi...", "tone": "sun", "line": "UVB nggak tembus kaca, jadi nggak bikin vitamin D. Jangan kena sinarnya langsung."}
+      ],
+      "note": "Jadi nggak perlu ngejar matahari pagi.",
+      "note_top": 1115,
+      "source": "Sumber: IDAI, AAP HealthyChildren, NICE"
+    },
+    {
+      "type": "split",
+      "title": "Kenapa bayi dijemur?",
+      "left": {
+        "label": "Biasanya biar",
+        "items": [
+          "Dapat vitamin D. Gantinya suplemen 400 IU sehari (IDAI), tanya dokter anak dulu",
+          "Nggak kuning. Padahal terapinya fototerapi, jadi kontrol ke dokter"
+        ]
+      },
+      "right": {
+        "label": "Segera ke dokter",
+        "items": [
+          "Kuning di hari pertama",
+          "Makin kuning, atau sampai perut, lengan, kaki",
+          "Susah dibangunin atau malas nyusu",
+          "Masih kuning di umur 2 minggu"
+        ]
+      },
+      "note": "Bukan salah Nenek. Dulu matahari memang pernah dipakai buat bayi kuning."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "Main bareng: bayangan bebek yang mana?",
+      "pill": "KIRIM KE GRUP KELUARGA",
+      "source": "Sumber: IDAI, Menjemur Bayi dengan Tepat (2015) dan Perlukah Suplemen Vitamin D (2016). AAP HealthyChildren, Sun Safety dan Jaundice. NICE NG34.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "IDAI, Menjemur Bayi dengan Tepat (6 Jun 2015): 'Paparan sinar matahari harus dihindari bagi bayi berusia kurang dari 6 bulan'. 'hindari paparan sinar matahari pada pukul 10 pagi sampai 4 sore'. 'pilihan terapi untuk ikterus neonatorum yang utama adalah fototerapi, bukan paparan sinar matahari'. 1958: matahari pertama kali dipakai untuk terapi bayi kuning.",
+    "IDAI, Perlukah Suplemen Vitamin D (30 Mar 2016): 400 IU per hari untuk bayi 0-12 bulan. CONFLICT: the same article names 10.00-15.00 as the time for direct sun. We follow the infant-specific IDAI article, AAP, and IDAI's Instagram statement reported by HaiBunda (Apr 2026): under 6 months not in direct sun.",
+    "AAP HealthyChildren, Sun Safety: keep babies younger than 6 months out of direct sunlight. find shade. limit sun 10 a.m. to 4 p.m.",
+    "AAP HealthyChildren, Jaundice: 'Putting your baby into sunlight is not a safe way to treat jaundice.' Call the doctor if more yellow, abdomen, arms or legs yellow, hard to wake, not nursing well.",
+    "IDAI, Indikasi Terapi Sinar pada Bayi Menyusui yang Kuning: tanda patologis termasuk timbul saat lahir atau hari pertama, menetap pada usia 2 minggu atau lebih.",
+    "NICE NG34: 'the vitamin D-inducing UVB does not penetrate glass'. UVA penetrates glass."
+  ]
+}

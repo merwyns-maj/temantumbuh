@@ -1,0 +1,105 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "comment",
+  "disclaimer": true,
+  "slot": "2027-01-19T19:00:00+07:00",
+  "tebar_post": "da3961fc-b15c-4ee5-83af-ce93ee00810e",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 45,
+    "scores": {
+      "universal": 9,
+      "number": 9,
+      "calming": 10,
+      "visual": 9,
+      "window": 8
+    }
+  },
+  "tiktok_title": "Tantrum umur 2 tahun normal nggak? 9 dari 10 anak juga gitu",
+  "first_comment": "Tantrum paling absurd anakmu gara-gara apa? 👇",
+  "caption": "Tantrum gara-gara pisangnya patah? Kamu nggak sendirian. Sekitar 9 dari 10 anak umur 1,5 sampai 3 tahun pernah tantrum, dan kebanyakan cuma hitungan menit. Menjelang 4 tahun mulai berkurang, jadi sekitar 6 dari 10.\n\nIni bagian normal dari perkembangan (AAP). Maunya banyak, kata-katanya belum cukup.\n\nObrolin sama dokter anak kalau sekali tantrum sering lewat 15 menit, kejadiannya berkali-kali sehari, dia nyakitin diri sendiri atau orang lain, atau masih sering setelah umur 5 tahun.\n\nTantrum paling absurd anakmu gara-gara apa?\n\nSumber: AAP HealthyChildren, StatPearls (Temper Tantrums), MSD Manual, NHS\n\n#tantrum #anak2tahun #balita #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "TANTRUM · 1-4 TAHUN",
+      "lines": [
+        "Tantrum lagi?",
+        "Umur 2 tahun,",
+        "itu normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 128,
+      "sub": "Berapa banyak anak yang gitu? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-tantrum-cover.png",
+      "art_check": "Toddler sitting and crying, a broken banana beside. No adult scolding.",
+      "series_no": "#PatokanUmur 14"
+    },
+    {
+      "type": "bars",
+      "title": "Dari 10 anak, berapa yang tantrum?",
+      "min": 0,
+      "max": 10,
+      "bars": [
+        {
+          "value": 9,
+          "label": "9 anak",
+          "age": "1,5-2 tahun",
+          "tone": "terra"
+        },
+        {
+          "value": 9,
+          "label": "9 anak",
+          "age": "2,5-3 tahun",
+          "tone": "terra"
+        },
+        {
+          "value": 5.9,
+          "label": "6 anak",
+          "age": "3,5-4 tahun",
+          "tone": "sun"
+        }
+      ],
+      "note": "Kebanyakan tantrum cuma beberapa menit, walau rasanya kayak sejam.",
+      "source": "Sumber: StatPearls, Temper Tantrums (angka dibulatkan)"
+    },
+    {
+      "type": "split",
+      "title": "Masih wajar, atau perlu diobrolin?",
+      "left": {
+        "label": "Biasanya wajar",
+        "items": [
+          "Umur 1 sampai 4 tahun",
+          "Reda dalam beberapa menit",
+          "Habis itu main lagi kayak biasa"
+        ]
+      },
+      "right": {
+        "label": "Obrolin sama dokter",
+        "items": [
+          "Sering lewat 15 menit",
+          "Berkali-kali dalam sehari",
+          "Nyakitin diri sendiri atau orang lain",
+          "Masih sering setelah umur 5 tahun"
+        ]
+      },
+      "note": "Dia bukan nakal. Maunya banyak, kata-katanya belum cukup."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "Angka di bawah wadah makan anak itu kode apa?",
+      "pill": "TULIS UMUR ANAKMU DI KOMENTAR",
+      "source": "Sumber: AAP HealthyChildren, Temper Tantrums. StatPearls, Temper Tantrums. MSD Manual dan NHS, Temper Tantrums.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "StatPearls, Temper Tantrums (statpearls.com/sp/al/36/29919): 'tantrums occur in 87% of 18 to 24-month-olds, 91% of 30 to 36-month-olds', 59% of 42 to 48-month-olds. median duration 3 minutes in 18-60 months. 'It is unusual for a tantrum to last more than 15 minutes, or occur regularly more than five times per day.' 'atypical for children older than five years to have a repeated pattern'. refer if child or others are injured.",
+    "MSD Manual Professional, Temper Tantrums: most common age 2 to 4, infrequent after 5. underlying problem more likely if tantrums last > 15 minutes or occur multiple times each day.",
+    "AAP HealthyChildren, Temper Tantrums: happen most between ages 1 and 3. a normal part of development."
+  ]
+}

@@ -62,7 +62,7 @@ PARTICLES = r"\b(kok|sih|deh|lho|kan|ya|dong)\b"
 
 def strings(node, path="$"):
     """Yield (path, text) for every string in the spec, skipping style keys."""
-    skip = {"type", "theme", "motif", "series", "handle", "tips_label", "zzz", "usia", "label", "job", "source", "mascot", "art", "items", "cols", "number", "fills", "inks", "num"}
+    skip = {"type", "theme", "motif", "series", "handle", "tips_label", "zzz", "usia", "label", "job", "source", "mascot", "art", "items", "cols", "number", "fills", "inks", "num", "topic", "test"}
     if isinstance(node, dict):
         for k, v in node.items():
             if k in skip:
@@ -98,6 +98,14 @@ def lint(spec):
         issues.append((WARN, "$", f"{ell} ellipses: keep at most 1 per post", "...", ""))
     if len(re.findall(r"\bsi kecil\b", joined, flags=re.IGNORECASE)) > 1:
         issues.append((ERROR, "$", "'si kecil' more than once per post", "si kecil", ""))
+    # Topic gate (pola-hit section 2). Specs already in Tebar are left alone.
+    if spec.get("design") == "v3" and not spec.get("tebar_post") and not spec.get("test"):
+        topic = spec.get("topic") or {}
+        score = topic.get("pola_hit")
+        if topic.get("kind") not in ("normal", "meaning"):
+            issues.append((ERROR, "$.topic", "topic must be 'normal' or 'meaning' to pass the pola-hit gate, or give a 'test' reason", str(topic.get("kind")), ""))
+        if not isinstance(score, (int, float)) or score < 35:
+            issues.append((ERROR, "$.topic", "pola_hit score of 35 or more needed, or give a 'test' reason", str(score), ""))
     cap = spec.get("caption", "")
     if spec.get("affiliate") and not re.search(r"#iklan|#ad\b|afiliasi|affiliate", cap, flags=re.IGNORECASE):
         issues.append((ERROR, "$.caption", "affiliate post without disclosure (#iklan or 'link afiliasi')", "", cap[:60]))

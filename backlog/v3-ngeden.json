@@ -1,0 +1,97 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "send",
+  "disclaimer": true,
+  "slot": null,
+  "tebar_post": null,
+  "topic": {
+    "kind": "meaning",
+    "pola_hit": 37,
+    "scores": {
+      "universal": 7,
+      "number": 7,
+      "calming": 10,
+      "visual": 8,
+      "window": 5
+    }
+  },
+  "tiktok_title": "Bayi ngeden sampai merah tapi pupnya lembek? Itu bukan sembelit",
+  "first_comment": "Suara ngeden bayimu kayak apa? 👇",
+  "caption": "Mukanya merah, ngeden, nangis 10 menit. Terus yang keluar... lembek. Ternyata bukan sembelit.\n\nNamanya dyschezia. Dia belum bisa barengin dua hal: dorong pakai perut dan lemesin otot bawahnya. Biasanya 10 sampai 20 menit, kadang lebih, dan bisa kejadian di bayi di bawah 9 bulan (Children's Minnesota). Kebanyakan udah lewat di umur 2 sampai 3 bulan (Cleveland Clinic).\n\nNggak perlu obat. Nggak usah dirangsang pakai cotton bud atau sabun, karena bisa bikin dia lebih lama belajarnya.\n\nKe dokter kalau pupnya keras atau ada darah, nggak pup 7 hari (di bawah 2 bulan, tanya lebih cepat), perutnya kembung keras, muntah, atau malas nyusu. Muntah hijau atau susah napas, langsung ke IGD.\n\nKirim ke yang tiap pagi ikut tegang nungguin bayinya pup. Bayimu umur berapa?\n\nSumber: Children's Minnesota, Cleveland Clinic, AAP, NHS\n\n#bayingeden #pupbayi #newborn #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "PUP BAYI · BULAN AWAL",
+      "lines": [
+        "Bayi ngeden",
+        "sampai merah?",
+        "Belum tentu sembelit."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 96,
+      "sub": "Lihat pupnya, bukan mukanya →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-ngeden-cover.png",
+      "art_check": "Baby lying on its back, knees up, red cheeks, straining face, in a onesie."
+    },
+    {
+      "type": "panels",
+      "title": "Pupnya kayak apa?",
+      "rows": [
+        {
+          "art_path": "design/svg/kit/v3-pup-1.png",
+          "head": "Kalau pupnya",
+          "verdict": "Lembek",
+          "line": "Bukan sembelit. Dia lagi belajar dorong sambil lemesin otot bawahnya.",
+          "tone": "sage"
+        },
+        {
+          "art_path": "design/svg/kit/v3-pup-2.png",
+          "head": "Kalau pupnya",
+          "verdict": "Keras, bulat-bulat",
+          "line": "Ini baru mengarah ke sembelit. Obrolin sama dokter.",
+          "tone": "terra"
+        }
+      ],
+      "note": "Ngeden sambil nangis 10 sampai 20 menit masih bisa wajar. Kebanyakan lewat di umur 2-3 bulan.",
+      "note_top": 860,
+      "source": "Sumber: Cleveland Clinic, Children's Minnesota"
+    },
+    {
+      "type": "split",
+      "title": "Yang dilakuin, dan kapan ke dokter",
+      "left": {
+        "label": "Cukup gini",
+        "items": [
+          "Temenin, tungguin",
+          "Nggak perlu obat",
+          "Nggak usah dirangsang pakai cotton bud atau sabun"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter",
+        "items": [
+          "Pupnya keras atau ada darah",
+          "Nggak pup 7 hari. Di bawah 2 bulan, tanya lebih cepat",
+          "Perut kembung keras, muntah, atau malas nyusu"
+        ]
+      },
+      "note": "Muntah hijau atau susah napas? Langsung ke IGD."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 18: umur 2 tahun, omongannya belum jelas?",
+      "pill": "KIRIM KE YANG IKUT TEGANG",
+      "source": "Sumber: Children's Minnesota, Infant dyschezia. Cleveland Clinic, Dyschezia. AAP HealthyChildren. NHS Frimley.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Children's Minnesota, Infant dyschezia: infants less than 9 months. 10-20 minutes, can last longer. stool normal, soft. no treatment. suppositories and rectal stimulation interfere with learning. call for hard or bloody stools, no bowel movement in 7 days.",
+    "Cleveland Clinic, Dyschezia: strain, grunt or cry 10 to 30 minutes. most outgrown by 2 to 3 months. don't stimulate the rectum."
+  ]
+}

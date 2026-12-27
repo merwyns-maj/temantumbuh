@@ -1,0 +1,105 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-11T19:00:00+07:00",
+  "tebar_post": "2b9dbbcb-d6fa-4359-985b-4942f1459961",
+  "topic": {
+    "kind": "meaning",
+    "pola_hit": 42,
+    "scores": {
+      "universal": 8,
+      "number": 8,
+      "calming": 6,
+      "visual": 10,
+      "window": 10
+    }
+  },
+  "tiktok_title": "Arti lingkaran hijau, biru, merah K di bungkus obat anak",
+  "first_comment": "Coba cek kotak obat di rumah, ada warna apa aja? 👇",
+  "caption": "Coba balik kotak obat di rumah. Ada lingkaran kecil berwarna, dan itu ada artinya.\n\nHijau: obat bebas, bisa dibeli tanpa resep. Biru: bebas terbatas, tanpa resep juga, tapi baca tanda peringatannya. Merah dengan huruf K: obat keras, pakai resep dokter. Antibiotik kayak amoksisilin masuk sini (Kemenkes).\n\nHijau dan biru tetap obat ya. Takarannya pakai sendok atau gelas takar bawaannya, bukan sendok makan dapur. Obat batuk pilek nggak disaranin buat anak di bawah 4 tahun kecuali kata dokter, dan ibuprofen nggak buat bayi di bawah 6 bulan kecuali kata dokter (AAP).\n\nDi rumahmu paling banyak warna apa?\n\nSumber: Kemenkes (Ditjen Kesehatan Lanjutan), BPOM, AAP HealthyChildren\n\n#obatanak #logoobat #p3k #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "krem",
+      "chip": "KODE DI BUNGKUS OBAT",
+      "lines": [
+        "Lingkaran di",
+        "bungkus obat",
+        "ada artinya."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 124,
+      "sub": "Hijau, biru, atau merah? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-logo-obat-cover.png",
+      "art_check": "Medicine box with three coloured circles. No brand, no dose, no child holding medicine."
+    },
+    {
+      "type": "cards",
+      "title": "Cari lingkaran yang ini",
+      "cols": 1,
+      "top": 240,
+      "cards": [
+        {
+          "head": "Hijau: obat bebas",
+          "dot": "#3f9b57",
+          "line": "Bisa dibeli tanpa resep. Contohnya parasetamol.",
+          "tone": "sage"
+        },
+        {
+          "head": "Biru: bebas terbatas",
+          "dot": "#2f6fb5",
+          "line": "Tanpa resep juga, tapi baca kotak peringatannya. Contohnya CTM.",
+          "tone": "sun"
+        },
+        {
+          "head": "Merah K: obat keras",
+          "dot": "#d0402f",
+          "dot_text": "K",
+          "line": "Pakai resep dokter. Antibiotik kayak amoksisilin masuk sini.",
+          "tone": "terra"
+        }
+      ],
+      "note": "Warnanya soal seberapa ketat aturan pakainya, bukan seberapa ampuh obatnya.",
+      "note_top": 1010,
+      "source": "Sumber: Kemenkes, BPOM"
+    },
+    {
+      "type": "split",
+      "title": "Hijau dan biru tetap obat",
+      "left": {
+        "label": "Buat anak",
+        "items": [
+          "Takar pakai sendok atau gelas bawaannya, bukan sendok dapur",
+          "Cek umur di aturan pakainya",
+          "Bingung? Tanya apoteker"
+        ]
+      },
+      "right": {
+        "label": "Tanya dokter dulu",
+        "items": [
+          "Obat batuk pilek, umur di bawah 4 tahun",
+          "Ibuprofen, umur di bawah 6 bulan",
+          "Bayi di bawah 3 bulan demam 38°C: langsung periksa"
+        ]
+      }
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 10: lewat 1 tahun, kok makannya jadi dikit?",
+      "pill": "SIMPAN BUAT CEK KOTAK OBAT",
+      "source": "Sumber: Kemenkes, Kenali Penggolongan Obat di Indonesia. BPOM, Cek Kemasan Obatmu Sekarang. AAP HealthyChildren, Over-the-Counter Medicines. IDAI lewat ANTARA (demam).",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Kemenkes keslan (view_artikel/4482): hijau garis tepi hitam = obat bebas, tanpa resep, contoh parasetamol. biru = bebas terbatas, tanda peringatan P1-P6, contoh CTM, dimenhidrinat, ibuprofen. merah huruf K = obat keras, resep, contoh asam mefenamat, amoksisilin.",
+    "BPOM, Cek Kemasan Obatmu Sekarang: hijau bebas tanpa resep, biru wajib baca tanda peringatan, merah K wajib resep dokter.",
+    "AAP HealthyChildren, Choosing OTC Medicines: cough and cold NOT RECOMMENDED under 4 unless advised by the doctor. ibuprofen not under 6 months unless instructed. use the cup or syringe that comes with it.",
+    "Fever under 3 months: same line as v3-demam-umur (AAP, IDAI)."
+  ]
+}

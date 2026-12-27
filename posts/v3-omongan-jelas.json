@@ -1,0 +1,105 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "comment",
+  "disclaimer": true,
+  "slot": "2027-01-28T19:00:00+07:00",
+  "tebar_post": "4c3175bb-1831-4320-9606-71e34ef70d1a",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 46,
+    "scores": {
+      "universal": 9,
+      "number": 10,
+      "calming": 10,
+      "visual": 9,
+      "window": 8
+    }
+  },
+  "tiktok_title": "Anak 2 tahun ngomongnya belum jelas, normal? Patokan 2, 3, 4 tahun",
+  "first_comment": "Kata andalan anakmu yang cuma kamu yang ngerti? 👇",
+  "caption": "“Atu mau tutu.” Kamu ngerti dia mau susu, Neneknya bingung. Di umur 2 tahun itu masih wajar.\n\nPatokannya: umur 2 tahun, sekitar separuh omongannya udah bisa dimengerti (IDAI). Umur 3 tahun, orang yang tiap hari bareng dia ngerti sekitar 75% (KidsHealth). Umur 4 tahun, orang yang baru ketemu juga mestinya udah ngerti (IDAI).\n\nCara bantunya, ulang pakai kata yang benar tanpa nyuruh dia ngulang. “Oh, kamu mau susu.”\n\nCek ke dokter kalau di 2 tahun dia belum bisa gabung 2 kata, di 2,5 tahun kamu sendiri masih susah ngerti omongannya, atau kapan pun kemampuan ngomongnya mundur.\n\nKata apa yang cuma kamu yang ngerti?\n\nSumber: KidsHealth (Nemours), CDC, IDAI\n\n#anak2tahun #belajarbicara #speechdelay #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "BICARA · 2-4 TAHUN",
+      "lines": [
+        "Omongannya",
+        "belum jelas?",
+        "Umur 2, normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 122,
+      "sub": "Umur berapa mulai jelas? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-omongan-jelas-cover.png",
+      "art_check": "Toddler with a speech bubble of squiggles, puzzled grandmother-free scene.",
+      "series_no": "#PatokanUmur 18"
+    },
+    {
+      "type": "bars",
+      "title": "Berapa omongannya yang bisa dimengerti?",
+      "min": 0,
+      "max": 100,
+      "bars": [
+        {
+          "value": 50,
+          "label": "separuh",
+          "age": "2 tahun",
+          "tone": "sun"
+        },
+        {
+          "value": 75,
+          "label": "75%",
+          "age": "3 tahun",
+          "tone": "sage"
+        },
+        {
+          "value": 95,
+          "label": "hampir semua",
+          "age": "4 tahun",
+          "tone": "sage"
+        }
+      ],
+      "note": "Umur 3 dihitung dari yang tiap hari bareng dia. Umur 4, orang baru juga mestinya ngerti.",
+      "source": "Sumber: IDAI (umur 2 dan 4), KidsHealth Nemours (umur 3)"
+    },
+    {
+      "type": "split",
+      "title": "Bantu di rumah, dan kapan dicek",
+      "left": {
+        "label": "Bantu",
+        "items": [
+          "Ulang pakai kata yang benar: “Oh, mau susu.”",
+          "Nggak usah disuruh ngulang",
+          "Sering dengerin, lama-lama kamu makin ngerti"
+        ]
+      },
+      "right": {
+        "label": "Cek ke dokter",
+        "items": [
+          "2 tahun belum bisa gabung 2 kata",
+          "2,5 tahun kamu masih susah ngerti omongannya",
+          "Kemampuan ngomongnya mundur"
+        ]
+      },
+      "note": "Neneknya bingung? Kamu jadi penerjemah dulu."
+    },
+    {
+      "type": "close_v3",
+      "when": "BESOK MALAM",
+      "next": "#PatokanUmur 19: main sebelahan tapi nggak bareng?",
+      "pill": "TULIS KATA LUCUNYA DI KOMENTAR",
+      "source": "Sumber: KidsHealth (Nemours), Delayed Speech or Language Development. CDC, Milestones 2 tahun. IDAI. Alder Hey (NHS).",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Nemours KidsHealth: 'Parents and regular caregivers should understand about 50% of a child's speech at 2 years and 75% of it at 3 years.' 'By 4 years old, a child should be mostly understood, even by people who don't know the child.'",
+    "CDC: 24 months at least two words together. 3 years 'Talks well enough for others to understand, most of the time'.",
+    "IDAI red flags as in w7-18bln-kata: no two-word phrases at 24 months, any loss of skills.",
+    "NOTE: Hustad et al. 2021 (PMC9132140) finds strangers understand 50% of the median child's words only at about 31 to 34 months, so strangers understanding less is normal."
+  ]
+}

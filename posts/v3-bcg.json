@@ -1,0 +1,101 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-01-22T19:00:00+07:00",
+  "tebar_post": "0b14d438-237f-4412-bcf9-1b27223d0a83",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 42,
+    "scores": {
+      "universal": 8,
+      "number": 9,
+      "calming": 10,
+      "visual": 9,
+      "window": 6
+    }
+  },
+  "tiktok_title": "Bekas suntik BCG bernanah, normal? Urutannya per minggu",
+  "first_comment": "Bekas BCG kamu masih kelihatan nggak? 👇",
+  "caption": "Dua minggu lebih habis suntik BCG, tiba-tiba lengannya merah, terus jadi bisul kecil bernanah. Kaget, padahal umumnya itu reaksi normal.\n\nUrutannya menurut Kemenkes: 2 sampai 3 minggu mulai merah. 3 sampai 4 minggu jadi benjolan 5 sampai 15 mm. Habis itu pecah jadi luka kecil, terus mengering. Korengnya umumnya kelihatan di tengah luka sekitar minggu ke-13. Bisa ninggalin parut datar 3 sampai 7 mm, kadang lama-lama hilang.\n\nBiarin kebuka. Kalau basah, tutup kasa kering dulu, bukan plester (NHS).\n\nKe dokter kalau lukanya belum sembuh lewat 4 bulan, benjolan ketiaknya 15 mm atau lebih, atau merah, atau anaknya demam dan kelihatan sakit.\n\nBekas BCG kamu sendiri masih kelihatan nggak?\n\nSumber: Kemenkes (Ditjen Kesehatan Lanjutan), NHS\n\n#imunisasibcg #bekasbcg #imunisasi #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "BCG · BEKAS SUNTIK",
+      "lines": [
+        "Bekas BCG",
+        "jadi bisul?",
+        "Umumnya normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 108,
+      "sub": "Ini urutannya per minggu →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-bcg-cover.png",
+      "art_check": "Baby upper arm with one small red bump. No needle."
+    },
+    {
+      "type": "steps",
+      "title": "Yang biasanya kejadian di lengannya",
+      "steps": [
+        {
+          "head": "Minggu 2 sampai 3",
+          "art_path": "design/svg/kit/v3-bcg-1.png",
+          "line": "Mulai kemerahan di bekas suntikan"
+        },
+        {
+          "head": "Minggu 3 sampai 4",
+          "art_path": "design/svg/kit/v3-bcg-2.png",
+          "line": "Jadi benjolan kecil, 5 sampai 15 mm, bisa bernanah"
+        },
+        {
+          "head": "Habis itu",
+          "art_path": "design/svg/kit/v3-bcg-3.png",
+          "line": "Pecah jadi luka kecil, terus mengering. Korengnya umumnya kelihatan sekitar minggu 13"
+        },
+        {
+          "head": "Akhirnya",
+          "art_path": "design/svg/kit/v3-bcg-4.png",
+          "line": "Bisa ninggalin parut datar 3 sampai 7 mm"
+        }
+      ],
+      "note": "Bisa berbulan-bulan. Lambat gini memang jalannya."
+    },
+    {
+      "type": "split",
+      "title": "Rawat di rumah, dan kapan ke dokter",
+      "left": {
+        "label": "Di rumah",
+        "items": [
+          "Biarin kebuka sebisanya",
+          "Kalau basah, tutup kasa kering dulu",
+          "Jangan ditutup plester"
+        ]
+      },
+      "right": {
+        "label": "Ke dokter",
+        "items": [
+          "Lewat 4 bulan belum sembuh",
+          "Benjolan ketiak 15 mm atau lebih, atau merah",
+          "Demam atau kelihatan sakit"
+        ]
+      },
+      "note": "Benjolan kecil di ketiak sisi yang sama masih bisa normal."
+    },
+    {
+      "type": "close_v3",
+      "when": "SENIN MALAM",
+      "next": "#PatokanUmur 16: kok tingginya nggak secepat dulu?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: Kemenkes, Mengenal BCG-itis (2022). NHS, BCG vaccine for tuberculosis.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Kemenkes keslan (view_artikel/785), Mengenal BCG-itis: kemerahan 2-3 minggu, nodul 5-15 mm di 3-4 minggu, jadi ulkus lalu krusta sekitar minggu ke-13, parut datar 3-7 mm. kelenjar ketiak < 15 mm tanpa kemerahan normal. abnormal: ulkus lebih dari 4 bulan, indurasi lebih dari 10 mm, kelenjar meradang.",
+    "NHS, BCG vaccine: blister or sore after 2 weeks, scab, a few weeks or months to heal, small flat scar. leave uncovered, dry dressing if it oozes, not a plaster. see a GP if you think it is infected."
+  ]
+}
