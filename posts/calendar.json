@@ -1736,6 +1736,24 @@
    "design": "v3",
    "tebar_post": "8e1606d0",
    "approved": "Merwyn, 24 Dec (project thread)"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "12:00",
+   "slug": "v3-yt-mati-lampu",
+   "status": "terjadwal",
+   "design": "v3",
+   "tebar_post": "3e737cd7",
+   "approved": "Merwyn, 27 Dec (project thread)"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "12:00",
+   "slug": "v3-yt-gajah-clip",
+   "status": "terjadwal",
+   "design": "v3",
+   "tebar_post": "606d5eaa",
+   "approved": "Merwyn, 27 Dec (project thread)"
   }
  ],
  "backlog": [
