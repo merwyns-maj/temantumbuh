@@ -239,7 +239,7 @@ def bars(sl, n, total):
 
 def artslide(sl, n, total):
     art = ((ROOT / sl['art_path']) if sl.get('art_path') else (ROOT / 'design/svg/food' / f"{sl['art']}.svg")).as_uri()
-    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{sl.get("note_top", 940)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    note = f'<div class="note" style="position:absolute;left:72px;right:{sl.get("note_right", 72)}px;top:{sl.get("note_top", 940)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
     src = f'<div class="src" style="position:absolute;left:72px;right:72px;top:1240px">{E(sl["source"])}</div>' if sl.get('source') else ''
     labels = ''.join(f'<div style="position:absolute;left:{60 + k * 480}px;width:480px;top:{sl.get("labels_top", 860)}px;text-align:center;font:600 46px Fredoka;color:{tok("terra-deep")}">{E(t)}</div>' for k, t in enumerate(sl.get('labels', [])))
     return f"""<div class="s" style="background:{tok('surface-100')}">

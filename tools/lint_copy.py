@@ -109,8 +109,8 @@ def lint(spec):
     cap = spec.get("caption", "")
     if spec.get("affiliate") and not re.search(r"#iklan|#ad\b|afiliasi|affiliate", cap, flags=re.IGNORECASE):
         issues.append((ERROR, "$.caption", "affiliate post without disclosure (#iklan or 'link afiliasi')", "", cap[:60]))
-    if spec.get("job") not in ("save", "send", "comment"):
-        issues.append((ERROR, "$.job", "post needs one job: save, send or comment", str(spec.get("job")), ""))
+    if spec.get("job") not in ("save", "send", "comment", "shop"):
+        issues.append((ERROR, "$.job", "post needs one job: save, send, comment or shop (own product, link in bio)", str(spec.get("job")), ""))
     if not cap.rstrip().split("#")[0].strip().endswith("?") and "?" not in cap:
         issues.append((WARN, "$.caption", "caption has no question: questions lift comments", "", cap[:60]))
     health = spec.get("series") in ("pintar", "mpasi") or spec.get("disclaimer")
