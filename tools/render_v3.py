@@ -8,6 +8,7 @@ built as HTML from the spec and screenshotted with Playwright, so nothing is han
 Spec: "design": "v3", "slides": [...] with these types:
   cover_v3  {ground, question, big, big_unit, lines[], accent (index into lines), art, pill?, series_no}
   ruler     {title, accent, from, to, unit, bands:[{from,to,label,sub,tone}], pins:[{at,label,sub}], note, source}  5 bands use a compact row
+  bars      {title, min, max, bars:[{age,label,value,tone}], limit?:{value,label}, note?, source?}
   split     {title, left:{label,items[]}, right:{label,items[]}, note?}
   close_v3  {next, question, source, pill, disclaimer: true}
   game      {level, title, say, trains?, art_path, art_h?, ground?}  play it on the slide; Tunas says the exact line
@@ -210,11 +211,11 @@ def steps(sl, n, total):
                  f'<div style="flex:0 0 96px;height:96px;border-radius:48px;background:{col};color:#fff;font:600 56px/96px Fredoka;text-align:center">{i}</div>'
                  f'<div><div style="font:600 54px/1.1 Fredoka;color:{tok("ink")}">{E(st["head"])}</div>'
                  f'<div style="font:700 34px/1.3 Nunito;color:{tok("ink-muted")};margin-top:6px">{E(st["line"])}</div></div></div>')
-    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:1110px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    note = f'<div class="note" style="position:absolute;left:72px;right:{sl.get("right", 72)}px;top:1110px">{E(sl["note"])}</div>' if sl.get('note') else ''
     return f"""<div class="s" style="background:{tok('surface-100')}">
 <div class="pg">{n}/{total}</div>
 <h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
-<div style="position:absolute;left:72px;right:72px;top:320px">{rows}</div>
+<div style="position:absolute;left:72px;right:{sl.get("right", 72)}px;top:320px">{rows}</div>
 {note}{brand()}</div>"""
 
 
@@ -228,12 +229,17 @@ def bars(sl, n, total):
                  f'<div style="font:600 44px Fredoka;color:{tok("terra-deep")};margin-bottom:10px">{E(b["label"])}</div>'
                  f'<div style="width:100%;height:{h}px;background:{TONES[b.get("tone", "sage")][0]};border-radius:24px 24px 8px 8px"></div>'
                  f'<div style="font:600 40px/1.1 Fredoka;color:{tok("ink")};margin-top:14px;height:96px;text-align:center">{E(b["age"])}</div></div>')
-    note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:1070px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    note = f'<div class="note" style="position:absolute;left:72px;right:{sl.get("right", 72)}px;top:1070px">{E(sl["note"])}</div>' if sl.get('note') else ''
+    lim = ''
+    if sl.get('limit'):  # dashed line across the bars at a safe limit
+        y = 330 + 120 + H - 110 - (sl['limit']['value'] - lo) / (hi - lo) * H
+        lim = (f'<div style="position:absolute;left:60px;right:{sl.get("right", 72) - 12}px;top:{y - 3}px;border-top:6px dashed {tok("terra-deep")}"></div>'
+               f'<div style="position:absolute;left:60px;top:{y - 62}px;background:{tok("terra-deep")};color:#fff;font:800 30px Nunito;padding:6px 20px;border-radius:24px">{E(sl["limit"]["label"])}</div>')
     return f"""<div class="s" style="background:{tok('surface-100')}">
 <div class="pg">{n}/{total}</div>
 <h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
-<div style="position:absolute;left:72px;right:72px;top:330px;display:flex;gap:22px;align-items:flex-end">{cols}</div>
-{note}<div class="src" style="position:absolute;left:72px;right:72px;top:1240px">{E(sl.get('source',''))}</div>
+<div style="position:absolute;left:72px;right:{sl.get("right", 72)}px;top:330px;display:flex;gap:22px;align-items:flex-end">{cols}</div>
+{lim}{note}<div class="src" style="position:absolute;left:72px;right:{sl.get("right", 72)}px;top:1240px">{E(sl.get('source',''))}</div>
 {brand()}</div>"""
 
 

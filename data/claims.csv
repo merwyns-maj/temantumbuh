@@ -346,3 +346,25 @@ date,slug,claim,verdict,source
 2026-12-26,v3-yt-mati-lampu,"Tempatnya cuma ruang tengah sama dapur, sudut gambarnya tetap ganti",OK,file: /mnt/project-files/youtube/mati-lampu/siap-upload/mati-lampu-siapa-itu-UPLOAD.mp4
 2026-12-26,v3-yt-mati-lampu,Riset soal tempo belum satu suara,OK,https://pmc.ncbi.nlm.nih.gov/articles/PMC11044375
 2026-12-26,v3-yt-mati-lampu,"Studi lanjutannya nemuin yang ngaruh ke fokus itu cerita yang serba khayal, bukan cepatnya",OK,https://www.ovid.com/journals/depsy/pdf/10.1037/a0039097~further-examination-of-the-immediate-impact-of-television-on
+2027-01-01,v3-suara-tidur,"Bayi tidur pakai white noise boleh, asal pelan",OK,https://www.nationwidechildrens.org/babys-sleep-noise-machine-loud/
+2027-01-01,v3-suara-tidur,Batasnya 50 desibel di telinga bayi,OK,https://www.nationwidechildrens.org/babys-sleep-noise-machine-loud/
+2027-01-01,v3-suara-tidur,Bisikan 30 desibel,OK,https://stacks.cdc.gov/view/cdc/78630
+2027-01-01,v3-suara-tidur,Suara hujan 50 desibel,Overstated,https://www.audiology.org/wp-content/uploads/2023/07/PR23-Poster-Noise-Chart-8.5x11.pdf
+2027-01-01,v3-suara-tidur,Orang ngobrol 60 desibel,OK,https://stacks.cdc.gov/view/cdc/78630
+2027-01-01,v3-suara-tidur,"Alat, volume penuh, bisa 85+ desibel (jarak 30 cm)",OK,https://www.pubmed.gov/24590753/
+2027-01-01,v3-suara-tidur,"Cek pakai aplikasi pengukur suara di HP, taruh di dekat kepala bayi",OK,https://www.nationwidechildrens.org/babys-sleep-noise-machine-loud/
+2027-01-01,v3-suara-tidur,"Ritual tidur: mandi, ganti baju tidur",OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/pentingnya-proses-menidurkan-si-kecil
+2027-01-01,v3-suara-tidur,Mulai di jam yang sama tiap malam,OK,https://www.nhs.uk/baby/health/sleep-and-young-children/
+2027-01-01,v3-suara-tidur,"Lampu diredupin, kamar gelap dan tenang",OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/pentingnya-proses-menidurkan-si-kecil
+2027-01-01,v3-suara-tidur,"Cerita, lalu lagu pelan",OK,https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/
+2027-01-01,v3-suara-tidur,Alat ditaruh sekitar 2 meter dari kasur,Overstated,https://chop.edu/news/white-noise-not-right-noise
+2027-01-01,v3-suara-tidur,"Telentang, kasurnya kosong",OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/bolehkah-bayi-tidur-tengkurap-di-rumah
+2027-01-01,v3-suara-tidur,Suara pakai timer 30 atau 60 menit,Overstated,https://www.henryford.com/blog/2026/06/are-white-noise-machines-safe-for-your-baby
+2027-01-01,v3-suara-tidur,"Nggak harus beli alat, nyanyi sendiri juga bisa",OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/pentingnya-proses-menidurkan-si-kecil
+2027-01-01,v3-suara-tidur,Total jam tidur per umur ada di #PatokanUmur 05,OK,file: posts/v3-jam-tidur.json
+2027-01-01,v3-suara-tidur,Patokannya di bawah 50 desibel di dekat telinga bayi,OK,https://www.nationwidechildrens.org/babys-sleep-noise-machine-loud/
+2027-01-01,v3-suara-tidur,50 desibel kira-kira sepelan suara hujan,Overstated,https://www.audiology.org/wp-content/uploads/2023/07/PR23-Poster-Noise-Chart-8.5x11.pdf
+2027-01-01,v3-suara-tidur,"Taruh HP di dekat kepala bayi, bukan di dekat alatnya",OK,https://www.nationwidechildrens.org/babys-sleep-noise-machine-loud/
+2027-01-01,v3-suara-tidur,"Alat taruh sekitar 2 meter dari kasur, terus pakai timer",Overstated,https://chop.edu/news/white-noise-not-right-noise
+2027-01-01,v3-suara-tidur,Survei 10 ribu anak: ritual tidur lebih rutin cenderung lebih cepat tidur dan lebih jarang kebangun,OK,https://pmc.ncbi.nlm.nih.gov/articles/PMC4402657
+2027-01-01,v3-suara-tidur,Alat di keranjang kuning ada timer dan lagunya,No source,
