@@ -3,7 +3,7 @@
   "series": null,
   "job": "save",
   "disclaimer": true,
-  "slot": "2027-02-02T19:00:00+07:00",
+  "slot": "2027-02-03T19:00:00+07:00",
   "tebar_post": null,
   "topic": {
     "kind": "normal",
@@ -36,7 +36,7 @@
       "art_top": 740,
       "art_path": "design/svg/kit/v3-olahraga-umur-cover.png",
       "art_check": "Toddler next to a ball and a small goal, shrugging, smiling.",
-      "series_no": "#PatokanUmur 21"
+      "series_no": "#PatokanUmur 22"
     },
     {
       "type": "ruler",
@@ -138,7 +138,7 @@
     {
       "type": "close_v3",
       "when": "SERI BERIKUTNYA",
-      "next": "#PatokanUmur 22: umur 4, berdiri satu kaki berapa detik?",
+      "next": "#PatokanUmur 23: umur 4, berdiri satu kaki berapa detik?",
       "pill": "SIMPAN BUAT CEK NANTI",
       "source": "Sumber: AAP HealthyChildren, Is Your Child Ready for Sports, Swim Lessons, Biking. Seattle Children's, Skate and Scooter Safety. IDAI, Manfaat Olahraga. Kemenkes, Manfaat Berenang bagi Kesehatan dan Panduan Edukasi Aktivitas Fisik.",
       "disclaimer": true

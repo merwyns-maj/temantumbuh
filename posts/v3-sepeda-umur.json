@@ -3,7 +3,7 @@
   "series": null,
   "job": "save",
   "disclaimer": true,
-  "slot": "2027-02-04T19:00:00+07:00",
+  "slot": "2027-02-05T19:00:00+07:00",
   "tebar_post": null,
   "affiliate": true,
   "products": [
@@ -40,7 +40,7 @@
       "art_top": 740,
       "art_path": "design/svg/kit/v3-sepeda-umur-cover.png",
       "art_check": "Child on a balance bike, helmet with strap, both feet on the ground.",
-      "series_no": "#PatokanUmur 23"
+      "series_no": "#PatokanUmur 24"
     },
     {
       "type": "ruler",
@@ -118,7 +118,7 @@
     {
       "type": "close_v3",
       "when": "SERI BERIKUTNYA",
-      "next": "#PatokanUmur 24: belum siap les renang, normal?",
+      "next": "Anak GTM? Sering soal cara makannya.",
       "pill": "SIMPAN SEBELUM BELI SEPEDA",
       "source": "Sumber: AAP HealthyChildren, Biking dan Ready for a Tricycle. Blommenstein dan van der Kamp 2022, survei 173 orang tua di Belanda.",
       "disclaimer": true

@@ -3,7 +3,7 @@
   "series": null,
   "job": "save",
   "disclaimer": true,
-  "slot": "2027-02-05T19:00:00+07:00",
+  "slot": "2027-02-08T19:00:00+07:00",
   "tebar_post": null,
   "topic": {
     "kind": "normal",
@@ -36,7 +36,7 @@
       "art_top": 740,
       "art_path": "design/svg/kit/v3-renang-umur-cover.png",
       "art_check": "Parent in the water within arm's reach, holding the child. No arm bands.",
-      "series_no": "#PatokanUmur 24"
+      "series_no": "#PatokanUmur 25"
     },
     {
       "type": "ruler",
@@ -114,7 +114,7 @@
     {
       "type": "close_v3",
       "when": "SERI BERIKUTNYA",
-      "next": "Anak GTM? Sering soal cara makannya.",
+      "next": "Suara buat nemenin bayi tidur, seberapa pelan?",
       "pill": "SIMPAN SEBELUM KE KOLAM",
       "source": "Sumber: AAP HealthyChildren, Swim Lessons, Water Safety and Young Children, dan Baby Neck Floats. CDC, Preventing Drowning. IDAI. Kemenkes, Manfaat Berenang bagi Kesehatan.",
       "disclaimer": true

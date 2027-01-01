@@ -3,7 +3,7 @@
   "series": null,
   "job": "comment",
   "disclaimer": true,
-  "slot": "2027-02-03T19:00:00+07:00",
+  "slot": "2027-02-04T19:00:00+07:00",
   "tebar_post": null,
   "topic": {
     "kind": "normal",
@@ -36,7 +36,7 @@
       "art_top": 740,
       "art_path": "design/svg/kit/v3-satu-kaki-cover.png",
       "art_check": "Child on one foot, other knee lifted, arms out, no support.",
-      "series_no": "#PatokanUmur 22"
+      "series_no": "#PatokanUmur 23"
     },
     {
       "type": "bars",
@@ -91,7 +91,7 @@
     {
       "type": "close_v3",
       "when": "SERI BERIKUTNYA",
-      "next": "#PatokanUmur 23: sepeda roda dua, normalnya umur berapa?",
+      "next": "#PatokanUmur 24: sepeda roda dua, normalnya umur berapa?",
       "pill": "TULIS BERAPA DETIK DI KOMENTAR",
       "source": "Sumber: Buku KIA Kemenkes RI, edisi revisi 2021. Modul Panduan Praktis KPSP, Universitas Surabaya.",
       "disclaimer": true
