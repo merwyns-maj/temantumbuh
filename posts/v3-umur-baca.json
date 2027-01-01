@@ -1,0 +1,126 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "comment",
+  "disclaimer": true,
+  "slot": "2027-02-02T19:00:00+07:00",
+  "tebar_post": null,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 42,
+    "scores": {
+      "universal": 8,
+      "number": 10,
+      "calming": 9,
+      "visual": 9,
+      "window": 6
+    }
+  },
+  "tiktok_title": "Umur berapa anak bisa baca? Patokan umur 4 sampai 8 tahun",
+  "first_comment": "Anakmu umur berapa, dan huruf apa yang pertama dia kenal? 👇",
+  "caption": "Teman sekelasnya udah bisa baca, anakmu belum. Tenang, di umur 5 tahun itu masih wajar.\n\nGambaran umumnya begini (IDAI, KidsHealth). Umur 4, mulai kenal beberapa huruf. Umur 5, mulai bisa baca kata yang gampang. Umur 6 sampai 7, mulai baca buku yang simpel sendiri. Umur 7 sampai 8, makin lancar baca sendiri. Ini kira-kira aja. Tiap anak beda.\n\nIDAI juga nyaranin, anak jangan dipaksa nguasain yang masih di atas tahapannya. Kenalan sama huruf sambil main boleh banget.\n\nObrolin sama guru atau dokter kalau dia udah SD tapi bacanya jauh ketinggalan, atau dari kecil susah banget inget nama huruf.\n\nAnakmu umur berapa, udah kenal huruf apa aja?\n\nSumber: IDAI, KidsHealth (Nemours), Mayo Clinic, PP No. 17 Tahun 2010, Permendikdasmen No. 3 Tahun 2025\n\n#belajarmembaca #anaktk #perkembangananak #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "krem",
+      "chip": "BELAJAR BACA · 4-8 TAHUN",
+      "lines": [
+        "Umur 5 belum",
+        "bisa baca?",
+        "Masih wajar."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 122,
+      "sub": "Umur berapa biasanya bisa? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-umur-baca-cover.png",
+      "art_check": "Kit drawing of a child with a book, no safety pose.",
+      "series_no": "#PatokanUmur 21"
+    },
+    {
+      "type": "ruler",
+      "title": "Bisa bacanya pelan-pelan, per umur",
+      "accent": "pelan-pelan",
+      "from": 4,
+      "to": 8.8,
+      "unit": "tahun",
+      "ticks": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "bands": [
+        {
+          "from": 4,
+          "to": 5,
+          "label": "Umur 4",
+          "sub": "Kenal beberapa huruf",
+          "tone": "sky"
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "label": "Umur 5, belum bisa juga wajar",
+          "sub": "Mulai baca kata gampang",
+          "tone": "sage"
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "label": "Umur 6-7",
+          "sub": "Baca buku simpel",
+          "tone": "sun"
+        },
+        {
+          "from": 7,
+          "to": 8,
+          "label": "Umur 7-8",
+          "sub": "Makin lancar baca",
+          "tone": "terra"
+        }
+      ],
+      "source": "Sumber: IDAI, KidsHealth (Nemours). Patokan kira-kira, tiap anak beda."
+    },
+    {
+      "type": "split",
+      "title": "Masih wajar, atau perlu diobrolin?",
+      "left": {
+        "label": "Masih wajar",
+        "items": [
+          "Umur 4 baru kenal beberapa huruf",
+          "Umur 5 belum bisa baca kata",
+          "Umur 5 pura-pura baca, ceritanya ngarang"
+        ]
+      },
+      "right": {
+        "label": "Obrolin sama guru atau dokter",
+        "items": [
+          "Udah SD, bacanya jauh ketinggalan dari teman seumurnya",
+          "Susah banget ngafalin nama huruf",
+          "Udah SD, sering ngehindar kalau disuruh baca"
+        ]
+      },
+      "note": "Masuk SD juga nggak boleh pakai tes calistung."
+    },
+    {
+      "type": "close_v3",
+      "ask": "Anakmu umur berapa, udah kenal huruf apa aja?",
+      "pill": "TULIS DI KOMENTAR",
+      "when": "SABTU INI",
+      "next": "Anak GTM? Sering soal cara makannya.",
+      "source": "Sumber: IDAI, Perkembangan Literasi Anak dan Mengenal Disleksia. KidsHealth (Nemours), Reading Milestones. Mayo Clinic, Dyslexia. PP No. 17 Tahun 2010. Permendikdasmen No. 3 Tahun 2025.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Nemours KidsHealth, Reading Milestones (https://kidshealth.org/LurieChildrens/en/parents/milestones.html): age 4 'name some of the letters of the alphabet'. age 5 'read simple words in isolation'. ages 6-7 'sound out' unfamiliar words. ages 7-8 'read longer books independently'. US, English language.",
+    "News report quoting Dr. dr. Hesti Lestari (IDAI), Bloomberg Technoz, 17 Dec 2025: PAUD and TK children should not be required to read and write. Background only, not quoted in the post.",
+    "Mayo Clinic, Dyslexia (https://www.mayoclinic.org/diseases-conditions/dyslexia/symptoms-causes/syc-20353552): most children ready to learn reading by kindergarten or first grade. Trouble remembering letters listed before school, avoiding reading at school age.",
+    "No calistung test for SD entry: PP 17/2010 Pasal 69 (5). Permendikdasmen 3/2025 per the Kemendikdasmen PAUDPEDIA page (text of the regulation itself not opened).",
+    "IDAI, Perkembangan Literasi Anak (https://www.idai.or.id/artikel/klinik/pengasuhan-anak/perkembangan-literasi-anak), Mengenal Disleksia (https://www.idai.or.id/artikel/klinik/pengasuhan-anak/mengenal-disleksia), Kesulitan Belajar (https://www.idai.or.id/artikel/klinik/keluhan-anak/kesulitan-belajar).",
+    "Reading Rockets, literacy milestones age 5 and age 6: 'Most children learn to read by age 7'. The cover line is our inference from this and the IDAI page, no source says 'normal at 5' in those words."
+  ]
+}

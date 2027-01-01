@@ -346,3 +346,21 @@ date,slug,claim,verdict,source
 2026-12-26,v3-yt-mati-lampu,"Tempatnya cuma ruang tengah sama dapur, sudut gambarnya tetap ganti",OK,file: /mnt/project-files/youtube/mati-lampu/siap-upload/mati-lampu-siapa-itu-UPLOAD.mp4
 2026-12-26,v3-yt-mati-lampu,Riset soal tempo belum satu suara,OK,https://pmc.ncbi.nlm.nih.gov/articles/PMC11044375
 2026-12-26,v3-yt-mati-lampu,"Studi lanjutannya nemuin yang ngaruh ke fokus itu cerita yang serba khayal, bukan cepatnya",OK,https://www.ovid.com/journals/depsy/pdf/10.1037/a0039097~further-examination-of-the-immediate-impact-of-television-on
+2027-01-01,v3-umur-baca,Umur 5 belum bisa baca masih wajar,OK,https://www.readingrockets.org/topics/developmental-milestones/articles/literacy-milestones-age-6
+2027-01-01,v3-umur-baca,Umur 4: kenal beberapa huruf,OK,https://www.nemours.org/kidshealth/parents/articles/milestones.html
+2027-01-01,v3-umur-baca,Umur 5: mulai baca kata yang gampang,OK,https://www.nemours.org/kidshealth/parents/articles/milestones.html
+2027-01-01,v3-umur-baca,Umur 6-7: nyoba baca kata baru,OK,https://www.nemours.org/kidshealth/parents/articles/milestones.html
+2027-01-01,v3-umur-baca,Umur 7-8: baca buku sendiri,Wrong,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/perkembangan-literasi-anak
+2027-01-01,v3-umur-baca,Umur 7 sampai 8: mulai baca buku yang lebih panjang sendiri,OK,https://www.nemours.org/kidshealth/parents/articles/milestones.html
+2027-01-01,v3-umur-baca,Patokan dari anak berbahasa Inggris,OK,https://www.nemours.org/kidshealth/parents/articles/milestones.html
+2027-01-01,v3-umur-baca,Tiap anak beda,OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/perkembangan-literasi-anak
+2027-01-01,v3-umur-baca,"Pura-pura baca, ceritanya ngarang sendiri: masih wajar",Overstated,https://www.readingrockets.org/topics/developmental-milestones/articles/literacy-milestones-age-5
+2027-01-01,v3-umur-baca,"Udah SD, bacanya jauh ketinggalan: obrolin sama guru atau dokter",OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/kesulitan-belajar
+2027-01-01,v3-umur-baca,Susah banget inget nama huruf: obrolin sama guru atau dokter,OK,https://www.mayoclinic.org/diseases-conditions/dyslexia/symptoms-causes/syc-20353552
+2027-01-01,v3-umur-baca,Sering ngehindar tiap disuruh baca: obrolin sama guru atau dokter,Overstated,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/mengenal-disleksia
+2027-01-01,v3-umur-baca,Masuk SD nggak boleh pakai tes calistung,OK,https://jdih.bkn.go.id/common/dokumen/PP%20NOMOR%2017%20TAHUN%202010@PENGELOLAAN%20DAN%20PENYELENGGARAAN%20PENDIDIKAN.pdf
+2027-01-01,v3-umur-baca,Permendikdasmen No. 3 Tahun 2025 as source for the calistung ban,OK,https://paudpedia.kemendikdasmen.go.id/kabar-paud/berita/tahun-ajaran-baru-2026-2027-ketika-siswa-paud-membuka-gerbang-sd-dengan-ceria-dan-menyenangkan-tanpa-tes-akademik-calistung?do=MzA0NS1iZjMwNDBkYg&ix=MTEtNzcxNmRkNmE
+2027-01-01,v3-umur-baca,IDAI bilang anak PAUD dan TK nggak dianjurin dituntut bisa baca tulis,No source,https://www.bloombergtechnoz.com/detail-news/93777/idai-sebut-paud-dan-tk-tak-dianjurkan-fokus-baca-tulis
+2027-01-01,v3-umur-baca,Kenalan sama huruf sambil main boleh,OK,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/perkembangan-literasi-anak
+2027-01-01,v3-umur-baca,Source line: IDAI (Des 2025),Wrong,https://www.idai.or.id/artikel/klinik/pengasuhan-anak/perkembangan-literasi-anak
+2027-01-01,v3-umur-baca,Anak GTM? Sering soal cara makannya,OK,https://www.idai.or.id/artikel/klinik/asi/gerakan-tutup-mulut-gtm-pada-batita
