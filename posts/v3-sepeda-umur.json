@@ -1,0 +1,130 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-02-05T19:00:00+07:00",
+  "tebar_post": "e6eb0906-e37b-4e18-9537-01f65bddb1e3",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 43,
+    "scores": {
+      "universal": 8,
+      "number": 10,
+      "calming": 9,
+      "visual": 9,
+      "window": 7
+    }
+  },
+  "tiktok_title": "Anak belum bisa sepeda roda dua? Umumnya bisa di umur 4 sampai 7 tahun",
+  "first_comment": "Anakmu lagi di tahap mana: tanpa pedal, roda tiga, atau roda dua? 👇",
+  "caption": "Anak tetangga udah ngebut roda dua, anakmu masih minta didorong? Santai. Kebanyakan anak bisa sepeda roda dua di umur 4 sampai 7 tahun, dan sepeda roda tiga sekitar 3 tahun (AAP).\n\nSoal balance bike, sepeda tanpa pedal: di survei orang tua di Belanda, anak yang cuma pakai balance bike bisa roda dua rata-rata di umur 3,5 tahun. Yang pakai dua-duanya sekitar 4, yang cuma pakai roda bantu sekitar 4,5. Ini survei, jadi bukan jaminan anakmu bakal sama.\n\nNggak perlu beli semuanya. Pilih satu yang pas badannya sekarang: duduk di sadel, dua kaki napak. Jangan beli kegedean biar awet. Helm dipakai tiap kali, dan mainnya jauh dari jalan, mobil dan kolam.\n\nAnakmu lagi di tahap mana?\n\nSumber: AAP HealthyChildren, Blommenstein dan van der Kamp 2022\n\n#balancebike #sepedaanak #motorikkasar #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "blush",
+      "chip": "SEPEDA · 2-7 TAHUN",
+      "lines": [
+        "Belum bisa sepeda",
+        "roda dua? Umumnya",
+        "umur 4 sampai 7."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 98,
+      "sub": "Sebelum itu naik apa? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-sepeda-umur-cover.png",
+      "art_check": "Child on a balance bike, helmet with strap, both feet on the ground.",
+      "series_no": "#PatokanUmur 24"
+    },
+    {
+      "type": "ruler",
+      "title": "Sepeda apa, umur berapa?",
+      "accent": "umur berapa?",
+      "from": 1,
+      "to": 8,
+      "unit": "tahun",
+      "ticks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "bands": [
+        {
+          "from": 2,
+          "to": 4,
+          "label": "Tanpa pedal (balance bike)",
+          "sub": "di survei, rata-rata mulai 2",
+          "tone": "sky"
+        },
+        {
+          "from": 3,
+          "to": 5,
+          "label": "Roda tiga",
+          "sub": "sekitar 3 tahun",
+          "tone": "sun"
+        },
+        {
+          "from": 4,
+          "to": 7,
+          "label": "Roda dua",
+          "sub": "4 sampai 7 tahun",
+          "tone": "sage"
+        }
+      ],
+      "note": "Patokan umum, bukan batas lulus.",
+      "source": "Sumber: AAP HealthyChildren. Survei orang tua di Belanda, 2022"
+    },
+    {
+      "type": "panels",
+      "title": "Ngelatih apa?",
+      "top": 220,
+      "rows": [
+        {
+          "art_path": "design/svg/kit/v3-sepeda-1.png",
+          "head": "Tanpa pedal",
+          "verdict": "Keseimbangan",
+          "tone": "sage",
+          "line": "Kaki napak, dorong, lalu meluncur."
+        },
+        {
+          "art_path": "design/svg/kit/v3-sepeda-2.png",
+          "head": "Roda tiga",
+          "verdict": "Kaki ngayuh",
+          "tone": "sun",
+          "line": "Nggak perlu jaga seimbang dulu."
+        },
+        {
+          "art_path": "design/svg/kit/v3-sepeda-3.png",
+          "head": "Roda bantu",
+          "verdict": "Nggak wajib",
+          "tone": "terra",
+          "line": "Bisa dilewati kalau udah lancar tanpa pedal."
+        }
+      ],
+      "note": "Cukup punya satu. Pas duduk, dua kaki harus napak. Helm dipakai tiap kali.",
+      "note_top": 1108
+    },
+    {
+      "type": "close_v3",
+      "when": "SERI BERIKUTNYA",
+      "next": "Anak GTM? Sering soal cara makannya.",
+      "pill": "SIMPAN SEBELUM BELI SEPEDA",
+      "source": "Sumber: AAP HealthyChildren, Biking dan Ready for a Tricycle. Blommenstein dan van der Kamp 2022, survei 173 orang tua di Belanda.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP Biking: tricycle around 3, bike between 4 and 7. both feet on the ground when seated. do not buy a bike to grow into. helmet for tricycle and bike.",
+    "AAP Ready for a Tricycle: around 3. away from cars, driveways, pools.",
+    "PMC9310799 (Netherlands, parent survey, 173): balance bike started 2.1 y and cycled at 3.5 y. training wheels started 3.2 y and cycled at 4.5 y. Retrospective, no causation.",
+    "PMC10974808 (Spain, 98 children, not randomised): balance improved after 9 weeks of balance bike sessions."
+  ],
+  "rail": true
+}

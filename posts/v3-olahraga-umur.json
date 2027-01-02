@@ -1,0 +1,157 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-02-03T19:00:00+07:00",
+  "tebar_post": "6d17d0c5-01f1-459b-947a-4ea45d6c3aa5",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 42,
+    "scores": {
+      "universal": 8,
+      "number": 9,
+      "calming": 8,
+      "visual": 9,
+      "window": 8
+    }
+  },
+  "tiktok_title": "Anak 3 tahun belum bisa ikut aturan main bola? Normal. Ini patokan olahraga per umur",
+  "first_comment": "Anakmu umur berapa, dan lagi suka gerak apa? 👇",
+  "caption": "Udah didaftarin bola, eh anaknya malah jongkok lihatin semut. Umur 3 tahun, itu normal.\n\nDi umur 2 sampai 5 tahun, kebanyakan anak belum punya kemampuan dasar buat olahraga yang ada aturannya. Fokusnya masih pendek, keseimbangannya masih belajar. Umur segitu cukup lari, lempar tangkap, guling-guling, main air. Sekitar 6 tahun baru kebanyakan anak siap ikut olahraga yang aturannya simpel (AAP). Sepak bola ditaruh IDAI di umur 7 sampai 11.\n\nUmur di gambar itu patokan umum, bukan batas lulus. Tiap anak punya waktunya sendiri.\n\nAnakmu umur berapa, dan lagi suka gerak apa?\n\nSumber: AAP HealthyChildren, IDAI, Seattle Children's, Kemenkes\n\n#olahragaanak #motorikkasar #tumbuhkembang #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "OLAHRAGA · 1-10 TAHUN",
+      "lines": [
+        "Umur 3, belum",
+        "bisa ikut aturan",
+        "main? Normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 112,
+      "sub": "Siapnya umur berapa? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-olahraga-umur-cover.png",
+      "art_check": "Toddler next to a ball and a small goal, shrugging, smiling.",
+      "series_no": "#PatokanUmur 22"
+    },
+    {
+      "type": "ruler",
+      "title": "Mulai umur berapa?",
+      "accent": "umur berapa?",
+      "from": 1,
+      "to": 10,
+      "unit": "tahun",
+      "ticks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10
+      ],
+      "bands": [
+        {
+          "from": 1,
+          "to": 10,
+          "label": "Les renang",
+          "sub": "mulai 1",
+          "tone": "sky"
+        },
+        {
+          "from": 2,
+          "to": 10,
+          "label": "Lari, lempar tangkap",
+          "sub": "mulai 2",
+          "tone": "sage"
+        },
+        {
+          "from": 3,
+          "to": 5,
+          "label": "Sepeda roda tiga",
+          "sub": "sekitar 3",
+          "tone": "sun"
+        },
+        {
+          "from": 4,
+          "to": 7,
+          "label": "Sepeda roda dua",
+          "sub": "4 sampai 7",
+          "tone": "terra"
+        },
+        {
+          "from": 6,
+          "to": 10,
+          "label": "Bola, senam",
+          "sub": "sekitar 6 sampai 7",
+          "tone": "sage"
+        }
+      ],
+      "note": "Ikut aturan main: umumnya mulai sekitar 6.",
+      "source": "Sumber: AAP HealthyChildren, IDAI. Patokan umum, bukan batas lulus."
+    },
+    {
+      "type": "cards",
+      "title": "Ngelatih apa aja?",
+      "compact": true,
+      "top": 250,
+      "cards": [
+        {
+          "head": "Renang",
+          "line": "gerak seluruh badan",
+          "tone": "sage"
+        },
+        {
+          "head": "Lempar tangkap",
+          "line": "mata dan tangan kerja bareng",
+          "tone": "sun"
+        },
+        {
+          "head": "Roda tiga",
+          "line": "kaki ngayuh gantian",
+          "tone": "terra"
+        },
+        {
+          "head": "Roda dua",
+          "line": "keseimbangan",
+          "tone": "sage"
+        },
+        {
+          "head": "Sepatu roda",
+          "line": "keseimbangan. Roda empat sekitar 4 tahun, roda sejajar sekitar 6",
+          "tone": "sun"
+        },
+        {
+          "head": "Main bola",
+          "line": "lari, nendang, gantian sama teman",
+          "tone": "terra"
+        }
+      ],
+      "note": "Nggak harus les. Yang penting aktif: umur 3 sampai 4, total 3 jam sehari.",
+      "note_top": 1040,
+      "source": "Sumber: AAP, Seattle Children's, Kemenkes"
+    },
+    {
+      "type": "close_v3",
+      "when": "SERI BERIKUTNYA",
+      "next": "#PatokanUmur 23: umur 4, berdiri satu kaki berapa detik?",
+      "pill": "SIMPAN BUAT CEK NANTI",
+      "source": "Sumber: AAP HealthyChildren, Is Your Child Ready for Sports, Swim Lessons, Biking. Seattle Children's, Skate and Scooter Safety. IDAI, Manfaat Olahraga. Kemenkes, Manfaat Berenang bagi Kesehatan dan Panduan Edukasi Aktivitas Fisik.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP HealthyChildren, Is Your Child Ready for Sports: 2 to 5 most lack basic skills for organized sports. running, swimming, tumbling, throwing, catching. By 6 most have basic skills for simple organized sports. soccer, gymnastics in the 6 to 9 list.",
+    "AAP Swim Lessons: can begin for many children starting at age 1.",
+    "AAP Biking: tricycle around 3, bike between 4 and 7.",
+    "Seattle Children's: by 4 often enough balance for four-wheeled skates, by 6 most can stand on inline skates.",
+    "Kemenkes keslan view_artikel/3042 (not 2944, which recommends baby neck floats). Trains-what labels for trike and ball are plain descriptions of the movement, not study results.",
+    "IDAI, Manfaat Olahraga bagi Kesehatan Anak dan Remaja: football at 7 to 11.",
+    "Kemenkes Panduan Edukasi Aktivitas Fisik: 180 minutes a day at 3 to 4."
+  ],
+  "rail": true
+}

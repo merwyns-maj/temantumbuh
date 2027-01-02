@@ -346,3 +346,52 @@ date,slug,claim,verdict,source
 2026-12-26,v3-yt-mati-lampu,"Tempatnya cuma ruang tengah sama dapur, sudut gambarnya tetap ganti",OK,file: /mnt/project-files/youtube/mati-lampu/siap-upload/mati-lampu-siapa-itu-UPLOAD.mp4
 2026-12-26,v3-yt-mati-lampu,Riset soal tempo belum satu suara,OK,https://pmc.ncbi.nlm.nih.gov/articles/PMC11044375
 2026-12-26,v3-yt-mati-lampu,"Studi lanjutannya nemuin yang ngaruh ke fokus itu cerita yang serba khayal, bukan cepatnya",OK,https://www.ovid.com/journals/depsy/pdf/10.1037/a0039097~further-examination-of-the-immediate-impact-of-television-on
+2027-01-01,v3-olahraga-umur,Umur 3 belum bisa ikut aturan main: normal,OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Is-Your-Child-Ready-for-Sports.aspx
+2027-01-01,v3-olahraga-umur,"Umur 2 sampai 5: fokus masih pendek, keseimbangan masih belajar",OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Is-Your-Child-Ready-for-Sports.aspx
+2027-01-01,v3-olahraga-umur,Sekitar 6 tahun kebanyakan anak siap olahraga yang aturannya simpel (AAP),OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Is-Your-Child-Ready-for-Sports.aspx
+2027-01-01,v3-olahraga-umur,Les renang mulai 1 tahun,OK,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Swim-Lessons.aspx
+2027-01-01,v3-olahraga-umur,"Lari, lempar tangkap mulai 2 tahun",OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Is-Your-Child-Ready-for-Sports.aspx
+2027-01-01,v3-olahraga-umur,Sepeda roda tiga sekitar 3 tahun,OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Biking.aspx
+2027-01-01,v3-olahraga-umur,Sepeda roda dua 4 sampai 7 tahun,OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Biking.aspx
+2027-01-01,v3-olahraga-umur,"Bola, senam mulai 6 tahun",Overstated,https://www.idai.or.id/artikel/seputar-kesehatan-anak/manfaat-olahraga-bagi-kesehatan-anak-dan-remaja
+2027-01-01,v3-olahraga-umur,Renang: gerak seluruh badan,OK,https://keslan.kemkes.go.id/view_artikel/3042/manfaat-berenang-bagi-kesehatan
+2027-01-01,v3-olahraga-umur,"Yang dilatih: lempar tangkap, roda tiga, roda dua, main bola",OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Biking.aspx
+2027-01-01,v3-olahraga-umur,"Sepatu roda empat sekitar 4 tahun, roda sejajar sekitar 6",OK,https://www.seattlechildrens.org/health-safety/injury-prevention/skate-scooter/
+2027-01-01,v3-olahraga-umur,"Di bawah 6 tahun, main bebas udah cukup",Overstated,https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Panduan_Edukasi_Aktivitas_Fisik.pdf
+2027-01-01,v3-satu-kaki,Umur 4 tahun berdiri satu kaki 2 detik,OK,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2027-01-01,v3-satu-kaki,Umur 5 tahun: 4 detik (KPSP Kemenkes 2022),No source,https://repository.ubaya.ac.id/50369/1/Modul%20Panduan%20Praktis%20KPSP.pdf
+2027-01-01,v3-satu-kaki,"Umur 5,5 tahun: 6 detik (KPSP Kemenkes 2022)",No source,https://repository.ubaya.ac.id/50369/1/Modul%20Panduan%20Praktis%20KPSP.pdf
+2027-01-01,v3-satu-kaki,Ini batas minimalnya,Overstated,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2027-01-01,v3-satu-kaki,Goyang-goyang dan ketawa di tengah jalan nggak apa-apa,No source,https://repository.ubaya.ac.id/50369/1/Modul%20Panduan%20Praktis%20KPSP.pdf
+2027-01-01,v3-satu-kaki,Satu yang belum bisa nggak langsung berarti telat,OK,https://repository.ubaya.ac.id/50369/1/Modul%20Panduan%20Praktis%20KPSP.pdf
+2027-01-01,v3-satu-kaki,"Kalau kamu kepikiran, bawa buku KIA dan minta dicek",Overstated,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2027-01-01,v3-satu-kaki,"Umur 4 lebih, 2 detik belum bisa: minta dicek",OK,https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf
+2027-01-01,v3-satu-kaki,Sering jatuh lebih dari anak seumurnya: minta dicek,OK,https://www.idai.or.id/artikel/klinik/keluhan-anak/anak-lamban-akibat-gangguan-perkembangan-koordinasi
+2027-01-01,v3-satu-kaki,Yang dulu bisa sekarang hilang: minta dicek,OK,https://www.cdc.gov/ncbddd/actearly/milestones/milestones-4yr.html
+2027-01-01,v3-satu-kaki,Sumber: Pedoman SDIDTK Kemenkes RI 2022,No source,https://repository.ubaya.ac.id/50369/1/Modul%20Panduan%20Praktis%20KPSP.pdf
+2027-01-01,v3-sepeda-umur,Kebanyakan anak bisa sepeda roda dua umur 4 sampai 7,OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Biking.aspx
+2027-01-01,v3-sepeda-umur,Sepeda roda tiga sekitar 3 tahun,OK,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Ready-For-A-Tricycle.aspx
+2027-01-01,v3-sepeda-umur,Balance bike: banyak yang mulai sekitar 2 tahun,Overstated,https://pmc.ncbi.nlm.nih.gov/articles/PMC9310799
+2027-01-01,v3-sepeda-umur,"Yang mulai dari balance bike bisa roda dua di umur 3,5. Roda bantu 4,5",Overstated,https://pmc.ncbi.nlm.nih.gov/articles/PMC9310799
+2027-01-01,v3-sepeda-umur,"Ini survei, jadi bukan jaminan anakmu bakal sama",OK,https://pmc.ncbi.nlm.nih.gov/articles/PMC9310799
+2027-01-01,v3-sepeda-umur,Tanpa pedal ngelatih keseimbangan,OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Biking.aspx
+2027-01-01,v3-sepeda-umur,Roda tiga: kaki ngayuh,OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Biking.aspx
+2027-01-01,v3-sepeda-umur,Roda bantu nggak wajib,OK,https://pmc.ncbi.nlm.nih.gov/articles/PMC9310799
+2027-01-01,v3-sepeda-umur,"Pas duduk dua kaki napak, jangan beli kegedean",OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Biking.aspx
+2027-01-01,v3-sepeda-umur,Helm dipakai tiap kali,OK,https://www.healthychildren.org/English/healthy-living/sports/Pages/Biking.aspx
+2027-01-01,v3-sepeda-umur,"Main jauh dari jalan, mobil dan kolam",OK,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Ready-For-A-Tricycle.aspx
+2027-01-01,v3-sepeda-umur,Survei 173 orang tua di Belanda,OK,https://pmc.ncbi.nlm.nih.gov/articles/PMC9310799
+2027-01-01,v3-sepeda-umur,Affiliate disclosure,OK,.claude/skills/cek-fakta/SKILL.md
+2027-01-01,v3-renang-umur,Les renang boleh mulai umur 1 tahun,OK,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Swim-Lessons.aspx
+2027-01-01,v3-renang-umur,Umur 1 sampai 4: banyak yang udah siap les,OK,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Swim-Lessons.aspx
+2027-01-01,v3-renang-umur,Umur 4 tahun kebanyakan udah siap,OK,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Swim-Lessons.aspx
+2027-01-01,v3-renang-umur,"Di bawah 1 tahun main air aja, belum ada bukti les bayi nurunin risiko tenggelam",OK,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Swim-Lessons.aspx
+2027-01-01,v3-renang-umur,"Renang bikin seluruh badan gerak: tangan, kaki, sampai napas",OK,https://keslan.kemkes.go.id/view_artikel/3042/manfaat-berenang-bagi-kesehatan
+2027-01-01,v3-renang-umur,"Sumber: Kemenkes, Manfaat Berenang",Overstated,https://keslan.kemkes.go.id/view_artikel/2944/manfaat-berenang-bagi-anak-usia-dini
+2027-01-01,v3-renang-umur,"Ban lengan dan ban tiup cuma mainan, bisa kempes, nggak mencegah tenggelam",OK,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx
+2027-01-01,v3-renang-umur,Rompi pelampung buat yang belum bisa renang,Overstated,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx
+2027-01-01,v3-renang-umur,"Di laut, wajib",Overstated,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx
+2027-01-01,v3-renang-umur,Sebagian pelatih nyaranin latihan tanpa pelampung sambil dipegangin,No source,https://www.wfsb.com/2026/10/16/floaties-can-build-confidence-water-swim-experts-say-they-can-hide-skill-many-kids-never-learn/
+2027-01-01,v3-renang-umur,"Ikut nyebur, sejangkauan tangan",OK,https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx
+2027-01-01,v3-renang-umur,"Udah les tetap dijaga, HP ditaruh",OK,https://www.cdc.gov/drowning/prevention/index.html
+2027-01-01,v3-renang-umur,GTM sering soal cara makannya,OK,https://www.idai.or.id/artikel/klinik/asi/gerakan-tutup-mulut-gtm-pada-batita

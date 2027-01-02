@@ -168,7 +168,7 @@ def close(sl, n, total):
 <div style="position:absolute;left:72px;top:300px;background:{tok('terra-deep')};color:#fff;font:800 44px Nunito;padding:26px 48px;border-radius:50px">{E(sl['pill'])}</div>
 <div style="position:absolute;left:72px;right:72px;top:500px;border-top:4px dashed {tok('dot-inactive')};padding-top:50px">
 <div style="font:800 32px Nunito;color:{tok('sun')};letter-spacing:2px">{E(sl.get('when', 'SERI BERIKUTNYA'))}</div>
-<div style="font:600 80px/1.1 Fredoka;margin-top:20px">{E(sl['next'])}</div></div>
+<div style="font:600 80px/1.1 Fredoka;margin-top:20px" class="nx">{E(sl['next'])}</div></div>
 <div style="position:absolute;left:72px;right:72px;top:1010px;font:700 26px/1.4 Nunito;color:{tok('dot-inactive')}">{E(sl['source'])}<br>{disc}</div>
 {brand(dark=True)}</div>"""
 
@@ -232,7 +232,7 @@ def bars(sl, n, total):
     return f"""<div class="s" style="background:{tok('surface-100')}">
 <div class="pg">{n}/{total}</div>
 <h2 style="position:absolute;left:72px;right:140px;top:110px">{E(sl['title'])}</h2>
-<div style="position:absolute;left:72px;right:72px;top:330px;display:flex;gap:22px;align-items:flex-end">{cols}</div>
+<div class="bw" style="position:absolute;left:72px;right:72px;top:330px;display:flex;gap:22px;align-items:flex-end">{cols}</div>
 {note}<div class="src" style="position:absolute;left:72px;right:72px;top:1240px">{E(sl.get('source',''))}</div>
 {brand()}</div>"""
 
@@ -317,7 +317,7 @@ def panels(sl, n, total):
         bg, ink = {'sage': (tok('sage-tint'), tok('sage-ink')), 'terra': (tok('blush'), tok('terra-ink')), 'sun': ('#fbeac0', tok('seri-mpasi-ink'))}[r.get('tone', 'sage')]
         rows += (f'<div style="display:flex;height:270px;border-radius:36px;overflow:hidden;background:{bg}">'
                  f'<img src="{(ROOT / r["art_path"]).as_uri()}" style="width:270px;height:270px;flex:0 0 auto">'
-                 f'<div style="padding:0 28px;align-self:center"><div style="font:800 32px Nunito;color:{tok("ink")}">{E(r["head"])}</div>'
+                 f'<div class="pt" style="padding:0 28px;align-self:center"><div style="font:800 32px Nunito;color:{tok("ink")}">{E(r["head"])}</div>'
                  f'<div style="font:600 56px/1.1 Fredoka;color:{ink};margin:2px 0 6px">{E(r["verdict"])}</div>'
                  f'<div style="font:700 32px/1.25 Nunito;color:{tok("ink")}">{E(r["line"])}</div></div></div>')
     note = f'<div class="note" style="position:absolute;left:72px;right:72px;top:{sl.get("note_top", 1130)}px">{E(sl["note"])}</div>' if sl.get('note') else ''
@@ -368,8 +368,13 @@ def stack(sl, n, total):
 {note}<div class="src" style="position:absolute;left:72px;right:190px;top:1240px">{E(sl.get('source', ''))}</div>{brand()}</div>"""
 
 
+# Spec key "rail": true keeps text clear of TikTok's button column (right of x = 910). New specs should set it.
+RAIL = '.note{padding-right:104px}.nx{max-width:830px}.pt{max-width:568px}.bw{right:180px!important}'
+
+
 def main(spec_path, out_dir=None):
     spec = json.load(open(spec_path))
+    css = CSS + (RAIL if spec.get('rail') else '')
     slug = Path(spec_path).stem
     out = Path(out_dir or ROOT / 'out' / slug).resolve(); out.mkdir(parents=True, exist_ok=True)
     slides = spec['slides']; total = len(slides); pages = []
@@ -383,7 +388,7 @@ def main(spec_path, out_dir=None):
         b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1440})
         for i, body in enumerate(pages, 1):
             f = out / f'_slide-{i}.html'
-            f.write_text(f'<!doctype html><meta charset="utf-8"><style>{CSS}</style>{body}')
+            f.write_text(f'<!doctype html><meta charset="utf-8"><style>{css}</style>{body}')
             pg.goto(f.as_uri()); pg.wait_for_timeout(300)
             path = out / f'slide-{i}.png'; pg.screenshot(path=str(path)); f.unlink(); paths.append(path)
             Image.open(path).convert('RGB').save(path.with_suffix('.jpg'), quality=92)  # upload copy, always fresh

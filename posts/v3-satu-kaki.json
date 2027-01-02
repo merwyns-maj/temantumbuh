@@ -1,0 +1,105 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "comment",
+  "disclaimer": true,
+  "slot": "2027-02-04T19:00:00+07:00",
+  "tebar_post": "84bad72b-9152-46aa-abbe-65e8dcb1bb46",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 44,
+    "scores": {
+      "universal": 9,
+      "number": 10,
+      "calming": 9,
+      "visual": 9,
+      "window": 7
+    }
+  },
+  "tiktok_title": "Umur 4 tahun, berdiri satu kaki cukup 2 detik. Umur 5 dan 6 berapa?",
+  "first_comment": "Coba malam ini. Anakmu kuat berapa detik? 👇",
+  "caption": "Coba malam ini: minta dia berdiri satu kaki tanpa pegangan, terus kamu hitung pelan-pelan.\n\nPatokan di Buku KIA pendek banget. Umur 4 tahun cukup 2 detik. Umur 5 tahun 6 detik. Umur 6 tahun 11 detik.\n\nBoleh dicoba sampai 3 kali. Satu yang belum bisa nggak langsung berarti telat, tapi kalau pas umurnya belum bisa juga, bawa buku KIA dan minta dicek di posyandu atau puskesmas.\n\nAnakmu umur berapa, kuat berapa detik?\n\nSumber: Buku KIA Kemenkes RI 2021\n\n#bukuKIA #motorikkasar #anak4tahun #tumbuhkembang #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "sun",
+      "chip": "KESEIMBANGAN · 4-6 TAHUN",
+      "lines": [
+        "Umur 4, berdiri",
+        "satu kaki cukup",
+        "2 detik."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 116,
+      "sub": "Umur 5 berapa? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-satu-kaki-cover.png",
+      "art_check": "Child on one foot, other knee lifted, arms out, no support.",
+      "series_no": "#PatokanUmur 23"
+    },
+    {
+      "type": "bars",
+      "title": "Berdiri satu kaki, tanpa pegangan",
+      "min": 0,
+      "max": 12,
+      "bars": [
+        {
+          "value": 2,
+          "label": "2 detik",
+          "age": "4 tahun",
+          "tone": "sky"
+        },
+        {
+          "value": 6,
+          "label": "6 detik",
+          "age": "5 tahun",
+          "tone": "sun"
+        },
+        {
+          "value": 11,
+          "label": "11 detik",
+          "age": "6 tahun",
+          "tone": "sage"
+        }
+      ],
+      "note": "Ini patokan perkembangan. Boleh dicoba sampai 3 kali.",
+      "source": "Sumber: Buku KIA Kemenkes RI, 2021"
+    },
+    {
+      "type": "split",
+      "title": "Belum bisa? Lihat dulu ini",
+      "left": {
+        "label": "Main di rumah",
+        "items": [
+          "Jadi bangau, siapa paling lama",
+          "Jalan di garis ubin",
+          "Nendang bola pelan",
+          "Lompat dua kaki di tempat"
+        ]
+      },
+      "right": {
+        "label": "Minta dicek",
+        "items": [
+          "Udah 4 tahun, 2 detik belum bisa juga",
+          "Sering jatuh, lebih dari anak seumurnya",
+          "Yang dulu bisa, sekarang hilang"
+        ]
+      },
+      "note": "Satu yang belum bisa nggak langsung telat. Bawa buku KIA pas minta dicek."
+    },
+    {
+      "type": "close_v3",
+      "when": "SERI BERIKUTNYA",
+      "next": "#PatokanUmur 24: sepeda roda dua, normalnya umur berapa?",
+      "pill": "TULIS BERAPA DETIK DI KOMENTAR",
+      "source": "Sumber: Buku KIA Kemenkes RI, edisi revisi 2021. Modul Panduan Praktis KPSP, Universitas Surabaya.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Buku KIA Kemenkes, revisi 2021: one foot 2 s by 4 years, 6 s by 5, 11 s by 6. Any missed item is referred for a check.",
+    "Ubaya KPSP module (cites KPSP 2022) gives 4 s at 60 months and 6 s at 66 months, and allows three tries. The Kemenkes 2022 form itself could not be opened, so the slide follows Buku KIA."
+  ],
+  "rail": true
+}

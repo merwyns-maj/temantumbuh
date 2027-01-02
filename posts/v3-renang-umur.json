@@ -1,0 +1,130 @@
+{
+  "design": "v3",
+  "series": null,
+  "job": "save",
+  "disclaimer": true,
+  "slot": "2027-02-08T19:00:00+07:00",
+  "tebar_post": "3d45ac91-4dc7-4739-a008-2c153bdf1702",
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 42,
+    "scores": {
+      "universal": 8,
+      "number": 9,
+      "calming": 8,
+      "visual": 9,
+      "window": 8
+    }
+  },
+  "tiktok_title": "Belum siap les renang? Umur 1 sampai 4 bisa normal. Terus pelampungnya gimana?",
+  "first_comment": "Anakmu udah pernah les renang? Umur berapa mulainya? 👇",
+  "caption": "Anak lain umur 2 udah les renang, anakmu masih nempel di pinggir kolam. Bisa normal. Banyak anak udah siap les mulai umur 1 tahun, tapi siapnya beda-beda, dan di umur 4 kebanyakan udah siap. Di bawah 1 tahun, main air bareng kamu aja dulu (AAP).\n\nTerus pelampungnya? Ban lengan dan ban tiup itu mainan. Bisa kempes, dan nggak mencegah tenggelam. Ban leher bayi juga berisiko, jangan dipakai.\n\nKalau anak belum bisa renang, pakai life jacket, bukan rompi renang mainan. Pilih yang pas di badan dan ada label standarnya. Di laut, danau dan sungai, selalu dipakai.\n\nPakai life jacket atau udah les pun, anak tetap dijaga dalam jangkauan tanganmu.\n\nAnakmu mulai main air umur berapa?\n\nSumber: AAP HealthyChildren, CDC, IDAI\n\n#lesrenanganak #renanganak #keamanananak #parentingindonesia #PatokanUmur",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "RENANG · 0-5 TAHUN",
+      "lines": [
+        "Belum siap les",
+        "renang? Umur 1-4,",
+        "bisa normal."
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 112,
+      "sub": "Kebanyakan siapnya kapan? →",
+      "art_top": 740,
+      "art_path": "design/svg/kit/v3-renang-umur-cover.png",
+      "art_check": "Parent in the water within arm's reach, holding the child. No arm bands.",
+      "series_no": "#PatokanUmur 25"
+    },
+    {
+      "type": "ruler",
+      "title": "Siapnya beda-beda, rentangnya lebar.",
+      "accent": "rentangnya lebar.",
+      "from": 0,
+      "to": 6,
+      "unit": "tahun",
+      "ticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "bands": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Di bawah 1 tahun",
+          "sub": "main air bareng kamu",
+          "tone": "sky"
+        },
+        {
+          "from": 1,
+          "to": 4,
+          "label": "1 sampai 4 tahun",
+          "sub": "banyak yang udah siap les",
+          "tone": "sun"
+        },
+        {
+          "from": 4,
+          "to": 6,
+          "label": "Mulai 4 tahun",
+          "sub": "kebanyakan siap",
+          "tone": "sage"
+        }
+      ],
+      "note": "Renang bikin seluruh badan gerak: tangan, kaki, sampai napas.",
+      "source": "Sumber: AAP HealthyChildren, IDAI, Kemenkes"
+    },
+    {
+      "type": "panels",
+      "title": "Pelampungnya gimana?",
+      "top": 220,
+      "rows": [
+        {
+          "art_path": "design/svg/kit/v3-renang-1.png",
+          "head": "Ban lengan, ban tiup",
+          "verdict": "Cuma mainan",
+          "tone": "terra",
+          "line": "Bisa kempes. Nggak mencegah tenggelam."
+        },
+        {
+          "art_path": "design/svg/kit/v3-renang-2.png",
+          "head": "Life jacket",
+          "verdict": "Bantu jaga",
+          "tone": "sun",
+          "line": "Buat yang belum bisa renang, dan selalu dipakai di laut."
+        },
+        {
+          "art_path": "design/svg/kit/v3-renang-3.png",
+          "head": "Kamu di dekatnya",
+          "verdict": "Selalu",
+          "tone": "sage",
+          "line": "Ikut nyebur, sejangkauan tangan."
+        }
+      ],
+      "note": "Ban leher bayi berisiko, jangan dipakai.",
+      "note_top": 1120,
+      "source": "Sumber: AAP HealthyChildren, CDC"
+    },
+    {
+      "type": "close_v3",
+      "when": "SERI BERIKUTNYA",
+      "next": "Suara buat nemenin bayi tidur, seberapa pelan?",
+      "pill": "SIMPAN SEBELUM KE KOLAM",
+      "source": "Sumber: AAP HealthyChildren, Swim Lessons, Water Safety and Young Children, dan Baby Neck Floats. CDC, Preventing Drowning. IDAI. Kemenkes, Manfaat Berenang bagi Kesehatan.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "AAP Swim Lessons: lessons can begin for many children from age 1. most ready by 4th birthday. no evidence that infant programs under 1 lower drowning risk. water play class is fine. touch supervision within arm's reach.",
+    "AAP Water Safety and Young Children: avoid floaties, water wings or inflatable toys, they can deflate and do not prevent drowning. Life jackets for weak swimmers at pools, always at natural water.",
+    "CDC: do not rely on air-filled or foam toys. lessons reduce risk but children still need close supervision.",
+    "Kemenkes keslan view_artikel/3042. Do not cite 2944: it recommends baby neck floats, which AAP and FDA warn against. IDAI also advises no lessons under 1."
+  ],
+  "rail": true
+}
