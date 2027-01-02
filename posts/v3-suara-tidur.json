@@ -1,0 +1,126 @@
+{
+  "design": "v3",
+  "series": "tidur",
+  "job": "save",
+  "disclaimer": true,
+  "topic": {
+    "kind": "normal",
+    "pola_hit": 42,
+    "why": "universal 8, number 9, calming 8, visual 9, window 8"
+  },
+  "affiliate": false,
+  "slot": "2027-02-09T19:00:00+07:00",
+  "tebar_post": "51a22080-0fc3-442b-923a-b2054f5d6673",
+  "tiktok_title": "Bayi tidur pakai white noise, boleh? Ini batas suaranya",
+  "first_comment": "Anakmu tidurnya ditemenin suara apa? 👇",
+  "caption": "Bayi tidur ditemenin white noise atau lagu nina bobo? Boleh, asal pelan. Patokannya di bawah 50 desibel di dekat telinga bayi, kira-kira kayak hujan sedang, bukan hujan deras.\n\nCara ceknya: buka aplikasi pengukur suara di HP, taruh di dekat kepala bayi, bukan di dekat alatnya. Alatnya sendiri taruh minimal 2 meter dari kasur, terus pakai timer.\n\nSuara cuma satu bagian dari ritual tidur. Di rumah kami urutannya sama tiap malam: jam yang sama, kamar gelap, baru suara pelan. Di survei 10 ribu anak, yang ritual tidurnya lebih rutin cenderung lebih cepat tidur dan lebih jarang kebangun.\n\nNggak harus beli alat. Nyanyi sendiri juga bisa.\n\nAnakmu tidurnya ditemenin suara apa?\n\nSumber: Nationwide Children's Hospital, Pediatrics 2014, NHS, Sleep 2015\n\n#whitenoisebayi #tidurbayi #rutinitastidur #parentingindonesia",
+  "slides": [
+    {
+      "type": "cover_v3",
+      "ground": "malam",
+      "chip": "TIDUR · BAYI",
+      "lines": [
+        "White noise",
+        "buat bayi, sekeras",
+        "apa yang aman?"
+      ],
+      "accent": 2,
+      "qfirst": true,
+      "q_size": 94,
+      "sub": "Patokannya di sini →",
+      "art_top": 650,
+      "art_path": "design/svg/kit/v3-suara-tidur-cover.png",
+      "art_check": "Sticker box-bayi-kelambu: baby on its back, empty crib, net outside. Speaker stands on a table away from the crib, no cord or strap near the baby."
+    },
+    {
+      "type": "bars",
+      "right": 190,
+      "title": "Batasnya 50 desibel di telinga bayi",
+      "min": 0,
+      "max": 100,
+      "limit": {
+        "value": 50,
+        "label": "batas 50"
+      },
+      "bars": [
+        {
+          "age": "Bisikan",
+          "label": "30",
+          "value": 30,
+          "tone": "sage"
+        },
+        {
+          "age": "Hujan sedang",
+          "label": "50",
+          "value": 50,
+          "tone": "sky"
+        },
+        {
+          "age": "Orang ngobrol",
+          "label": "60",
+          "value": 60,
+          "tone": "sun"
+        },
+        {
+          "age": "Alat, volume penuh",
+          "label": "bisa 85+",
+          "value": 87,
+          "tone": "terra"
+        }
+      ],
+      "note": "Cek pakai aplikasi pengukur suara di HP, taruh di dekat kepala bayi.",
+      "source": "Dalam desibel, kira-kira. Alat diukur dari jarak 30 cm. Sumber: Pediatrics 2014, CDC, CHC, Nationwide Children's"
+    },
+    {
+      "type": "steps",
+      "right": 190,
+      "title": "Ritual tidur, urutannya sama tiap malam",
+      "steps": [
+        {
+          "head": "Mandi, ganti baju tidur",
+          "line": "Mulai di jam yang sama."
+        },
+        {
+          "head": "Lampu diredupin",
+          "line": "Kamar gelap dan tenang."
+        },
+        {
+          "head": "Cerita, lalu lagu pelan",
+          "line": "Nyanyi sendiri atau pakai alat, minimal 2 meter dari kasur."
+        },
+        {
+          "head": "Taruh di kasur",
+          "line": "Telentang, kasurnya kosong. Pakai timer, biar suaranya mati pas dia udah pulas."
+        }
+      ],
+      "note": "Nggak harus beli alat. Kalau beli, cari yang ada timer dan volumenya bisa kecil."
+    },
+    {
+      "type": "close_v3",
+      "ask": "Anakmu tidurnya ditemenin suara apa?",
+      "pill": "SIMPAN BUAT NANTI MALAM",
+      "when": "UDAH ADA DI PROFIL",
+      "next": "Total jam tidur per umur? Cek #PatokanUmur 05.",
+      "source": "Sumber: Nationwide Children's Hospital. Hugh dkk, Pediatrics 2014. NHS, Helping your baby to sleep. Mindell dkk, Sleep 2015.",
+      "disclaimer": true
+    }
+  ],
+  "sources": [
+    "Nationwide Children's: aim for 50 dB or less, measured with a phone app next to the baby's ears, never full volume, maximise distance. https://www.nationwidechildrens.org/babys-sleep-noise-machine-loud/",
+    "Hugh et al, Pediatrics 2014 (PMID 24590753): 14 machines at max volume, all over 50 dBA at 30 cm, 3 over 85 dBA. https://www.pubmed.gov/24590753/",
+    "CHOP summary of the same study: more than 200 cm from the crib, low volume, 50 dB is the hospital nursery limit. https://chop.edu/news/white-noise-not-right-noise",
+    "Use a timer, not needed once in deep sleep: Henry Ford Health. https://www.henryford.com/blog/2026/06/are-white-noise-machines-safe-for-your-baby",
+    "Everyday sounds: whisper 30, conversation 60 (CDC https://stacks.cdc.gov/view/cdc/78630), rainfall 50 (CHC https://www.chchearing.org/common-environmental-noise-levels)",
+    "NHS bedtime routine: bath, night clothes, bed, story, dim lights, lullaby or wind-up musical mobile. https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
+    "Mindell et al, Sleep 2015: 10,085 mothers, 13 countries (not Indonesia), more frequent routine linked with shorter sleep onset and fewer wakings. Correlation, parent report. https://pmc.ncbi.nlm.nih.gov/articles/PMC4402657"
+  ],
+  "products_pending": {
+    "ids": [
+      "TT-SOUND-COCONI",
+      "TT-SOUND-KIUMO"
+    ],
+    "caption_line": "Kalau mau pakai alat, contohnya ada di keranjang kuning (link afiliasi).",
+    "hashtag": "#iklan",
+    "note": "Add both, and affiliate true, once commission and the basket on photo posts are confirmed."
+  }
+}
